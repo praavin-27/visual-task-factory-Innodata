@@ -1,0 +1,46 @@
+{
+  "data": {
+    "chart_id": "bar-s42-007",
+    "columns": [],
+    "kind": "bar",
+    "labels": [
+      "Karate",
+      "Tennis",
+      "Diving"
+    ],
+    "series": {
+      "value": [
+        22,
+        50,
+        84
+      ]
+    },
+    "theme": "sport",
+    "title": "Medals won",
+    "unit": "medals"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      69.8,
+      50.7,
+      623.5,
+      375.3
+    ],
+    "y_range": [
+      0.0,
+      96.6
+    ]
+  },
+  "image": "bar-s42-007.png",
+  "image_sha256": "95c36bfd8be444c2d195ed748f9c85df9e196444a8ed4fc4ecb036260e6ddf45",
+  "style": {
+    "font_size": 11,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "dark2",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

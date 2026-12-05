@@ -1,0 +1,52 @@
+{
+  "data": {
+    "chart_id": "bar-s42-902-twin",
+    "kind": "bar",
+    "theme": "fruit",
+    "title": "Fruit sold per day",
+    "unit": "kg",
+    "labels": [
+      "Apple",
+      "Cherry",
+      "Litchi",
+      "Banana",
+      "Peach",
+      "Guava"
+    ],
+    "series": {
+      "value": [
+        81,
+        24,
+        73,
+        26,
+        82,
+        75
+      ]
+    },
+    "columns": []
+  },
+  "style": {
+    "palette": "blue-orange",
+    "grid": false,
+    "value_labels": true,
+    "font_size": 11,
+    "truncated_axis": false,
+    "low_contrast": false,
+    "noise": 0.0
+  },
+  "geometry": {
+    "axes_px": [
+      69.8,
+      50.7,
+      623.5,
+      375.3
+    ],
+    "y_range": [
+      0.0,
+      94.3
+    ]
+  },
+  "factors": {},
+  "image": "bar-s42-902-twin.png",
+  "image_sha256": "c1bdca0c737510f01d53ddf06319fa36d7b2a76d68c18e6c605d940fb34e0e73"
+}

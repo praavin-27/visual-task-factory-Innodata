@@ -1,0 +1,46 @@
+{
+  "data": {
+    "chart_id": "pie-s42-009",
+    "columns": [],
+    "kind": "pie",
+    "labels": [
+      "Clock",
+      "Files",
+      "Maps",
+      "Weather",
+      "Travel"
+    ],
+    "series": {
+      "share": [
+        18,
+        11,
+        12,
+        23,
+        36
+      ]
+    },
+    "theme": "app",
+    "title": "Daily active users",
+    "unit": "%"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      18.0,
+      53.5,
+      622.0,
+      393.9
+    ]
+  },
+  "image": "pie-s42-009.png",
+  "image_sha256": "876384300fcf97bc0c9d1acd8ca6814170b4c6693791ffc47880689c7c0fff1f",
+  "style": {
+    "font_size": 12,
+    "grid": true,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

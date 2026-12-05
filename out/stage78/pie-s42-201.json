@@ -1,0 +1,49 @@
+{
+  "data": {
+    "chart_id": "pie-s42-201",
+    "columns": [],
+    "kind": "pie",
+    "labels": [
+      "Kochi",
+      "Mumbai",
+      "Delhi",
+      "Surat"
+    ],
+    "series": {
+      "share": [
+        16,
+        17,
+        37,
+        30
+      ]
+    },
+    "theme": "city",
+    "title": "Average daily visitors",
+    "unit": "%"
+  },
+  "factors": {
+    "font_size": 13,
+    "n_elements": 4,
+    "noise": 0.0,
+    "value_labels": true
+  },
+  "geometry": {
+    "axes_px": [
+      19.5,
+      56.3,
+      620.5,
+      390.3
+    ]
+  },
+  "image": "pie-s42-201.png",
+  "image_sha256": "f203613983a453589ac76020944969b6c24b69d89be9607f8bf7e2c46bf992b2",
+  "style": {
+    "font_size": 13,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "dark2",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

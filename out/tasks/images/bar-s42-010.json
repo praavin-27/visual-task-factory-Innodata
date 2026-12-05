@@ -1,0 +1,56 @@
+{
+  "data": {
+    "chart_id": "bar-s42-010",
+    "columns": [],
+    "kind": "bar",
+    "labels": [
+      "Madurai",
+      "Chennai",
+      "Nagpur",
+      "Surat",
+      "Delhi",
+      "Kanpur",
+      "Nashik",
+      "Patna"
+    ],
+    "series": {
+      "value": [
+        47,
+        57,
+        30,
+        14,
+        96,
+        50,
+        83,
+        53
+      ]
+    },
+    "theme": "city",
+    "title": "Average daily visitors",
+    "unit": "thousands"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      81.3,
+      53.5,
+      622.0,
+      372.1
+    ],
+    "y_range": [
+      0.0,
+      110.39999999999999
+    ]
+  },
+  "image": "bar-s42-010.png",
+  "image_sha256": "53ccc3443e0196ea6ea0082c780838a4b66ff12c5473a9cab1a6f0429ea72e51",
+  "style": {
+    "font_size": 12,
+    "grid": true,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": false
+  }
+}

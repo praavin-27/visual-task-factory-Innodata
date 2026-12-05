@@ -1,0 +1,48 @@
+{
+  "data": {
+    "chart_id": "bar-s42-900",
+    "columns": [],
+    "kind": "bar",
+    "labels": [
+      "Cycling",
+      "Fencing",
+      "Tennis",
+      "Curling"
+    ],
+    "series": {
+      "value": [
+        76,
+        66,
+        30,
+        44
+      ]
+    },
+    "theme": "sport",
+    "title": "Medals won",
+    "unit": "medals"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      69.8,
+      50.7,
+      623.5,
+      375.3
+    ],
+    "y_range": [
+      0.0,
+      87.39999999999999
+    ]
+  },
+  "image": "bar-s42-900.png",
+  "image_sha256": "01cb1a7250b6151d0dd4bf8bc8929b1ca8cc5c3933ea6840bfda2a7bbaf324fa",
+  "style": {
+    "font_size": 11,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

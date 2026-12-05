@@ -1,0 +1,46 @@
+{
+  "data": {
+    "chart_id": "bar-s42-008",
+    "columns": [],
+    "kind": "bar",
+    "labels": [
+      "Papaya",
+      "Litchi",
+      "Mango"
+    ],
+    "series": {
+      "value": [
+        95,
+        25,
+        38
+      ]
+    },
+    "theme": "fruit",
+    "title": "Fruit sold per day",
+    "unit": "kg"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      81.3,
+      53.5,
+      622.0,
+      372.1
+    ],
+    "y_range": [
+      0.0,
+      109.24999999999999
+    ]
+  },
+  "image": "bar-s42-008.png",
+  "image_sha256": "ff8a4fc1ce46e8e13727c2680807323400b0e6a9bf379289b2bfb7467378089c",
+  "style": {
+    "font_size": 12,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

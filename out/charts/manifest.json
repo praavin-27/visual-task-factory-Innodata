@@ -1,0 +1,18 @@
+{
+  "seed": 42,
+  "per_kind": 3,
+  "charts": [
+    "bar-s42-000",
+    "bar-s42-001",
+    "bar-s42-002",
+    "line-s42-000",
+    "line-s42-001",
+    "line-s42-002",
+    "pie-s42-000",
+    "pie-s42-001",
+    "pie-s42-002",
+    "table-s42-000",
+    "table-s42-001",
+    "table-s42-002"
+  ]
+}

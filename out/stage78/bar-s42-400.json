@@ -1,0 +1,59 @@
+{
+  "data": {
+    "chart_id": "bar-s42-400",
+    "columns": [],
+    "kind": "bar",
+    "labels": [
+      "Banana",
+      "Melon",
+      "Peach",
+      "Apricot",
+      "Litchi",
+      "Pear",
+      "Mango"
+    ],
+    "series": {
+      "value": [
+        41,
+        66,
+        99,
+        42,
+        18,
+        39,
+        89
+      ]
+    },
+    "theme": "fruit",
+    "title": "Fruit sold per day",
+    "unit": "kg"
+  },
+  "factors": {
+    "font_size": 11,
+    "n_elements": 7,
+    "noise": 0.0,
+    "value_labels": false
+  },
+  "geometry": {
+    "axes_px": [
+      75.8,
+      50.7,
+      623.5,
+      375.3
+    ],
+    "y_range": [
+      0.0,
+      113.85
+    ]
+  },
+  "image": "bar-s42-400.png",
+  "image_sha256": "6f92fcaaa6819cfc353bab8772966131ec6e6de7881d58f1f64cae7fa26ab3ba",
+  "style": {
+    "font_size": 11,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": false
+  }
+}

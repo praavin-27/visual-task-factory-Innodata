@@ -1,0 +1,2682 @@
+{
+ "gemini-3.5-flash-lite|bar-s42-100-q00|Which bar is the tallest?": {
+  "answer": "plum",
+  "raw": "plum",
+  "ms": 2752.6,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1153,
+   "total_tokens": 1154
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-100-q01|Which bar is the shortest?": {
+  "answer": "mango",
+  "raw": "mango",
+  "ms": 5285.5,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1153,
+   "total_tokens": 1154
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-100-q02|What is the value of the bar labelled Grape?": {
+  "answer": "59",
+  "raw": "59",
+  "ms": 4191.9,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-100-q03|How many bars are shown in the chart?": {
+  "answer": "3",
+  "raw": "3",
+  "ms": 3931.2,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-100-q04|What is the difference between the values of Plum and Mango?": {
+  "answer": "43",
+  "raw": "43",
+  "ms": 9642.7,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1158,
+   "total_tokens": 1160
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-100-q05|Which has the higher value, Plum or Mango?": {
+  "answer": "plum",
+  "raw": "plum",
+  "ms": 1222.5,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-101-q00|Which bar is the tallest?": {
+  "answer": "squash",
+  "raw": "squash",
+  "ms": 9900.3,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1154,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-101-q01|Which bar is the shortest?": {
+  "answer": "archery",
+  "raw": "archery",
+  "ms": 7143.2,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1154,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-101-q02|What is the value of the bar labelled Squash?": {
+  "answer": "95",
+  "raw": "95",
+  "ms": 2795.5,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-101-q03|How many bars are shown in the chart?": {
+  "answer": "3",
+  "raw": "3",
+  "ms": 2101.6,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-101-q04|What is the difference between the values of Archery and Luge?": {
+  "answer": "24",
+  "raw": "24",
+  "ms": 4200.3,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1160,
+   "total_tokens": 1162
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-101-q05|Which has the higher value, Archery or Luge?": {
+  "answer": "luge",
+  "raw": "luge",
+  "ms": 7253.5,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1158,
+   "total_tokens": 1160
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-100-q00|Which slice of the pie chart is the largest?": {
+  "answer": "bhopal",
+  "raw": "bhopal",
+  "ms": 6340.4,
+  "usage": {
+   "completion_tokens": 3,
+   "prompt_tokens": 1160,
+   "total_tokens": 1163
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-100-q01|What percentage of the pie does Chennai represent?": {
+  "answer": "7",
+  "raw": "7",
+  "ms": 807.3,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-100-q02|How many slices does the pie chart have?": {
+  "answer": "3",
+  "raw": "3",
+  "ms": 3900.5,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-100-q03|What is the combined percentage of Chennai and Bhopal?": {
+  "answer": "71",
+  "raw": "71",
+  "ms": 9540.5,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-101-q00|Which slice of the pie chart is the largest?": {
+  "answer": "polo",
+  "raw": "polo",
+  "ms": 8750.7,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1157,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-101-q01|What percentage of the pie does Squash represent?": {
+  "answer": "24",
+  "raw": "24",
+  "ms": 7135.2,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1155,
+   "total_tokens": 1157
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-101-q02|How many slices does the pie chart have?": {
+  "answer": "3",
+  "raw": "3",
+  "ms": 6783.2,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-101-q03|What is the combined percentage of Polo and Squash?": {
+  "answer": "88",
+  "raw": "88",
+  "ms": 5754.6,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-200-q00|Which bar is the tallest?": {
+  "answer": "hockey",
+  "raw": "hockey",
+  "ms": 1668.0,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-200-q01|Which bar is the shortest?": {
+  "answer": "squash",
+  "raw": "squash",
+  "ms": 3274.6,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1155,
+   "total_tokens": 1157
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-200-q02|What is the value of the bar labelled Fencing?": {
+  "answer": "44",
+  "raw": "44",
+  "ms": 9294.7,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1157,
+   "total_tokens": 1159
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-200-q03|How many bars are shown in the chart?": {
+  "answer": "4",
+  "raw": "4",
+  "ms": 6609.6,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-200-q04|What is the difference between the values of Fencing and Boxing?": {
+  "answer": "32",
+  "raw": "32",
+  "ms": 8083.7,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1159,
+   "total_tokens": 1161
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-200-q05|Which has the higher value, Fencing or Boxing?": {
+  "answer": "fencing",
+  "raw": "fencing",
+  "ms": 6372.2,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-201-q00|Which bar is the tallest?": {
+  "answer": "judo",
+  "raw": "judo",
+  "ms": 7509.0,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-201-q01|Which bar is the shortest?": {
+  "answer": "polo",
+  "raw": "polo",
+  "ms": 1634.5,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1156,
+   "total_tokens": 1157
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-201-q02|What is the value of the bar labelled Judo?": {
+  "answer": "86",
+  "raw": "86",
+  "ms": 4290.0,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-201-q03|How many bars are shown in the chart?": {
+  "answer": "4",
+  "raw": "4",
+  "ms": 8028.8,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-201-q04|What is the difference between the values of Squash and Polo?": {
+  "answer": "28",
+  "raw": "28",
+  "ms": 2025.1,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1158,
+   "total_tokens": 1160
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-201-q05|Which has the higher value, Squash or Polo?": {
+  "answer": "squash",
+  "raw": "squash",
+  "ms": 7806.6,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1155,
+   "total_tokens": 1157
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-200-q00|Which slice of the pie chart is the largest?": {
+  "answer": "fencing",
+  "raw": "Fencing",
+  "ms": 11359.3,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1159,
+   "total_tokens": 1161
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-200-q01|What percentage of the pie does Polo represent?": {
+  "answer": "18",
+  "raw": "18",
+  "ms": 4163.9,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1155,
+   "total_tokens": 1157
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-200-q02|How many slices does the pie chart have?": {
+  "answer": "4",
+  "raw": "4",
+  "ms": 6309.5,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-200-q03|What is the combined percentage of Skating and Rowing?": {
+  "answer": "40",
+  "raw": "40",
+  "ms": 1477.8,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-201-q00|Which slice of the pie chart is the largest?": {
+  "answer": "delhi",
+  "raw": "delhi",
+  "ms": 12032.6,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1160,
+   "total_tokens": 1162
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-201-q01|What percentage of the pie does Mumbai represent?": {
+  "answer": "17",
+  "raw": "17",
+  "ms": 5586.2,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1155,
+   "total_tokens": 1157
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-201-q02|How many slices does the pie chart have?": {
+  "answer": "4",
+  "raw": "4",
+  "ms": 5904.2,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-201-q03|What is the combined percentage of Delhi and Kochi?": {
+  "answer": "53",
+  "raw": "53",
+  "ms": 3677.8,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-300-q00|Which bar is the tallest?": {
+  "answer": "hockey",
+  "raw": "hockey",
+  "ms": 6171.7,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1160,
+   "total_tokens": 1161
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-300-q01|Which bar is the shortest?": {
+  "answer": "sailing",
+  "raw": "sailing",
+  "ms": 9223.1,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1160,
+   "total_tokens": 1162
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-300-q02|What is the value of the bar labelled Polo?": {
+  "answer": "52",
+  "raw": "52",
+  "ms": 5774.4,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-300-q03|How many bars are shown in the chart?": {
+  "answer": "6",
+  "raw": "6",
+  "ms": 1057.0,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-300-q04|What is the difference between the values of Skating and Hockey?": {
+  "answer": "37",
+  "raw": "37",
+  "ms": 4021.2,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1158,
+   "total_tokens": 1160
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-300-q05|Which has the higher value, Skating or Hockey?": {
+  "answer": "hockey",
+  "raw": "Hockey",
+  "ms": 3974.4,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-301-q00|Which bar is the tallest?": {
+  "answer": "kanpur",
+  "raw": "kanpur",
+  "ms": 8521.3,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1164,
+   "total_tokens": 1166
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-301-q01|Which bar is the shortest?": {
+  "answer": "thane",
+  "raw": "thane",
+  "ms": 4163.9,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1164,
+   "total_tokens": 1165
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-301-q02|What is the value of the bar labelled Nashik?": {
+  "answer": "77",
+  "raw": "77",
+  "ms": 3847.9,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1157,
+   "total_tokens": 1159
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-301-q03|How many bars are shown in the chart?": {
+  "answer": "6",
+  "raw": "6",
+  "ms": 3996.8,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-301-q04|What is the difference between the values of Nagpur and Nashik?": {
+  "answer": "3",
+  "raw": "3",
+  "ms": 4040.8,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1159,
+   "total_tokens": 1160
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-301-q05|Which has the higher value, Nagpur or Nashik?": {
+  "answer": "nagpur",
+  "raw": "Nagpur",
+  "ms": 1024.4,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1158,
+   "total_tokens": 1160
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-300-q00|Which slice of the pie chart is the largest?": {
+  "answer": "peach",
+  "raw": "peach",
+  "ms": 13657.8,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1163,
+   "total_tokens": 1164
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-300-q01|What percentage of the pie does Apricot represent?": {
+  "answer": "7",
+  "raw": "7",
+  "ms": 9474.2,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1156,
+   "total_tokens": 1157
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-300-q02|How many slices does the pie chart have?": {
+  "answer": "6",
+  "raw": "6",
+  "ms": 1801.6,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-300-q03|What is the combined percentage of Apricot and Banana?": {
+  "answer": "21",
+  "raw": "21",
+  "ms": 6510.9,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1157,
+   "total_tokens": 1159
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-301-q00|Which slice of the pie chart is the largest?": {
+  "answer": "thane",
+  "raw": "thane",
+  "ms": 5462.2,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1169,
+   "total_tokens": 1170
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-301-q01|What percentage of the pie does Kanpur represent?": {
+  "answer": "7",
+  "raw": "7",
+  "ms": 5007.9,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-301-q02|How many slices does the pie chart have?": {
+  "answer": "6",
+  "raw": "6",
+  "ms": 3649.2,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-301-q03|What is the combined percentage of Kochi and Patna?": {
+  "answer": "26",
+  "raw": "26",
+  "ms": 9781.4,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-400-q00|Which bar is the tallest?": {
+  "answer": "peach",
+  "raw": "peach",
+  "ms": 5162.2,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1163,
+   "total_tokens": 1164
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-400-q01|Which bar is the shortest?": {
+  "answer": "litchi",
+  "raw": "litchi",
+  "ms": 5358.4,
+  "usage": {
+   "completion_tokens": 3,
+   "prompt_tokens": 1163,
+   "total_tokens": 1166
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-400-q02|What is the value of the bar labelled Apricot?": {
+  "answer": "42",
+  "raw": "42",
+  "ms": 8279.6,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1157,
+   "total_tokens": 1159
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-400-q03|How many bars are shown in the chart?": {
+  "answer": "7",
+  "raw": "7",
+  "ms": 4873.3,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-400-q04|What is the difference between the values of Pear and Litchi?": {
+  "answer": "21",
+  "raw": "21",
+  "ms": 5098.2,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1160,
+   "total_tokens": 1162
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-400-q05|Which has the higher value, Pear or Litchi?": {
+  "answer": "pear",
+  "raw": "pear",
+  "ms": 7275.3,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1159,
+   "total_tokens": 1160
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-401-q00|Which bar is the tallest?": {
+  "answer": "jaipur",
+  "raw": "jaipur",
+  "ms": 9808.4,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1164,
+   "total_tokens": 1166
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-401-q01|Which bar is the shortest?": {
+  "answer": "pune",
+  "raw": "pune",
+  "ms": 5217.1,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1164,
+   "total_tokens": 1166
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-401-q02|What is the value of the bar labelled Surat?": {
+  "answer": "27",
+  "raw": "27",
+  "ms": 981.7,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-401-q03|How many bars are shown in the chart?": {
+  "answer": "7",
+  "raw": "7",
+  "ms": 7397.7,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-401-q04|What is the difference between the values of Nashik and Mumbai?": {
+  "answer": "38",
+  "raw": "38",
+  "ms": 3909.9,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1159,
+   "total_tokens": 1161
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-401-q05|Which has the higher value, Nashik or Mumbai?": {
+  "answer": "mumbai",
+  "raw": "mumbai",
+  "ms": 3346.7,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1157,
+   "total_tokens": 1159
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-400-q00|Which slice of the pie chart is the largest?": {
+  "answer": "hockey",
+  "raw": "Hockey",
+  "ms": 20198.8,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1166,
+   "total_tokens": 1167
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-400-q01|What percentage of the pie does Rowing represent?": {
+  "answer": "5",
+  "raw": "5",
+  "ms": 4210.0,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-400-q02|How many slices does the pie chart have?": {
+  "answer": "6",
+  "raw": "6",
+  "ms": 9135.0,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-400-q03|What is the combined percentage of Tennis and Fencing?": {
+  "answer": "30",
+  "raw": "30",
+  "ms": 5477.4,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1157,
+   "total_tokens": 1159
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-400-q03#probe|What percentage of the pie does Tennis represent?": {
+  "answer": "9",
+  "raw": "9",
+  "ms": 3879.9,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-400-q03#probe|What percentage of the pie does Fencing represent?": {
+  "answer": "15",
+  "raw": "15",
+  "ms": 5169.3,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-401-q00|Which slice of the pie chart is the largest?": {
+  "answer": "thane",
+  "raw": "Thane",
+  "ms": 4250.4,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1171,
+   "total_tokens": 1173
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-401-q01|What percentage of the pie does Mumbai represent?": {
+  "answer": "5",
+  "raw": "5",
+  "ms": 4190.2,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-401-q02|How many slices does the pie chart have?": {
+  "answer": "6",
+  "raw": "6",
+  "ms": 1888.0,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-401-q03|What is the combined percentage of Kanpur and Mumbai?": {
+  "answer": "18",
+  "raw": "18",
+  "ms": 6260.7,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-500-q00|Which bar is the tallest?": {
+  "answer": "rowing",
+  "raw": "rowing",
+  "ms": 10176.5,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1166,
+   "total_tokens": 1168
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-500-q01|Which bar is the shortest?": {
+  "answer": "skating",
+  "raw": "skating",
+  "ms": 10249.5,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1166,
+   "total_tokens": 1168
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-500-q02|What is the value of the bar labelled Judo?": {
+  "answer": "69",
+  "raw": "69",
+  "ms": 4712.7,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-500-q03|How many bars are shown in the chart?": {
+  "answer": "9",
+  "raw": "9",
+  "ms": 1688.1,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-500-q04|What is the difference between the values of Diving and Polo?": {
+  "answer": "30",
+  "raw": "30",
+  "ms": 11570.3,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1158,
+   "total_tokens": 1160
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-500-q04#probe|What is the value of the bar labelled Diving?": {
+  "answer": "36",
+  "raw": "36",
+  "ms": 1938.5,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-500-q04#probe|What is the value of the bar labelled Polo?": {
+  "answer": "65",
+  "raw": "65",
+  "ms": 2686.6,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-500-q05|Which has the higher value, Diving or Polo?": {
+  "answer": "polo",
+  "raw": "polo",
+  "ms": 7706.6,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-501-q00|Which bar is the tallest?": {
+  "answer": "fencing",
+  "raw": "fencing",
+  "ms": 5520.6,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1166,
+   "total_tokens": 1168
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-501-q01|Which bar is the shortest?": {
+  "answer": "squash",
+  "raw": "Squash",
+  "ms": 3059.3,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1166,
+   "total_tokens": 1168
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-501-q02|What is the value of the bar labelled Hockey?": {
+  "answer": "47",
+  "raw": "47",
+  "ms": 4348.7,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-501-q03|How many bars are shown in the chart?": {
+  "answer": "9",
+  "raw": "9",
+  "ms": 3516.5,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-501-q04|What is the difference between the values of Hockey and Judo?": {
+  "answer": "4",
+  "raw": "4",
+  "ms": 2028.1,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1158,
+   "total_tokens": 1159
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-501-q05|Which has the higher value, Hockey or Judo?": {
+  "answer": "hockey",
+  "raw": "hockey",
+  "ms": 7872.8,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1156,
+   "total_tokens": 1157
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-500-q00|Which slice of the pie chart is the largest?": {
+  "answer": "apple",
+  "raw": "Apple",
+  "ms": 5362.3,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1167,
+   "total_tokens": 1411
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-500-q01|What percentage of the pie does Grape represent?": {
+  "answer": "13",
+  "raw": "13",
+  "ms": 614.5,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1155,
+   "total_tokens": 1157
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-500-q02|How many slices does the pie chart have?": {
+  "answer": "8",
+  "raw": "8",
+  "ms": 6927.5,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-500-q03|What is the combined percentage of Melon and Guava?": {
+  "answer": "17",
+  "raw": "17",
+  "ms": 3651.6,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1157,
+   "total_tokens": 1159
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-500-q03#probe|What percentage of the pie does Melon represent?": {
+  "answer": "7",
+  "raw": "7",
+  "ms": 4664.3,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-500-q03#probe|What percentage of the pie does Guava represent?": {
+  "answer": "10",
+  "raw": "10",
+  "ms": 2509.3,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-501-q00|Which slice of the pie chart is the largest?": {
+  "answer": "date",
+  "raw": "Date",
+  "ms": 5965.1,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1167,
+   "total_tokens": 1168
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-501-q01|What percentage of the pie does Grape represent?": {
+  "answer": "10",
+  "raw": "10",
+  "ms": 2675.1,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1155,
+   "total_tokens": 1157
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-501-q02|How many slices does the pie chart have?": {
+  "answer": "8",
+  "raw": "8",
+  "ms": 1957.4,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-501-q03|What is the combined percentage of Date and Apricot?": {
+  "answer": "25",
+  "raw": "25",
+  "ms": 8300.0,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1157,
+   "total_tokens": 1159
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-501-q03#probe|What percentage of the pie does Date represent?": {
+  "answer": "19",
+  "raw": "19",
+  "ms": 827.0,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1155,
+   "total_tokens": 1157
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-501-q03#probe|What percentage of the pie does Apricot represent?": {
+  "answer": "10",
+  "raw": "10",
+  "ms": 4683.2,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-600-q00|Which bar is the tallest?": {
+  "answer": "travel",
+  "raw": "travel",
+  "ms": 4985.8,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1169,
+   "total_tokens": 1170
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-600-q01|Which bar is the shortest?": {
+  "answer": "notes",
+  "raw": "notes",
+  "ms": 2337.6,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1169,
+   "total_tokens": 1170
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-600-q02|What is the value of the bar labelled Chat?": {
+  "answer": "75",
+  "raw": "75",
+  "ms": 4056.2,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-600-q03|How many bars are shown in the chart?": {
+  "answer": "11",
+  "raw": "11",
+  "ms": 4213.2,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1155,
+   "total_tokens": 1157
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-600-q04|What is the difference between the values of Chat and News?": {
+  "answer": "27.5",
+  "raw": "27.5",
+  "ms": 6303.7,
+  "usage": {
+   "completion_tokens": 4,
+   "prompt_tokens": 1158,
+   "total_tokens": 1162
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-600-q04#probe|What is the value of the bar labelled Chat?": {
+  "answer": "75",
+  "raw": "75",
+  "ms": 3340.0,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-600-q04#probe|What is the value of the bar labelled News?": {
+  "answer": "48",
+  "raw": "48",
+  "ms": 4874.9,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-600-q05|Which has the higher value, Chat or News?": {
+  "answer": "chat",
+  "raw": "chat",
+  "ms": 1539.6,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-601-q00|Which bar is the tallest?": {
+  "answer": "litchi",
+  "raw": "litchi",
+  "ms": 15353.2,
+  "usage": {
+   "completion_tokens": 3,
+   "prompt_tokens": 1171,
+   "total_tokens": 1174
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-601-q01|Which bar is the shortest?": {
+  "answer": "apple",
+  "raw": "Apple",
+  "ms": 2216.0,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1171,
+   "total_tokens": 1172
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-601-q02|What is the value of the bar labelled Plum?": {
+  "answer": "61",
+  "raw": "61",
+  "ms": 9188.3,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-601-q03|How many bars are shown in the chart?": {
+  "answer": "11",
+  "raw": "11",
+  "ms": 938.8,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1155,
+   "total_tokens": 1157
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-601-q04|What is the difference between the values of Apple and Date?": {
+  "answer": "51",
+  "raw": "51",
+  "ms": 4685.7,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1158,
+   "total_tokens": 1160
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-601-q05|Which has the higher value, Apple or Date?": {
+  "answer": "date",
+  "raw": "date",
+  "ms": 3312.8,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-600-q00|Which slice of the pie chart is the largest?": {
+  "answer": "diving",
+  "raw": "diving",
+  "ms": 4656.4,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1169,
+   "total_tokens": 1170
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-600-q01|What percentage of the pie does Luge represent?": {
+  "answer": "6",
+  "raw": "6",
+  "ms": 3034.3,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1156,
+   "total_tokens": 1157
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-600-q02|How many slices does the pie chart have?": {
+  "answer": "8",
+  "raw": "8",
+  "ms": 4399.6,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-600-q03|What is the combined percentage of Judo and Squash?": {
+  "answer": "18",
+  "raw": "18",
+  "ms": 6508.8,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-600-q03#probe|What percentage of the pie does Judo represent?": {
+  "answer": "8",
+  "raw": "8",
+  "ms": 5390.6,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-600-q03#probe|What percentage of the pie does Squash represent?": {
+  "answer": "8",
+  "raw": "8",
+  "ms": 1654.7,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-601-q00|Which slice of the pie chart is the largest?": {
+  "answer": "apricot",
+  "raw": "apricot",
+  "ms": 10629.8,
+  "usage": {
+   "completion_tokens": 3,
+   "prompt_tokens": 1169,
+   "total_tokens": 1172
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-601-q01|What percentage of the pie does Papaya represent?": {
+  "answer": "14",
+  "raw": "14",
+  "ms": 9541.7,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-601-q02|How many slices does the pie chart have?": {
+  "answer": "8",
+  "raw": "8",
+  "ms": 2510.6,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-601-q03|What is the combined percentage of Litchi and Banana?": {
+  "answer": "20",
+  "raw": "20",
+  "ms": 4514.6,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1158,
+   "total_tokens": 1160
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-601-q03#probe|What percentage of the pie does Litchi represent?": {
+  "answer": "8",
+  "raw": "8",
+  "ms": 9950.2,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1157,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-601-q03#probe|What percentage of the pie does Banana represent?": {
+  "answer": "10",
+  "raw": "10",
+  "ms": 8084.4,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1155,
+   "total_tokens": 1157
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-700-q00|Which bar is the tallest?": {
+  "answer": "thane",
+  "raw": "thane",
+  "ms": 2104.3,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1182,
+   "total_tokens": 1183
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-700-q01|Which bar is the shortest?": {
+  "answer": "pune",
+  "raw": "pune",
+  "ms": 4793.4,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1182,
+   "total_tokens": 1184
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-700-q02|What is the value of the bar labelled Kochi?": {
+  "answer": "58",
+  "raw": "58",
+  "ms": 5791.5,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-700-q03|How many bars are shown in the chart?": {
+  "answer": "12",
+  "raw": "12",
+  "ms": 2117.3,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1155,
+   "total_tokens": 1157
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-700-q04|What is the difference between the values of Nashik and Kochi?": {
+  "answer": "8",
+  "raw": "8",
+  "ms": 4584.1,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1159,
+   "total_tokens": 1160
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-700-q05|Which has the higher value, Nashik or Kochi?": {
+  "answer": "kochi",
+  "raw": "kochi",
+  "ms": 7078.3,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1158,
+   "total_tokens": 1160
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-701-q00|Which bar is the tallest?": {
+  "answer": "kanpur",
+  "raw": "kanpur",
+  "ms": 1265.7,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1182,
+   "total_tokens": 1184
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-701-q01|Which bar is the shortest?": {
+  "answer": "nagpur",
+  "raw": "nagpur",
+  "ms": 5433.7,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1182,
+   "total_tokens": 1184
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-701-q02|What is the value of the bar labelled Madurai?": {
+  "answer": "63",
+  "raw": "63",
+  "ms": 2318.0,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1157,
+   "total_tokens": 1159
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-701-q03|How many bars are shown in the chart?": {
+  "answer": "12",
+  "raw": "12",
+  "ms": 6060.8,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1155,
+   "total_tokens": 1157
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-701-q04|What is the difference between the values of Nagpur and Kanpur?": {
+  "answer": "85",
+  "raw": "85",
+  "ms": 4089.8,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1158,
+   "total_tokens": 1160
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-701-q05|Which has the higher value, Nagpur or Kanpur?": {
+  "answer": "kanpur",
+  "raw": "Kanpur",
+  "ms": 3193.6,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1157,
+   "total_tokens": 1159
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-700-q00|Which slice of the pie chart is the largest?": {
+  "answer": "litchi",
+  "raw": "Litchi",
+  "ms": 7276.7,
+  "usage": {
+   "completion_tokens": 3,
+   "prompt_tokens": 1169,
+   "total_tokens": 1172
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-700-q01|What percentage of the pie does Mango represent?": {
+  "answer": "7",
+  "raw": "7",
+  "ms": 2897.4,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-700-q02|How many slices does the pie chart have?": {
+  "answer": "8",
+  "raw": "8",
+  "ms": 5154.6,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-700-q03|What is the combined percentage of Apricot and Banana?": {
+  "answer": "19",
+  "raw": "19",
+  "ms": 1222.1,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1157,
+   "total_tokens": 1159
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-701-q00|Which slice of the pie chart is the largest?": {
+  "answer": "skating",
+  "raw": "Skating",
+  "ms": 6667.0,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1167,
+   "total_tokens": 1169
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-701-q01|What percentage of the pie does Skating represent?": {
+  "answer": "20",
+  "raw": "20",
+  "ms": 883.2,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1155,
+   "total_tokens": 1157
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-701-q02|How many slices does the pie chart have?": {
+  "answer": "8",
+  "raw": "8",
+  "ms": 8295.1,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-701-q03|What is the combined percentage of Karate and Squash?": {
+  "answer": "25",
+  "raw": "25",
+  "ms": 1026.5,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-800-q00|Which bar is the tallest?": {
+  "answer": "apple",
+  "raw": "Apple",
+  "ms": 5253.1,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1179,
+   "total_tokens": 1180
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-800-q01|Which bar is the shortest?": {
+  "answer": "pear",
+  "raw": "pear",
+  "ms": 7417.9,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1179,
+   "total_tokens": 1180
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-800-q02|What is the value of the bar labelled Peach?": {
+  "answer": "27",
+  "raw": "27",
+  "ms": 3286.2,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-800-q03|How many bars are shown in the chart?": {
+  "answer": "15",
+  "raw": "15",
+  "ms": 5799.0,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1155,
+   "total_tokens": 1157
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-800-q04|What is the difference between the values of Guava and Papaya?": {
+  "answer": "5",
+  "raw": "5",
+  "ms": 3635.0,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1160,
+   "total_tokens": 1161
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-800-q04#probe|What is the value of the bar labelled Guava?": {
+  "answer": "17",
+  "raw": "17",
+  "ms": 6191.9,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1157,
+   "total_tokens": 1159
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-800-q04#probe|What is the value of the bar labelled Papaya?": {
+  "answer": "19",
+  "raw": "19",
+  "ms": 2792.6,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1157,
+   "total_tokens": 1159
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-800-q05|Which has the higher value, Guava or Papaya?": {
+  "answer": "papaya",
+  "raw": "papaya",
+  "ms": 6001.1,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1157,
+   "total_tokens": 1159
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-801-q00|Which bar is the tallest?": {
+  "answer": "kanpur",
+  "raw": "kanpur",
+  "ms": 2967.7,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1189,
+   "total_tokens": 1191
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-801-q01|Which bar is the shortest?": {
+  "answer": "pune",
+  "raw": "pune",
+  "ms": 2231.1,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1189,
+   "total_tokens": 1191
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-801-q02|What is the value of the bar labelled Patna?": {
+  "answer": "12",
+  "raw": "12",
+  "ms": 5551.8,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-801-q03|How many bars are shown in the chart?": {
+  "answer": "14",
+  "raw": "14",
+  "ms": 3729.7,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1155,
+   "total_tokens": 1157
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-801-q04|What is the difference between the values of Indore and Kochi?": {
+  "answer": "26",
+  "raw": "26",
+  "ms": 3336.2,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1158,
+   "total_tokens": 1160
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-801-q05|Which has the higher value, Indore or Kochi?": {
+  "answer": "indore",
+  "raw": "indore",
+  "ms": 10338.3,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1157,
+   "total_tokens": 1159
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-800-q00|Which slice of the pie chart is the largest?": {
+  "answer": "cherry",
+  "raw": "Cherry",
+  "ms": 2895.3,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1169,
+   "total_tokens": 1170
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-800-q01|What percentage of the pie does Papaya represent?": {
+  "answer": "12",
+  "raw": "12",
+  "ms": 8452.8,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-800-q02|How many slices does the pie chart have?": {
+  "answer": "8",
+  "raw": "8",
+  "ms": 2430.9,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-800-q03|What is the combined percentage of Cherry and Date?": {
+  "answer": "26",
+  "raw": "26",
+  "ms": 10625.5,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-800-q03#probe|What percentage of the pie does Cherry represent?": {
+  "answer": "20",
+  "raw": "20",
+  "ms": 8305.2,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1155,
+   "total_tokens": 1157
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-800-q03#probe|What percentage of the pie does Date represent?": {
+  "answer": "6",
+  "raw": "6",
+  "ms": 8573.8,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-801-q00|Which slice of the pie chart is the largest?": {
+  "answer": "guava",
+  "raw": "Guava",
+  "ms": 3140.0,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1169,
+   "total_tokens": 1171
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-801-q01|What percentage of the pie does Litchi represent?": {
+  "answer": "12",
+  "raw": "12",
+  "ms": 1671.9,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1157,
+   "total_tokens": 1159
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-801-q02|How many slices does the pie chart have?": {
+  "answer": "8",
+  "raw": "8",
+  "ms": 6096.9,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-801-q03|What is the combined percentage of Grape and Guava?": {
+  "answer": "30",
+  "raw": "30",
+  "ms": 4742.9,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1157,
+   "total_tokens": 1159
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-801-q03#probe|What percentage of the pie does Grape represent?": {
+  "answer": "7",
+  "raw": "7",
+  "ms": 1837.6,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|pie-s42-801-q03#probe|What percentage of the pie does Guava represent?": {
+  "answer": "20",
+  "raw": "20",
+  "ms": 10887.2,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-400-q00|How many orange shapes are in the image?": {
+  "answer": "3",
+  "raw": "3",
+  "ms": 5766.5,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-300-q03|What colour is the leftmost shape?": {
+  "answer": "blue",
+  "raw": "blue",
+  "ms": 4471.8,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1160,
+   "total_tokens": 1161
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-400-q04|What shape is the rightmost object?": {
+  "answer": "triangle",
+  "raw": "triangle",
+  "ms": 4058.2,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1157,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-301-q05|What colour is the topmost shape?": {
+  "answer": "purple",
+  "raw": "purple",
+  "ms": 6613.9,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1160,
+   "total_tokens": 1161
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-500-q06|How many shapes are to the left of the green triangle?": {
+  "answer": "0",
+  "raw": "0",
+  "ms": 7865.0,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1158,
+   "total_tokens": 1159
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-401-q06|What colour is the largest shape in the image?": {
+  "answer": "orange",
+  "raw": "orange",
+  "ms": 5778.1,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1163,
+   "total_tokens": 1164
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-401-q04|What shape is the rightmost object?": {
+  "answer": "circle",
+  "raw": "circle",
+  "ms": 5452.7,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1157,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-400-q07|How many shapes are to the left of the blue triangle?": {
+  "answer": "5",
+  "raw": "5",
+  "ms": 4828.1,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1158,
+   "total_tokens": 1159
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-701-q02|How many shapes are in the image in total?": {
+  "answer": "13",
+  "raw": "13",
+  "ms": 5353.4,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1402
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-801-q04|What shape is the rightmost object?": {
+  "answer": "diamond",
+  "raw": "diamond",
+  "ms": 5977.0,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1157,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-700-q06|What colour is the largest shape in the image?": {
+  "answer": "yellow",
+  "raw": "yellow",
+  "ms": 1968.4,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1163,
+   "total_tokens": 1164
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-900-q00|Which bar is the tallest?": {
+  "answer": "cycling",
+  "raw": "cycling",
+  "ms": 6753.9,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-901-q00|Which bar is the tallest?": {
+  "answer": "indore",
+  "raw": "indore",
+  "ms": 8316.5,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-902-q00|Which bar is the tallest?": {
+  "answer": "apple",
+  "raw": "Apple",
+  "ms": 5428.9,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1161,
+   "total_tokens": 1162
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-903-q00|Which bar is the tallest?": {
+  "answer": "wallet",
+  "raw": "wallet",
+  "ms": 9940.9,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1161,
+   "total_tokens": 1162
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-904-q00|Which bar is the tallest?": {
+  "answer": "files",
+  "raw": "Files",
+  "ms": 5902.4,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1153,
+   "total_tokens": 1154
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-905-q00|Which bar is the tallest?": {
+  "answer": "squash",
+  "raw": "Squash",
+  "ms": 6167.8,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1162,
+   "total_tokens": 1164
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-906-q00|Which bar is the tallest?": {
+  "answer": "mango",
+  "raw": "mango",
+  "ms": 3839.3,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1153,
+   "total_tokens": 1154
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-907-q00|Which bar is the tallest?": {
+  "answer": "patna",
+  "raw": "patna",
+  "ms": 13435.9,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1171,
+   "total_tokens": 1173
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-908-q00|Which bar is the tallest?": {
+  "answer": "date",
+  "raw": "date",
+  "ms": 1281.6,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1165,
+   "total_tokens": 1166
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-909-q00|Which bar is the tallest?": {
+  "answer": "judo",
+  "raw": "judo",
+  "ms": 5998.2,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1157,
+   "total_tokens": 1159
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-910-q00|Which bar is the tallest?": {
+  "answer": "banana",
+  "raw": "banana",
+  "ms": 7051.1,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1161,
+   "total_tokens": 1162
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-910-q04|What is the difference between the values of Lemon and Pear?": {
+  "answer": "21",
+  "raw": "21",
+  "ms": 9810.0,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1158,
+   "total_tokens": 1160
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-911-q00|Which bar is the tallest?": {
+  "answer": "judo",
+  "raw": "judo",
+  "ms": 5768.5,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1160,
+   "total_tokens": 1162
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-912-q00|Which bar is the tallest?": {
+  "answer": "fig",
+  "raw": "Fig",
+  "ms": 5984.3,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1165,
+   "total_tokens": 1166
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-913-q00|Which bar is the tallest?": {
+  "answer": "skating",
+  "raw": "skating",
+  "ms": 6324.7,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1164,
+   "total_tokens": 1166
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-914-q00|Which bar is the tallest?": {
+  "answer": "banana",
+  "raw": "Banana",
+  "ms": 6107.9,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1163,
+   "total_tokens": 1164
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-900-twin-q00|Which bar is the tallest?": {
+  "answer": "fencing",
+  "raw": "fencing",
+  "ms": 3833.1,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1155,
+   "total_tokens": 1157
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-901-twin-q00|Which bar is the tallest?": {
+  "answer": "nagpur",
+  "raw": "nagpur",
+  "ms": 3339.2,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-902-twin-q00|Which bar is the tallest?": {
+  "answer": "peach",
+  "raw": "peach",
+  "ms": 7574.2,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1161,
+   "total_tokens": 1162
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-903-twin-q00|Which bar is the tallest?": {
+  "answer": "travel",
+  "raw": "Travel",
+  "ms": 2018.2,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1161,
+   "total_tokens": 1162
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-904-twin-q00|Which bar is the tallest?": {
+  "answer": "news",
+  "raw": "news",
+  "ms": 9358.5,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1153,
+   "total_tokens": 1154
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-905-twin-q00|Which bar is the tallest?": {
+  "answer": "hockey",
+  "raw": "hockey",
+  "ms": 5993.1,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1162,
+   "total_tokens": 1163
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-906-twin-q00|Which bar is the tallest?": {
+  "answer": "banana",
+  "raw": "banana",
+  "ms": 8654.3,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1153,
+   "total_tokens": 1154
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-907-twin-q00|Which bar is the tallest?": {
+  "answer": "chennai",
+  "raw": "chennai",
+  "ms": 5834.9,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1171,
+   "total_tokens": 1173
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-908-twin-q00|Which bar is the tallest?": {
+  "answer": "apple",
+  "raw": "apple",
+  "ms": 5507.7,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1165,
+   "total_tokens": 1166
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-909-twin-q00|Which bar is the tallest?": {
+  "answer": "luge",
+  "raw": "luge",
+  "ms": 6605.6,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1157,
+   "total_tokens": 1159
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-910-twin-q00|Which bar is the tallest?": {
+  "answer": "lemon",
+  "raw": "lemon",
+  "ms": 5749.4,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1161,
+   "total_tokens": 1162
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-910-twin-q04|What is the difference between the values of Lemon and Pear?": {
+  "answer": "33",
+  "raw": "33",
+  "ms": 962.2,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1158,
+   "total_tokens": 1160
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-911-twin-q00|Which bar is the tallest?": {
+  "answer": "diving",
+  "raw": "diving",
+  "ms": 8245.5,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1160,
+   "total_tokens": 1161
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-912-twin-q00|Which bar is the tallest?": {
+  "answer": "litchi",
+  "raw": "Litchi",
+  "ms": 5308.7,
+  "usage": {
+   "completion_tokens": 3,
+   "prompt_tokens": 1165,
+   "total_tokens": 1168
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-913-twin-q00|Which bar is the tallest?": {
+  "answer": "hockey",
+  "raw": "hockey",
+  "ms": 1824.1,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1164,
+   "total_tokens": 1165
+  }
+ },
+ "gemini-3.5-flash-lite|bar-s42-914-twin-q00|Which bar is the tallest?": {
+  "answer": "grape",
+  "raw": "grape",
+  "ms": 11505.4,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1163,
+   "total_tokens": 1165
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-100-q00|How many yellow shapes are in the image?": {
+  "answer": "1",
+  "raw": "1",
+  "ms": 3603.2,
+  "usage": {
+   "completion_tokens": 0,
+   "prompt_tokens": 1155,
+   "total_tokens": 1258
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-100-q01|How many circles are in the image?": {
+  "answer": "1",
+  "raw": "1",
+  "ms": 2080.1,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1154,
+   "total_tokens": 1155
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-100-q02|How many shapes are in the image in total?": {
+  "answer": "3",
+  "raw": "3",
+  "ms": 3608.7,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1156,
+   "total_tokens": 1157
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-100-q03|What colour is the leftmost shape?": {
+  "answer": "yellow",
+  "raw": "yellow",
+  "ms": 3843.3,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1160,
+   "total_tokens": 1161
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-100-q04|What shape is the rightmost object?": {
+  "answer": "circle",
+  "raw": "circle",
+  "ms": 4787.7,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1157,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-100-q05|What colour is the topmost shape?": {
+  "answer": "green",
+  "raw": "green",
+  "ms": 3465.4,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1160,
+   "total_tokens": 1161
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-200-q00|How many green shapes are in the image?": {
+  "answer": "1",
+  "raw": "1",
+  "ms": 4765.6,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-200-q01|How many triangles are in the image?": {
+  "answer": "1",
+  "raw": "1",
+  "ms": 2931.6,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1154,
+   "total_tokens": 1155
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-200-q02|How many shapes are in the image in total?": {
+  "answer": "4",
+  "raw": "4",
+  "ms": 4651.1,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1156,
+   "total_tokens": 1157
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-200-q03|What colour is the leftmost shape?": {
+  "answer": "orange",
+  "raw": "orange",
+  "ms": 3505.6,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1160,
+   "total_tokens": 1161
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-200-q04|What shape is the rightmost object?": {
+  "answer": "square",
+  "raw": "square",
+  "ms": 5562.7,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1157,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-200-q05|What colour is the topmost shape?": {
+  "answer": "purple",
+  "raw": "purple",
+  "ms": 2651.6,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1160,
+   "total_tokens": 1161
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-300-q00|How many orange shapes are in the image?": {
+  "answer": "3",
+  "raw": "3",
+  "ms": 4306.5,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-300-q01|How many diamonds are in the image?": {
+  "answer": "2",
+  "raw": "2",
+  "ms": 3331.8,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1154,
+   "total_tokens": 1231
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-300-q02|How many shapes are in the image in total?": {
+  "answer": "5",
+  "raw": "5",
+  "ms": 4079.5,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1156,
+   "total_tokens": 1157
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-300-q04|What shape is the rightmost object?": {
+  "answer": "diamond",
+  "raw": "diamond",
+  "ms": 4002.3,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1157,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-300-q05|What colour is the topmost shape?": {
+  "answer": "blue",
+  "raw": "blue",
+  "ms": 3727.0,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1160,
+   "total_tokens": 1161
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-400-q01|How many triangles are in the image?": {
+  "answer": "4",
+  "raw": "4",
+  "ms": 4787.5,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1154,
+   "total_tokens": 1155
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-400-q02|How many shapes are in the image in total?": {
+  "answer": "6",
+  "raw": "6",
+  "ms": 3345.9,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1156,
+   "total_tokens": 1157
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-400-q03|What colour is the leftmost shape?": {
+  "answer": "yellow",
+  "raw": "yellow",
+  "ms": 3883.2,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1160,
+   "total_tokens": 1161
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-400-q05|What colour is the topmost shape?": {
+  "answer": "blue",
+  "raw": "blue",
+  "ms": 4749.1,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1160,
+   "total_tokens": 1161
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-500-q00|How many green shapes are in the image?": {
+  "answer": "2",
+  "raw": "2",
+  "ms": 4527.0,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1223
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-500-q01|How many diamonds are in the image?": {
+  "answer": "2",
+  "raw": "2",
+  "ms": 3713.0,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1154,
+   "total_tokens": 1305
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-500-q02|How many shapes are in the image in total?": {
+  "answer": "8",
+  "raw": "8",
+  "ms": 3573.6,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1156,
+   "total_tokens": 1157
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-500-q03|What colour is the leftmost shape?": {
+  "answer": "green",
+  "raw": "green",
+  "ms": 3707.8,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1160,
+   "total_tokens": 1161
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-500-q04|What shape is the rightmost object?": {
+  "answer": "diamond",
+  "raw": "diamond",
+  "ms": 4344.1,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1157,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-500-q05|What colour is the topmost shape?": {
+  "answer": "purple",
+  "raw": "purple",
+  "ms": 3592.2,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1160,
+   "total_tokens": 1161
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-600-q00|How many blue shapes are in the image?": {
+  "answer": "3",
+  "raw": "3",
+  "ms": 5198.9,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-600-q01|How many diamonds are in the image?": {
+  "answer": "2",
+  "raw": "2",
+  "ms": 3794.4,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1154,
+   "total_tokens": 1155
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-600-q02|How many shapes are in the image in total?": {
+  "answer": "11",
+  "raw": "11",
+  "ms": 5415.1,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-600-q03|What colour is the leftmost shape?": {
+  "answer": "blue",
+  "raw": "blue",
+  "ms": 5162.9,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1160,
+   "total_tokens": 1161
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-600-q04|What shape is the rightmost object?": {
+  "answer": "triangle",
+  "raw": "triangle",
+  "ms": 4072.4,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1157,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-600-q05|What colour is the topmost shape?": {
+  "answer": "orange",
+  "raw": "orange",
+  "ms": 5884.2,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1160,
+   "total_tokens": 1161
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-700-q00|How many orange shapes are in the image?": {
+  "answer": "4",
+  "raw": "4",
+  "ms": 2411.5,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1156
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-700-q01|How many diamonds are in the image?": {
+  "answer": "3",
+  "raw": "3",
+  "ms": 4366.8,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1154,
+   "total_tokens": 1155
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-700-q02|How many shapes are in the image in total?": {
+  "answer": "12",
+  "raw": "12",
+  "ms": 3465.4,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-700-q03|What colour is the leftmost shape?": {
+  "answer": "orange",
+  "raw": "orange",
+  "ms": 4090.2,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1160,
+   "total_tokens": 1161
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-700-q04|What shape is the rightmost object?": {
+  "answer": "triangle",
+  "raw": "triangle",
+  "ms": 4449.8,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1157,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-700-q05|What colour is the topmost shape?": {
+  "answer": "orange",
+  "raw": "orange",
+  "ms": 3649.0,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1160,
+   "total_tokens": 1161
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-800-q00|How many blue shapes are in the image?": {
+  "answer": "4",
+  "raw": "4",
+  "ms": 6966.8,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1155,
+   "total_tokens": 1402
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-800-q01|How many triangles are in the image?": {
+  "answer": "6",
+  "raw": "6",
+  "ms": 1568.5,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1154,
+   "total_tokens": 1155
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-800-q02|How many shapes are in the image in total?": {
+  "answer": "14",
+  "raw": "14",
+  "ms": 8113.5,
+  "usage": {
+   "completion_tokens": 2,
+   "prompt_tokens": 1156,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-800-q03|What colour is the leftmost shape?": {
+  "answer": "red",
+  "raw": "red",
+  "ms": 3302.6,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1160,
+   "total_tokens": 1161
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-800-q04|What shape is the rightmost object?": {
+  "answer": "square",
+  "raw": "square",
+  "ms": 2953.0,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1157,
+   "total_tokens": 1158
+  }
+ },
+ "gemini-3.5-flash-lite|scene-s42-800-q05|What colour is the topmost shape?": {
+  "answer": "green",
+  "raw": "green",
+  "ms": 4448.1,
+  "usage": {
+   "completion_tokens": 1,
+   "prompt_tokens": 1160,
+   "total_tokens": 1161
+  }
+ }
+}

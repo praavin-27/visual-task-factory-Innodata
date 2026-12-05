@@ -1,0 +1,53 @@
+{
+  "data": {
+    "chart_id": "pie-s42-301",
+    "columns": [],
+    "kind": "pie",
+    "labels": [
+      "Kanpur",
+      "Thane",
+      "Indore",
+      "Rajkot",
+      "Kochi",
+      "Patna"
+    ],
+    "series": {
+      "share": [
+        7,
+        36,
+        15,
+        16,
+        12,
+        14
+      ]
+    },
+    "theme": "city",
+    "title": "Average daily visitors",
+    "unit": "%"
+  },
+  "factors": {
+    "font_size": 12,
+    "n_elements": 6,
+    "noise": 0.0,
+    "value_labels": true
+  },
+  "geometry": {
+    "axes_px": [
+      18.0,
+      53.5,
+      622.0,
+      392.0
+    ]
+  },
+  "image": "pie-s42-301.png",
+  "image_sha256": "a5387386d9d596ecf3609f8327a23f110669c33b64098b8628c1859e31633b66",
+  "style": {
+    "font_size": 12,
+    "grid": true,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

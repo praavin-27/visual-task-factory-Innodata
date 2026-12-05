@@ -1,0 +1,54 @@
+{
+  "data": {
+    "chart_id": "bar-s42-021",
+    "columns": [],
+    "kind": "bar",
+    "labels": [
+      "Bhopal",
+      "Indore",
+      "Jaipur",
+      "Mumbai",
+      "Rajkot",
+      "Patna",
+      "Surat"
+    ],
+    "series": {
+      "value": [
+        40,
+        10,
+        58,
+        46,
+        91,
+        12,
+        51
+      ]
+    },
+    "theme": "city",
+    "title": "Average daily visitors",
+    "unit": "thousands"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      86.7,
+      56.3,
+      620.5,
+      368.9
+    ],
+    "y_range": [
+      0.0,
+      104.64999999999999
+    ]
+  },
+  "image": "bar-s42-021.png",
+  "image_sha256": "b2b04c7e9b89d261f5d3baeda9fb36e482a17be8ccf2627f5f33b61d3da2bfc2",
+  "style": {
+    "font_size": 13,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": false
+  }
+}

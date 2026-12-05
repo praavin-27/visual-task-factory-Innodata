@@ -1,0 +1,46 @@
+{
+  "data": {
+    "chart_id": "pie-s42-014",
+    "columns": [],
+    "kind": "pie",
+    "labels": [
+      "Bhopal",
+      "Delhi",
+      "Kanpur",
+      "Chennai",
+      "Madurai"
+    ],
+    "series": {
+      "share": [
+        29,
+        15,
+        16,
+        18,
+        22
+      ]
+    },
+    "theme": "city",
+    "title": "Average daily visitors",
+    "unit": "%"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      18.0,
+      53.5,
+      622.0,
+      393.2
+    ]
+  },
+  "image": "pie-s42-014.png",
+  "image_sha256": "5f1bfc02140207efe14ae94730c4cd59b598728bc58111f0511fb1dea33bad72",
+  "style": {
+    "font_size": 12,
+    "grid": true,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "dark2",
+    "truncated_axis": false,
+    "value_labels": false
+  }
+}

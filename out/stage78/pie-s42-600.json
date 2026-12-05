@@ -1,0 +1,58 @@
+{
+  "data": {
+    "chart_id": "pie-s42-600",
+    "columns": [],
+    "kind": "pie",
+    "labels": [
+      "Diving",
+      "Tennis",
+      "Squash",
+      "Curling",
+      "Luge",
+      "Boxing",
+      "Skating",
+      "Judo"
+    ],
+    "series": {
+      "share": [
+        19,
+        9,
+        7,
+        24,
+        6,
+        14,
+        13,
+        8
+      ]
+    },
+    "theme": "sport",
+    "title": "Medals won",
+    "unit": "%"
+  },
+  "factors": {
+    "font_size": 9,
+    "low_contrast": true,
+    "n_elements": 11,
+    "noise": 0.3,
+    "value_labels": false
+  },
+  "geometry": {
+    "axes_px": [
+      13.5,
+      45.0,
+      626.5,
+      401.8
+    ]
+  },
+  "image": "pie-s42-600.png",
+  "image_sha256": "cfeac266c3f944c41bc0210ad562a69b423e6d4289b06abcb64a1de0dbb0625f",
+  "style": {
+    "font_size": 9,
+    "grid": true,
+    "low_contrast": true,
+    "noise": 0.3,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": false
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "data": {
+    "chart_id": "pie-s42-000",
+    "columns": [],
+    "kind": "pie",
+    "labels": [
+      "Apple",
+      "Date",
+      "Melon",
+      "Plum",
+      "Guava"
+    ],
+    "series": {
+      "share": [
+        10,
+        15,
+        13,
+        35,
+        27
+      ]
+    },
+    "theme": "fruit",
+    "title": "Fruit sold share",
+    "unit": "%"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      16.5,
+      50.7,
+      623.5,
+      403.5
+    ]
+  },
+  "image": "pie-s42-000.png",
+  "image_sha256": "2dca81adfee61886980842011b72465f05d8ebc21a97535b5e140f2b3c012cde",
+  "style": {
+    "font_size": 11,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

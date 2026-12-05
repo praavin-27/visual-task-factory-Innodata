@@ -1,0 +1,50 @@
+{
+  "data": {
+    "chart_id": "bar-s42-003",
+    "columns": [],
+    "kind": "bar",
+    "labels": [
+      "Hockey",
+      "Diving",
+      "Fencing",
+      "Squash",
+      "Archery"
+    ],
+    "series": {
+      "value": [
+        70,
+        64,
+        92,
+        27,
+        90
+      ]
+    },
+    "theme": "sport",
+    "title": "Medals won",
+    "unit": "medals"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      81.3,
+      53.5,
+      622.0,
+      372.1
+    ],
+    "y_range": [
+      0.0,
+      105.8
+    ]
+  },
+  "image": "bar-s42-003.png",
+  "image_sha256": "4a23ef4adedd5b13eddcfb62ec1d187993264ed4399d539b2a2da4e156b21ca3",
+  "style": {
+    "font_size": 12,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "dark2",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

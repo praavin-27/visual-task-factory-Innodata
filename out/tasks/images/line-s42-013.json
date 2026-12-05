@@ -1,0 +1,66 @@
+{
+  "data": {
+    "chart_id": "line-s42-013",
+    "columns": [],
+    "kind": "line",
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun"
+    ],
+    "series": {
+      "South": [
+        49,
+        72,
+        55,
+        58,
+        52,
+        60
+      ],
+      "West": [
+        37,
+        24,
+        80,
+        52,
+        79,
+        66
+      ]
+    },
+    "theme": "city",
+    "title": "Average daily visitors by month",
+    "unit": "thousands"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      79.7,
+      56.3,
+      633.7,
+      368.9
+    ],
+    "legend_px": [
+      644.8,
+      56.3,
+      759.5,
+      123.5
+    ],
+    "y_range": [
+      21.2,
+      82.8
+    ]
+  },
+  "image": "line-s42-013.png",
+  "image_sha256": "01337624b2b4efbd5ff01ed4e4501ac6c0b4d3c4151175ca998db4a00ebefbde",
+  "style": {
+    "font_size": 13,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": false
+  }
+}

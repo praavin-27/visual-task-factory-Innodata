@@ -1,0 +1,66 @@
+{
+  "data": {
+    "chart_id": "line-s42-002",
+    "columns": [],
+    "kind": "line",
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun"
+    ],
+    "series": {
+      "East": [
+        31,
+        58,
+        21,
+        78,
+        53,
+        12
+      ],
+      "North": [
+        88,
+        43,
+        11,
+        14,
+        47,
+        79
+      ]
+    },
+    "theme": "sport",
+    "title": "Medals won by month",
+    "unit": "medals"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      74.7,
+      53.5,
+      645.5,
+      372.1
+    ],
+    "legend_px": [
+      656.9,
+      53.5,
+      761.3,
+      115.5
+    ],
+    "y_range": [
+      7.15,
+      91.85
+    ]
+  },
+  "image": "line-s42-002.png",
+  "image_sha256": "091fe97c620b68506be90c48db061a2189370de9eb26321f01e4c8441060f6a4",
+  "style": {
+    "font_size": 12,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": false
+  }
+}

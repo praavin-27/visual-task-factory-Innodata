@@ -1,0 +1,46 @@
+{
+  "data": {
+    "chart_id": "pie-s42-013",
+    "columns": [],
+    "kind": "pie",
+    "labels": [
+      "Banana",
+      "Date",
+      "Pear",
+      "Grape",
+      "Plum"
+    ],
+    "series": {
+      "share": [
+        6,
+        37,
+        12,
+        19,
+        26
+      ]
+    },
+    "theme": "fruit",
+    "title": "Fruit sold share",
+    "unit": "%"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      19.5,
+      56.3,
+      620.5,
+      389.9
+    ]
+  },
+  "image": "pie-s42-013.png",
+  "image_sha256": "081bfcfaa021d8a0fac54b894136ef1351b8a5fd09257c51f9192f7e56f9255d",
+  "style": {
+    "font_size": 13,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "dark2",
+    "truncated_axis": false,
+    "value_labels": false
+  }
+}

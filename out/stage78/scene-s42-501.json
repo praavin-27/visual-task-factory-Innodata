@@ -1,0 +1,99 @@
+{
+  "data": {
+    "height": 420,
+    "objects": [
+      {
+        "color": "orange",
+        "cx": 80,
+        "cy": 211,
+        "obj_id": 0,
+        "radius": 47,
+        "shape": "square",
+        "size": "large"
+      },
+      {
+        "color": "orange",
+        "cx": 207,
+        "cy": 211,
+        "obj_id": 1,
+        "radius": 39,
+        "shape": "triangle",
+        "size": "large"
+      },
+      {
+        "color": "red",
+        "cx": 209,
+        "cy": 87,
+        "obj_id": 2,
+        "radius": 19,
+        "shape": "square",
+        "size": "small"
+      },
+      {
+        "color": "yellow",
+        "cx": 319,
+        "cy": 337,
+        "obj_id": 3,
+        "radius": 23,
+        "shape": "circle",
+        "size": "small"
+      },
+      {
+        "color": "yellow",
+        "cx": 325,
+        "cy": 92,
+        "obj_id": 4,
+        "radius": 27,
+        "shape": "square",
+        "size": "small"
+      },
+      {
+        "color": "orange",
+        "cx": 434,
+        "cy": 83,
+        "obj_id": 5,
+        "radius": 26,
+        "shape": "diamond",
+        "size": "small"
+      },
+      {
+        "color": "yellow",
+        "cx": 444,
+        "cy": 216,
+        "obj_id": 6,
+        "radius": 28,
+        "shape": "diamond",
+        "size": "small"
+      },
+      {
+        "color": "yellow",
+        "cx": 563,
+        "cy": 212,
+        "obj_id": 7,
+        "radius": 21,
+        "shape": "diamond",
+        "size": "small"
+      },
+      {
+        "color": "blue",
+        "cx": 563,
+        "cy": 330,
+        "obj_id": 8,
+        "radius": 43,
+        "shape": "triangle",
+        "size": "large"
+      }
+    ],
+    "scene_id": "scene-s42-501",
+    "width": 640
+  },
+  "factors": {
+    "font_size": 10,
+    "n_elements": 9,
+    "noise": 0.15,
+    "value_labels": false
+  },
+  "image": "scene-s42-501.png",
+  "image_sha256": "01b6690322293e196bc37ae1b5ca7165abb1131f20fc34287d2c699e7caabed2",
+  "kind": "scene"
+}

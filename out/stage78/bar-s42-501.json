@@ -1,0 +1,63 @@
+{
+  "data": {
+    "chart_id": "bar-s42-501",
+    "columns": [],
+    "kind": "bar",
+    "labels": [
+      "Karate",
+      "Fencing",
+      "Polo",
+      "Hockey",
+      "Archery",
+      "Squash",
+      "Curling",
+      "Judo",
+      "Rowing"
+    ],
+    "series": {
+      "value": [
+        54,
+        94,
+        44,
+        47,
+        70,
+        40,
+        87,
+        43,
+        50
+      ]
+    },
+    "theme": "sport",
+    "title": "Medals won",
+    "unit": "medals"
+  },
+  "factors": {
+    "font_size": 10,
+    "n_elements": 9,
+    "noise": 0.15,
+    "value_labels": false
+  },
+  "geometry": {
+    "axes_px": [
+      70.3,
+      47.8,
+      625.0,
+      378.5
+    ],
+    "y_range": [
+      0.0,
+      108.1
+    ]
+  },
+  "image": "bar-s42-501.png",
+  "image_sha256": "5fd02882ec441aa4ceca0ef378129b345c6b8d316a190826a9647ffab9f28a4b",
+  "style": {
+    "font_size": 10,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.15,
+    "palette": "dark2",
+    "truncated_axis": false,
+    "value_labels": false
+  }
+}

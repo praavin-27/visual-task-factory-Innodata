@@ -1,0 +1,44 @@
+{
+  "data": {
+    "chart_id": "pie-s42-001",
+    "columns": [],
+    "kind": "pie",
+    "labels": [
+      "Hockey",
+      "Archery",
+      "Judo",
+      "Skating"
+    ],
+    "series": {
+      "share": [
+        38,
+        20,
+        31,
+        11
+      ]
+    },
+    "theme": "sport",
+    "title": "Medals won",
+    "unit": "%"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      16.5,
+      50.7,
+      623.5,
+      395.5
+    ]
+  },
+  "image": "pie-s42-001.png",
+  "image_sha256": "7c46a3f14ec6625fcad08484335876acdd2704a63e07e7a5ee502423ffd158b8",
+  "style": {
+    "font_size": 11,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "dark2",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

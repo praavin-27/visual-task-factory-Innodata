@@ -1,0 +1,48 @@
+{
+  "data": {
+    "chart_id": "bar-s42-900-twin",
+    "kind": "bar",
+    "theme": "sport",
+    "title": "Medals won",
+    "unit": "medals",
+    "labels": [
+      "Cycling",
+      "Fencing",
+      "Tennis",
+      "Curling"
+    ],
+    "series": {
+      "value": [
+        66,
+        76,
+        30,
+        44
+      ]
+    },
+    "columns": []
+  },
+  "style": {
+    "palette": "blue-orange",
+    "grid": false,
+    "value_labels": true,
+    "font_size": 11,
+    "truncated_axis": false,
+    "low_contrast": false,
+    "noise": 0.0
+  },
+  "geometry": {
+    "axes_px": [
+      69.8,
+      50.7,
+      623.5,
+      375.3
+    ],
+    "y_range": [
+      0.0,
+      87.39999999999999
+    ]
+  },
+  "factors": {},
+  "image": "bar-s42-900-twin.png",
+  "image_sha256": "e5367727a292da76cb0efce06e92a6dd6d3f2c2f3983c48fecf8de4cd1e65599"
+}

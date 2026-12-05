@@ -1,0 +1,48 @@
+{
+  "data": {
+    "chart_id": "pie-s42-002",
+    "columns": [],
+    "kind": "pie",
+    "labels": [
+      "Nashik",
+      "Thane",
+      "Kanpur",
+      "Rajkot",
+      "Nagpur",
+      "Madurai"
+    ],
+    "series": {
+      "share": [
+        17,
+        8,
+        9,
+        28,
+        25,
+        13
+      ]
+    },
+    "theme": "city",
+    "title": "Average daily visitors",
+    "unit": "%"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      18.0,
+      53.5,
+      622.0,
+      393.2
+    ]
+  },
+  "image": "pie-s42-002.png",
+  "image_sha256": "4e09ceeb22331a0482069a5561f9860db165c941a9af4d6345674206da8b40ae",
+  "style": {
+    "font_size": 12,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": false
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "data": {
+    "chart_id": "bar-s42-903-twin",
+    "kind": "bar",
+    "theme": "app",
+    "title": "Daily active users",
+    "unit": "thousands",
+    "labels": [
+      "Travel",
+      "Files",
+      "Weather",
+      "Health",
+      "Photos",
+      "Wallet",
+      "Games"
+    ],
+    "series": {
+      "value": [
+        96,
+        39,
+        45,
+        84,
+        62,
+        86,
+        25
+      ]
+    },
+    "columns": []
+  },
+  "style": {
+    "palette": "dark2",
+    "grid": true,
+    "value_labels": true,
+    "font_size": 11,
+    "truncated_axis": false,
+    "low_contrast": false,
+    "noise": 0.0
+  },
+  "geometry": {
+    "axes_px": [
+      75.8,
+      50.7,
+      623.5,
+      375.3
+    ],
+    "y_range": [
+      0.0,
+      110.39999999999999
+    ]
+  },
+  "factors": {},
+  "image": "bar-s42-903-twin.png",
+  "image_sha256": "59f65abb1af9b16402f75be14810f5c4237e00455b8b7b49f00c0dc04d04e575"
+}

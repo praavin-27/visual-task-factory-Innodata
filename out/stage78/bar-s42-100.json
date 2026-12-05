@@ -1,0 +1,51 @@
+{
+  "data": {
+    "chart_id": "bar-s42-100",
+    "columns": [],
+    "kind": "bar",
+    "labels": [
+      "Mango",
+      "Plum",
+      "Grape"
+    ],
+    "series": {
+      "value": [
+        45,
+        88,
+        59
+      ]
+    },
+    "theme": "fruit",
+    "title": "Fruit sold per day",
+    "unit": "kg"
+  },
+  "factors": {
+    "font_size": 14,
+    "n_elements": 3,
+    "noise": 0.0,
+    "value_labels": true
+  },
+  "geometry": {
+    "axes_px": [
+      92.2,
+      59.2,
+      619.0,
+      365.8
+    ],
+    "y_range": [
+      0.0,
+      101.19999999999999
+    ]
+  },
+  "image": "bar-s42-100.png",
+  "image_sha256": "505eeeb78aa915f9b38e9453eda94a50a5ded81378b3ffd8a4d1c600dbf39bd0",
+  "style": {
+    "font_size": 14,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "dark2",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

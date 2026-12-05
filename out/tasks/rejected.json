@@ -1,0 +1,698 @@
+[
+  {
+    "task_id": "table-s42-001-q00",
+    "template": "table_cell",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-001-q01",
+    "template": "table_col_max",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-001-q02",
+    "template": "table_rows",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-001-q03",
+    "template": "table_difference",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-002-q00",
+    "template": "table_cell",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-002-q01",
+    "template": "table_col_max",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-002-q02",
+    "template": "table_rows",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-002-q03",
+    "template": "table_difference",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-006-q00",
+    "template": "table_cell",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-006-q01",
+    "template": "table_col_max",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-006-q02",
+    "template": "table_rows",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-006-q03",
+    "template": "table_difference",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-013-q00",
+    "template": "table_cell",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-013-q01",
+    "template": "table_col_max",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-013-q02",
+    "template": "table_rows",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-013-q03",
+    "template": "table_difference",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-017-q00",
+    "template": "table_cell",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-017-q01",
+    "template": "table_col_max",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-017-q02",
+    "template": "table_rows",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-017-q03",
+    "template": "table_difference",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-018-q00",
+    "template": "table_cell",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-018-q01",
+    "template": "table_col_max",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-018-q02",
+    "template": "table_rows",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-018-q03",
+    "template": "table_difference",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-019-q00",
+    "template": "table_cell",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-019-q01",
+    "template": "table_col_max",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-019-q02",
+    "template": "table_rows",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-019-q03",
+    "template": "table_difference",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-022-q00",
+    "template": "table_cell",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-022-q01",
+    "template": "table_col_max",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-022-q02",
+    "template": "table_rows",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "table-s42-022-q03",
+    "template": "table_difference",
+    "reason": "source_ocr_unconfirmed",
+    "detail": "the image did not match its data"
+  },
+  {
+    "task_id": "line-s42-000-q03",
+    "template": "line_series_count",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 71% on template line_series_count"
+  },
+  {
+    "task_id": "line-s42-001-q03",
+    "template": "line_series_count",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 71% on template line_series_count"
+  },
+  {
+    "task_id": "line-s42-002-q03",
+    "template": "line_series_count",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 71% on template line_series_count"
+  },
+  {
+    "task_id": "line-s42-003-q03",
+    "template": "line_series_count",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 71% on template line_series_count"
+  },
+  {
+    "task_id": "line-s42-004-q03",
+    "template": "line_series_count",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 71% on template line_series_count"
+  },
+  {
+    "task_id": "line-s42-005-q03",
+    "template": "line_series_count",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 71% on template line_series_count"
+  },
+  {
+    "task_id": "line-s42-006-q03",
+    "template": "line_series_count",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 71% on template line_series_count"
+  },
+  {
+    "task_id": "line-s42-007-q03",
+    "template": "line_series_count",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 71% on template line_series_count"
+  },
+  {
+    "task_id": "line-s42-008-q03",
+    "template": "line_series_count",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 71% on template line_series_count"
+  },
+  {
+    "task_id": "line-s42-009-q03",
+    "template": "line_series_count",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 71% on template line_series_count"
+  },
+  {
+    "task_id": "line-s42-010-q03",
+    "template": "line_series_count",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 71% on template line_series_count"
+  },
+  {
+    "task_id": "line-s42-011-q03",
+    "template": "line_series_count",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 71% on template line_series_count"
+  },
+  {
+    "task_id": "line-s42-012-q03",
+    "template": "line_series_count",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 71% on template line_series_count"
+  },
+  {
+    "task_id": "line-s42-013-q03",
+    "template": "line_series_count",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 71% on template line_series_count"
+  },
+  {
+    "task_id": "line-s42-014-q03",
+    "template": "line_series_count",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 71% on template line_series_count"
+  },
+  {
+    "task_id": "line-s42-015-q03",
+    "template": "line_series_count",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 71% on template line_series_count"
+  },
+  {
+    "task_id": "line-s42-016-q03",
+    "template": "line_series_count",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 71% on template line_series_count"
+  },
+  {
+    "task_id": "line-s42-017-q03",
+    "template": "line_series_count",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 71% on template line_series_count"
+  },
+  {
+    "task_id": "line-s42-018-q03",
+    "template": "line_series_count",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 71% on template line_series_count"
+  },
+  {
+    "task_id": "line-s42-019-q03",
+    "template": "line_series_count",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 71% on template line_series_count"
+  },
+  {
+    "task_id": "line-s42-020-q03",
+    "template": "line_series_count",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 71% on template line_series_count"
+  },
+  {
+    "task_id": "line-s42-021-q03",
+    "template": "line_series_count",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 71% on template line_series_count"
+  },
+  {
+    "task_id": "line-s42-022-q03",
+    "template": "line_series_count",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 71% on template line_series_count"
+  },
+  {
+    "task_id": "line-s42-023-q03",
+    "template": "line_series_count",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 71% on template line_series_count"
+  },
+  {
+    "task_id": "scene-s42-000-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-000-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-001-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-001-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-002-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-002-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-003-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-003-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-004-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-004-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-005-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-005-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-006-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-006-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-007-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-007-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-008-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-008-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-009-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-009-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-010-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-010-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-011-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-011-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-012-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-012-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-013-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-013-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-014-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-014-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-015-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-015-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-016-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-016-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-017-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-017-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-018-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-018-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-019-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-019-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-020-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-020-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-021-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-021-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-022-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-022-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-023-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-023-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-024-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-024-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-025-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-025-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-026-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-026-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-027-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-027-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-028-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-028-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  },
+  {
+    "task_id": "scene-s42-029-q00",
+    "template": "scene_count_color",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 63% on template scene_count_color"
+  },
+  {
+    "task_id": "scene-s42-029-q01",
+    "template": "scene_count_shape",
+    "reason": "blind_solvable",
+    "detail": "a blind solver scores 47% on template scene_count_shape"
+  }
+]

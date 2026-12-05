@@ -1,0 +1,52 @@
+{
+  "data": {
+    "chart_id": "bar-s42-911",
+    "columns": [],
+    "kind": "bar",
+    "labels": [
+      "Rowing",
+      "Boxing",
+      "Polo",
+      "Cycling",
+      "Judo",
+      "Diving"
+    ],
+    "series": {
+      "value": [
+        77,
+        57,
+        20,
+        72,
+        96,
+        83
+      ]
+    },
+    "theme": "sport",
+    "title": "Medals won",
+    "unit": "medals"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      81.3,
+      53.5,
+      622.0,
+      372.1
+    ],
+    "y_range": [
+      0.0,
+      110.39999999999999
+    ]
+  },
+  "image": "bar-s42-911.png",
+  "image_sha256": "4ce53e9137be47e73f3aa84094971685b4b2bd5823084d9c24bb65e7640e249a",
+  "style": {
+    "font_size": 12,
+    "grid": true,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": false
+  }
+}

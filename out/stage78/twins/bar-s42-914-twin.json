@@ -1,0 +1,56 @@
+{
+  "data": {
+    "chart_id": "bar-s42-914-twin",
+    "kind": "bar",
+    "theme": "fruit",
+    "title": "Fruit sold per day",
+    "unit": "kg",
+    "labels": [
+      "Fig",
+      "Melon",
+      "Papaya",
+      "Mango",
+      "Apple",
+      "Grape",
+      "Guava",
+      "Banana"
+    ],
+    "series": {
+      "value": [
+        53,
+        80,
+        13,
+        29,
+        52,
+        94,
+        46,
+        85
+      ]
+    },
+    "columns": []
+  },
+  "style": {
+    "palette": "blue-orange",
+    "grid": false,
+    "value_labels": true,
+    "font_size": 11,
+    "truncated_axis": false,
+    "low_contrast": false,
+    "noise": 0.0
+  },
+  "geometry": {
+    "axes_px": [
+      75.8,
+      50.7,
+      623.5,
+      375.3
+    ],
+    "y_range": [
+      0.0,
+      108.1
+    ]
+  },
+  "factors": {},
+  "image": "bar-s42-914-twin.png",
+  "image_sha256": "a8adeb3e988bd1cc9ad6f79c5f035b4b56886d3964884c1c844e3876b3313144"
+}

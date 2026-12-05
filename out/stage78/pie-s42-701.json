@@ -1,0 +1,59 @@
+{
+  "data": {
+    "chart_id": "pie-s42-701",
+    "columns": [],
+    "kind": "pie",
+    "labels": [
+      "Karate",
+      "Squash",
+      "Sailing",
+      "Polo",
+      "Diving",
+      "Boxing",
+      "Rowing",
+      "Skating"
+    ],
+    "series": {
+      "share": [
+        9,
+        16,
+        13,
+        7,
+        10,
+        11,
+        14,
+        20
+      ]
+    },
+    "theme": "sport",
+    "title": "Medals won",
+    "unit": "%"
+  },
+  "factors": {
+    "close_values": true,
+    "font_size": 8,
+    "low_contrast": true,
+    "n_elements": 13,
+    "noise": 0.45,
+    "value_labels": false
+  },
+  "geometry": {
+    "axes_px": [
+      12.0,
+      42.1,
+      628.0,
+      401.3
+    ]
+  },
+  "image": "pie-s42-701.png",
+  "image_sha256": "67e0a1a4e30e640db5a777b7bb54c2e718a3afcdc717762fd2aba78e84da1c92",
+  "style": {
+    "font_size": 8,
+    "grid": true,
+    "low_contrast": true,
+    "noise": 0.45,
+    "palette": "dark2",
+    "truncated_axis": false,
+    "value_labels": false
+  }
+}

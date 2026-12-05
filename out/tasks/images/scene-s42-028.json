@@ -1,0 +1,58 @@
+{
+  "data": {
+    "height": 420,
+    "objects": [
+      {
+        "color": "red",
+        "cx": 92,
+        "cy": 88,
+        "obj_id": 0,
+        "radius": 19,
+        "shape": "diamond",
+        "size": "small"
+      },
+      {
+        "color": "blue",
+        "cx": 206,
+        "cy": 85,
+        "obj_id": 1,
+        "radius": 37,
+        "shape": "diamond",
+        "size": "large"
+      },
+      {
+        "color": "purple",
+        "cx": 312,
+        "cy": 218,
+        "obj_id": 2,
+        "radius": 42,
+        "shape": "circle",
+        "size": "large"
+      },
+      {
+        "color": "blue",
+        "cx": 550,
+        "cy": 325,
+        "obj_id": 3,
+        "radius": 42,
+        "shape": "triangle",
+        "size": "large"
+      },
+      {
+        "color": "blue",
+        "cx": 561,
+        "cy": 218,
+        "obj_id": 4,
+        "radius": 25,
+        "shape": "circle",
+        "size": "small"
+      }
+    ],
+    "scene_id": "scene-s42-028",
+    "width": 640
+  },
+  "factors": {},
+  "image": "scene-s42-028.png",
+  "image_sha256": "935ac31343493fe2a63f347918258ceaecff8dc86bb5cc8e139cb34be042536b",
+  "kind": "scene"
+}

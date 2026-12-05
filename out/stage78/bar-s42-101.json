@@ -1,0 +1,51 @@
+{
+  "data": {
+    "chart_id": "bar-s42-101",
+    "columns": [],
+    "kind": "bar",
+    "labels": [
+      "Archery",
+      "Squash",
+      "Luge"
+    ],
+    "series": {
+      "value": [
+        41,
+        95,
+        65
+      ]
+    },
+    "theme": "sport",
+    "title": "Medals won",
+    "unit": "medals"
+  },
+  "factors": {
+    "font_size": 14,
+    "n_elements": 3,
+    "noise": 0.0,
+    "value_labels": true
+  },
+  "geometry": {
+    "axes_px": [
+      92.2,
+      59.2,
+      619.0,
+      365.8
+    ],
+    "y_range": [
+      0.0,
+      109.24999999999999
+    ]
+  },
+  "image": "bar-s42-101.png",
+  "image_sha256": "f081ddc250c3b0a2627a04222332cc115435ebc44bb6060178e38739c6eb2491",
+  "style": {
+    "font_size": 14,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

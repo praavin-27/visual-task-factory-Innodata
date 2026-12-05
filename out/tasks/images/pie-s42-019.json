@@ -1,0 +1,42 @@
+{
+  "data": {
+    "chart_id": "pie-s42-019",
+    "columns": [],
+    "kind": "pie",
+    "labels": [
+      "Apple",
+      "Apricot",
+      "Papaya"
+    ],
+    "series": {
+      "share": [
+        20,
+        34,
+        46
+      ]
+    },
+    "theme": "fruit",
+    "title": "Fruit sold share",
+    "unit": "%"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      18.0,
+      53.5,
+      622.0,
+      402.0
+    ]
+  },
+  "image": "pie-s42-019.png",
+  "image_sha256": "13b7c9d71e9678d26e2d3fd3b2f27a82ed31adc3926c707faa4041535eafd01a",
+  "style": {
+    "font_size": 12,
+    "grid": true,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

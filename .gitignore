@@ -1,0 +1,50 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Scratch runs. The committed out/ folder is the submitted task output;
+# these are throwaway folders used to prove reproducibility.
+out/run_*/
+out/dryrun/
+out/ladder/
+out/scenes/
+out/charts2/
+
+# Never commit credentials. The model adapter reads VTF_API_KEY from the
+# environment; nothing in this repository should ever contain a key.
+.env
+*.key
+secrets.*
+
+# Working material, kept locally but not published.
+# SETUP_WINDOWS.md in particular contains a personal filesystem path.
+SETUP_WINDOWS.md
+STUDY_GUIDE.html
+PUSH_TO_GITHUB.md
+roadmap.html
+concept.html
+
+# Packaged copies of this project
+visual_task_factory*.zip
+SETUP_WINDOWS.md
+STUDY_GUIDE.html
+PUSH_TO_GITHUB.md
+roadmap.html
+concept.html
+visual_task_factory*.zip

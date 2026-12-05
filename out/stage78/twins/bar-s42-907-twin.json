@@ -1,0 +1,56 @@
+{
+  "data": {
+    "chart_id": "bar-s42-907-twin",
+    "kind": "bar",
+    "theme": "city",
+    "title": "Average daily visitors",
+    "unit": "thousands",
+    "labels": [
+      "Indore",
+      "Nashik",
+      "Chennai",
+      "Patna",
+      "Madurai",
+      "Nagpur",
+      "Kanpur",
+      "Jaipur"
+    ],
+    "series": {
+      "value": [
+        39,
+        68,
+        74,
+        71,
+        67,
+        43,
+        56,
+        16
+      ]
+    },
+    "columns": []
+  },
+  "style": {
+    "palette": "blue-orange",
+    "grid": true,
+    "value_labels": true,
+    "font_size": 11,
+    "truncated_axis": false,
+    "low_contrast": false,
+    "noise": 0.0
+  },
+  "geometry": {
+    "axes_px": [
+      69.8,
+      50.7,
+      623.5,
+      375.3
+    ],
+    "y_range": [
+      0.0,
+      85.1
+    ]
+  },
+  "factors": {},
+  "image": "bar-s42-907-twin.png",
+  "image_sha256": "39719606a6a582d0f9e77b3042c9742f2e99ad6bba7186f605c95b7a64c646af"
+}

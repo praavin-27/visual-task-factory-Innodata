@@ -1,0 +1,9027 @@
+[
+ {
+  "task": {
+   "task_id": "bar-s42-100-q00",
+   "source_id": "bar-s42-100",
+   "source_kind": "bar",
+   "image": "bar-s42-100.png",
+   "question": "Which bar is the tallest?",
+   "answer": "plum",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_tallest",
+   "probes": [],
+   "options": [
+    "mango",
+    "plum",
+    "grape"
+   ],
+   "meta": {}
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-100-q01",
+   "source_id": "bar-s42-100",
+   "source_kind": "bar",
+   "image": "bar-s42-100.png",
+   "question": "Which bar is the shortest?",
+   "answer": "mango",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_shortest",
+   "probes": [],
+   "options": [
+    "mango",
+    "plum",
+    "grape"
+   ],
+   "meta": {}
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-100-q02",
+   "source_id": "bar-s42-100",
+   "source_kind": "bar",
+   "image": "bar-s42-100.png",
+   "question": "What is the value of the bar labelled Grape?",
+   "answer": "59",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "bar_value",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Grape"
+   }
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-100-q03",
+   "source_id": "bar-s42-100",
+   "source_kind": "bar",
+   "image": "bar-s42-100.png",
+   "question": "How many bars are shown in the chart?",
+   "answer": "3",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "bar_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-100-q04",
+   "source_id": "bar-s42-100",
+   "source_kind": "bar",
+   "image": "bar-s42-100.png",
+   "question": "What is the difference between the values of Plum and Mango?",
+   "answer": "43",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "bar_difference",
+   "probes": [
+    {
+     "question": "What is the value of the bar labelled Plum?",
+     "answer": "88",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What is the value of the bar labelled Mango?",
+     "answer": "45",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {
+    "operands": [
+     "Plum",
+     "Mango"
+    ]
+   }
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-100-q05",
+   "source_id": "bar-s42-100",
+   "source_kind": "bar",
+   "image": "bar-s42-100.png",
+   "question": "Which has the higher value, Plum or Mango?",
+   "answer": "plum",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_compare",
+   "probes": [],
+   "options": [
+    "plum",
+    "mango"
+   ],
+   "meta": {}
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-101-q00",
+   "source_id": "bar-s42-101",
+   "source_kind": "bar",
+   "image": "bar-s42-101.png",
+   "question": "Which bar is the tallest?",
+   "answer": "squash",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_tallest",
+   "probes": [],
+   "options": [
+    "archery",
+    "squash",
+    "luge"
+   ],
+   "meta": {}
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-101-q01",
+   "source_id": "bar-s42-101",
+   "source_kind": "bar",
+   "image": "bar-s42-101.png",
+   "question": "Which bar is the shortest?",
+   "answer": "archery",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_shortest",
+   "probes": [],
+   "options": [
+    "archery",
+    "squash",
+    "luge"
+   ],
+   "meta": {}
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-101-q02",
+   "source_id": "bar-s42-101",
+   "source_kind": "bar",
+   "image": "bar-s42-101.png",
+   "question": "What is the value of the bar labelled Squash?",
+   "answer": "95",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "bar_value",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Squash"
+   }
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-101-q03",
+   "source_id": "bar-s42-101",
+   "source_kind": "bar",
+   "image": "bar-s42-101.png",
+   "question": "How many bars are shown in the chart?",
+   "answer": "3",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "bar_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-101-q04",
+   "source_id": "bar-s42-101",
+   "source_kind": "bar",
+   "image": "bar-s42-101.png",
+   "question": "What is the difference between the values of Archery and Luge?",
+   "answer": "24",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "bar_difference",
+   "probes": [
+    {
+     "question": "What is the value of the bar labelled Archery?",
+     "answer": "41",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What is the value of the bar labelled Luge?",
+     "answer": "65",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {
+    "operands": [
+     "Archery",
+     "Luge"
+    ]
+   }
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-101-q05",
+   "source_id": "bar-s42-101",
+   "source_kind": "bar",
+   "image": "bar-s42-101.png",
+   "question": "Which has the higher value, Archery or Luge?",
+   "answer": "luge",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_compare",
+   "probes": [],
+   "options": [
+    "archery",
+    "luge"
+   ],
+   "meta": {}
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-100-q00",
+   "source_id": "pie-s42-100",
+   "source_kind": "pie",
+   "image": "pie-s42-100.png",
+   "question": "Which slice of the pie chart is the largest?",
+   "answer": "bhopal",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "pie_largest",
+   "probes": [],
+   "options": [
+    "kanpur",
+    "chennai",
+    "bhopal"
+   ],
+   "meta": {}
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-100-q01",
+   "source_id": "pie-s42-100",
+   "source_kind": "pie",
+   "image": "pie-s42-100.png",
+   "question": "What percentage of the pie does Chennai represent?",
+   "answer": "7",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "pie_share",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Chennai"
+   }
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-100-q02",
+   "source_id": "pie-s42-100",
+   "source_kind": "pie",
+   "image": "pie-s42-100.png",
+   "question": "How many slices does the pie chart have?",
+   "answer": "3",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "pie_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-100-q03",
+   "source_id": "pie-s42-100",
+   "source_kind": "pie",
+   "image": "pie-s42-100.png",
+   "question": "What is the combined percentage of Chennai and Bhopal?",
+   "answer": "71",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "pie_combined",
+   "probes": [
+    {
+     "question": "What percentage of the pie does Chennai represent?",
+     "answer": "7",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What percentage of the pie does Bhopal represent?",
+     "answer": "64",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {}
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-101-q00",
+   "source_id": "pie-s42-101",
+   "source_kind": "pie",
+   "image": "pie-s42-101.png",
+   "question": "Which slice of the pie chart is the largest?",
+   "answer": "polo",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "pie_largest",
+   "probes": [],
+   "options": [
+    "skating",
+    "polo",
+    "squash"
+   ],
+   "meta": {}
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-101-q01",
+   "source_id": "pie-s42-101",
+   "source_kind": "pie",
+   "image": "pie-s42-101.png",
+   "question": "What percentage of the pie does Squash represent?",
+   "answer": "24",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "pie_share",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Squash"
+   }
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-101-q02",
+   "source_id": "pie-s42-101",
+   "source_kind": "pie",
+   "image": "pie-s42-101.png",
+   "question": "How many slices does the pie chart have?",
+   "answer": "3",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "pie_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-101-q03",
+   "source_id": "pie-s42-101",
+   "source_kind": "pie",
+   "image": "pie-s42-101.png",
+   "question": "What is the combined percentage of Polo and Squash?",
+   "answer": "88",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "pie_combined",
+   "probes": [
+    {
+     "question": "What percentage of the pie does Polo represent?",
+     "answer": "64",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What percentage of the pie does Squash represent?",
+     "answer": "24",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {}
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-100-q00",
+   "source_id": "scene-s42-100",
+   "source_kind": "scene",
+   "image": "scene-s42-100.png",
+   "question": "How many yellow shapes are in the image?",
+   "answer": "1",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_color",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "color": "yellow"
+   }
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-100-q01",
+   "source_id": "scene-s42-100",
+   "source_kind": "scene",
+   "image": "scene-s42-100.png",
+   "question": "How many circles are in the image?",
+   "answer": "1",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_shape",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "shape": "circle"
+   }
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-100-q02",
+   "source_id": "scene-s42-100",
+   "source_kind": "scene",
+   "image": "scene-s42-100.png",
+   "question": "How many shapes are in the image in total?",
+   "answer": "3",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_total",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-100-q03",
+   "source_id": "scene-s42-100",
+   "source_kind": "scene",
+   "image": "scene-s42-100.png",
+   "question": "What colour is the leftmost shape?",
+   "answer": "yellow",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_leftmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-100-q04",
+   "source_id": "scene-s42-100",
+   "source_kind": "scene",
+   "image": "scene-s42-100.png",
+   "question": "What shape is the rightmost object?",
+   "answer": "circle",
+   "answer_type": "shape",
+   "skill": "spatial",
+   "template": "scene_rightmost_shape",
+   "probes": [],
+   "options": [
+    "circle",
+    "square",
+    "triangle",
+    "diamond"
+   ],
+   "meta": {}
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-100-q05",
+   "source_id": "scene-s42-100",
+   "source_kind": "scene",
+   "image": "scene-s42-100.png",
+   "question": "What colour is the topmost shape?",
+   "answer": "green",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_topmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-100-q06",
+   "source_id": "scene-s42-100",
+   "source_kind": "scene",
+   "image": "scene-s42-100.png",
+   "question": "What colour is the largest shape in the image?",
+   "answer": "yellow",
+   "answer_type": "color",
+   "skill": "object_detection",
+   "template": "scene_largest_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-100-q07",
+   "source_id": "scene-s42-100",
+   "source_kind": "scene",
+   "image": "scene-s42-100.png",
+   "question": "How many shapes are to the left of the purple triangle?",
+   "answer": "1",
+   "answer_type": "count",
+   "skill": "spatial",
+   "template": "scene_left_of",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "anchor": "purple triangle"
+   }
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-101-q00",
+   "source_id": "scene-s42-101",
+   "source_kind": "scene",
+   "image": "scene-s42-101.png",
+   "question": "How many purple shapes are in the image?",
+   "answer": "1",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_color",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "color": "purple"
+   }
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-101-q01",
+   "source_id": "scene-s42-101",
+   "source_kind": "scene",
+   "image": "scene-s42-101.png",
+   "question": "How many diamonds are in the image?",
+   "answer": "3",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_shape",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "shape": "diamond"
+   }
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-101-q02",
+   "source_id": "scene-s42-101",
+   "source_kind": "scene",
+   "image": "scene-s42-101.png",
+   "question": "How many shapes are in the image in total?",
+   "answer": "3",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_total",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-101-q03",
+   "source_id": "scene-s42-101",
+   "source_kind": "scene",
+   "image": "scene-s42-101.png",
+   "question": "What colour is the leftmost shape?",
+   "answer": "yellow",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_leftmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-101-q04",
+   "source_id": "scene-s42-101",
+   "source_kind": "scene",
+   "image": "scene-s42-101.png",
+   "question": "What shape is the rightmost object?",
+   "answer": "diamond",
+   "answer_type": "shape",
+   "skill": "spatial",
+   "template": "scene_rightmost_shape",
+   "probes": [],
+   "options": [
+    "circle",
+    "square",
+    "triangle",
+    "diamond"
+   ],
+   "meta": {}
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-101-q05",
+   "source_id": "scene-s42-101",
+   "source_kind": "scene",
+   "image": "scene-s42-101.png",
+   "question": "What colour is the topmost shape?",
+   "answer": "yellow",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_topmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-101-q06",
+   "source_id": "scene-s42-101",
+   "source_kind": "scene",
+   "image": "scene-s42-101.png",
+   "question": "What colour is the largest shape in the image?",
+   "answer": "red",
+   "answer_type": "color",
+   "skill": "object_detection",
+   "template": "scene_largest_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-101-q07",
+   "source_id": "scene-s42-101",
+   "source_kind": "scene",
+   "image": "scene-s42-101.png",
+   "question": "How many shapes are to the left of the purple diamond?",
+   "answer": "2",
+   "answer_type": "count",
+   "skill": "spatial",
+   "template": "scene_left_of",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "anchor": "purple diamond"
+   }
+  },
+  "level": 1,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 3,
+   "font_size": 14,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-200-q00",
+   "source_id": "bar-s42-200",
+   "source_kind": "bar",
+   "image": "bar-s42-200.png",
+   "question": "Which bar is the tallest?",
+   "answer": "hockey",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_tallest",
+   "probes": [],
+   "options": [
+    "fencing",
+    "squash",
+    "boxing",
+    "hockey"
+   ],
+   "meta": {}
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-200-q01",
+   "source_id": "bar-s42-200",
+   "source_kind": "bar",
+   "image": "bar-s42-200.png",
+   "question": "Which bar is the shortest?",
+   "answer": "squash",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_shortest",
+   "probes": [],
+   "options": [
+    "fencing",
+    "squash",
+    "boxing",
+    "hockey"
+   ],
+   "meta": {}
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-200-q02",
+   "source_id": "bar-s42-200",
+   "source_kind": "bar",
+   "image": "bar-s42-200.png",
+   "question": "What is the value of the bar labelled Fencing?",
+   "answer": "44",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "bar_value",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Fencing"
+   }
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-200-q03",
+   "source_id": "bar-s42-200",
+   "source_kind": "bar",
+   "image": "bar-s42-200.png",
+   "question": "How many bars are shown in the chart?",
+   "answer": "4",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "bar_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-200-q04",
+   "source_id": "bar-s42-200",
+   "source_kind": "bar",
+   "image": "bar-s42-200.png",
+   "question": "What is the difference between the values of Fencing and Boxing?",
+   "answer": "32",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "bar_difference",
+   "probes": [
+    {
+     "question": "What is the value of the bar labelled Fencing?",
+     "answer": "44",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What is the value of the bar labelled Boxing?",
+     "answer": "12",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {
+    "operands": [
+     "Fencing",
+     "Boxing"
+    ]
+   }
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-200-q05",
+   "source_id": "bar-s42-200",
+   "source_kind": "bar",
+   "image": "bar-s42-200.png",
+   "question": "Which has the higher value, Fencing or Boxing?",
+   "answer": "fencing",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_compare",
+   "probes": [],
+   "options": [
+    "fencing",
+    "boxing"
+   ],
+   "meta": {}
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-201-q00",
+   "source_id": "bar-s42-201",
+   "source_kind": "bar",
+   "image": "bar-s42-201.png",
+   "question": "Which bar is the tallest?",
+   "answer": "judo",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_tallest",
+   "probes": [],
+   "options": [
+    "squash",
+    "cycling",
+    "judo",
+    "polo"
+   ],
+   "meta": {}
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-201-q01",
+   "source_id": "bar-s42-201",
+   "source_kind": "bar",
+   "image": "bar-s42-201.png",
+   "question": "Which bar is the shortest?",
+   "answer": "polo",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_shortest",
+   "probes": [],
+   "options": [
+    "squash",
+    "cycling",
+    "judo",
+    "polo"
+   ],
+   "meta": {}
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-201-q02",
+   "source_id": "bar-s42-201",
+   "source_kind": "bar",
+   "image": "bar-s42-201.png",
+   "question": "What is the value of the bar labelled Judo?",
+   "answer": "86",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "bar_value",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Judo"
+   }
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-201-q03",
+   "source_id": "bar-s42-201",
+   "source_kind": "bar",
+   "image": "bar-s42-201.png",
+   "question": "How many bars are shown in the chart?",
+   "answer": "4",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "bar_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-201-q04",
+   "source_id": "bar-s42-201",
+   "source_kind": "bar",
+   "image": "bar-s42-201.png",
+   "question": "What is the difference between the values of Squash and Polo?",
+   "answer": "28",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "bar_difference",
+   "probes": [
+    {
+     "question": "What is the value of the bar labelled Squash?",
+     "answer": "53",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What is the value of the bar labelled Polo?",
+     "answer": "25",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {
+    "operands": [
+     "Squash",
+     "Polo"
+    ]
+   }
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-201-q05",
+   "source_id": "bar-s42-201",
+   "source_kind": "bar",
+   "image": "bar-s42-201.png",
+   "question": "Which has the higher value, Squash or Polo?",
+   "answer": "squash",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_compare",
+   "probes": [],
+   "options": [
+    "squash",
+    "polo"
+   ],
+   "meta": {}
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-200-q00",
+   "source_id": "pie-s42-200",
+   "source_kind": "pie",
+   "image": "pie-s42-200.png",
+   "question": "Which slice of the pie chart is the largest?",
+   "answer": "fencing",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "pie_largest",
+   "probes": [],
+   "options": [
+    "rowing",
+    "skating",
+    "fencing",
+    "polo"
+   ],
+   "meta": {}
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-200-q01",
+   "source_id": "pie-s42-200",
+   "source_kind": "pie",
+   "image": "pie-s42-200.png",
+   "question": "What percentage of the pie does Polo represent?",
+   "answer": "18",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "pie_share",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Polo"
+   }
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-200-q02",
+   "source_id": "pie-s42-200",
+   "source_kind": "pie",
+   "image": "pie-s42-200.png",
+   "question": "How many slices does the pie chart have?",
+   "answer": "4",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "pie_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-200-q03",
+   "source_id": "pie-s42-200",
+   "source_kind": "pie",
+   "image": "pie-s42-200.png",
+   "question": "What is the combined percentage of Skating and Rowing?",
+   "answer": "40",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "pie_combined",
+   "probes": [
+    {
+     "question": "What percentage of the pie does Skating represent?",
+     "answer": "6",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What percentage of the pie does Rowing represent?",
+     "answer": "34",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {}
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-201-q00",
+   "source_id": "pie-s42-201",
+   "source_kind": "pie",
+   "image": "pie-s42-201.png",
+   "question": "Which slice of the pie chart is the largest?",
+   "answer": "delhi",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "pie_largest",
+   "probes": [],
+   "options": [
+    "kochi",
+    "mumbai",
+    "delhi",
+    "surat"
+   ],
+   "meta": {}
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-201-q01",
+   "source_id": "pie-s42-201",
+   "source_kind": "pie",
+   "image": "pie-s42-201.png",
+   "question": "What percentage of the pie does Mumbai represent?",
+   "answer": "17",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "pie_share",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Mumbai"
+   }
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-201-q02",
+   "source_id": "pie-s42-201",
+   "source_kind": "pie",
+   "image": "pie-s42-201.png",
+   "question": "How many slices does the pie chart have?",
+   "answer": "4",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "pie_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-201-q03",
+   "source_id": "pie-s42-201",
+   "source_kind": "pie",
+   "image": "pie-s42-201.png",
+   "question": "What is the combined percentage of Delhi and Kochi?",
+   "answer": "53",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "pie_combined",
+   "probes": [
+    {
+     "question": "What percentage of the pie does Delhi represent?",
+     "answer": "37",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What percentage of the pie does Kochi represent?",
+     "answer": "16",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {}
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-200-q00",
+   "source_id": "scene-s42-200",
+   "source_kind": "scene",
+   "image": "scene-s42-200.png",
+   "question": "How many green shapes are in the image?",
+   "answer": "1",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_color",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "color": "green"
+   }
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-200-q01",
+   "source_id": "scene-s42-200",
+   "source_kind": "scene",
+   "image": "scene-s42-200.png",
+   "question": "How many triangles are in the image?",
+   "answer": "1",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_shape",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "shape": "triangle"
+   }
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-200-q02",
+   "source_id": "scene-s42-200",
+   "source_kind": "scene",
+   "image": "scene-s42-200.png",
+   "question": "How many shapes are in the image in total?",
+   "answer": "4",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_total",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-200-q03",
+   "source_id": "scene-s42-200",
+   "source_kind": "scene",
+   "image": "scene-s42-200.png",
+   "question": "What colour is the leftmost shape?",
+   "answer": "green",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_leftmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-200-q04",
+   "source_id": "scene-s42-200",
+   "source_kind": "scene",
+   "image": "scene-s42-200.png",
+   "question": "What shape is the rightmost object?",
+   "answer": "square",
+   "answer_type": "shape",
+   "skill": "spatial",
+   "template": "scene_rightmost_shape",
+   "probes": [],
+   "options": [
+    "circle",
+    "square",
+    "triangle",
+    "diamond"
+   ],
+   "meta": {}
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-200-q05",
+   "source_id": "scene-s42-200",
+   "source_kind": "scene",
+   "image": "scene-s42-200.png",
+   "question": "What colour is the topmost shape?",
+   "answer": "purple",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_topmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-200-q06",
+   "source_id": "scene-s42-200",
+   "source_kind": "scene",
+   "image": "scene-s42-200.png",
+   "question": "What colour is the largest shape in the image?",
+   "answer": "purple",
+   "answer_type": "color",
+   "skill": "object_detection",
+   "template": "scene_largest_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-200-q07",
+   "source_id": "scene-s42-200",
+   "source_kind": "scene",
+   "image": "scene-s42-200.png",
+   "question": "How many shapes are to the left of the blue square?",
+   "answer": "3",
+   "answer_type": "count",
+   "skill": "spatial",
+   "template": "scene_left_of",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "anchor": "blue square"
+   }
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-201-q00",
+   "source_id": "scene-s42-201",
+   "source_kind": "scene",
+   "image": "scene-s42-201.png",
+   "question": "How many red shapes are in the image?",
+   "answer": "2",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_color",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "color": "red"
+   }
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-201-q01",
+   "source_id": "scene-s42-201",
+   "source_kind": "scene",
+   "image": "scene-s42-201.png",
+   "question": "How many circles are in the image?",
+   "answer": "1",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_shape",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "shape": "circle"
+   }
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-201-q02",
+   "source_id": "scene-s42-201",
+   "source_kind": "scene",
+   "image": "scene-s42-201.png",
+   "question": "How many shapes are in the image in total?",
+   "answer": "4",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_total",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-201-q03",
+   "source_id": "scene-s42-201",
+   "source_kind": "scene",
+   "image": "scene-s42-201.png",
+   "question": "What colour is the leftmost shape?",
+   "answer": "green",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_leftmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-201-q04",
+   "source_id": "scene-s42-201",
+   "source_kind": "scene",
+   "image": "scene-s42-201.png",
+   "question": "What shape is the rightmost object?",
+   "answer": "triangle",
+   "answer_type": "shape",
+   "skill": "spatial",
+   "template": "scene_rightmost_shape",
+   "probes": [],
+   "options": [
+    "circle",
+    "square",
+    "triangle",
+    "diamond"
+   ],
+   "meta": {}
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-201-q05",
+   "source_id": "scene-s42-201",
+   "source_kind": "scene",
+   "image": "scene-s42-201.png",
+   "question": "What colour is the topmost shape?",
+   "answer": "red",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_topmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-201-q06",
+   "source_id": "scene-s42-201",
+   "source_kind": "scene",
+   "image": "scene-s42-201.png",
+   "question": "What colour is the largest shape in the image?",
+   "answer": "red",
+   "answer_type": "color",
+   "skill": "object_detection",
+   "template": "scene_largest_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-201-q07",
+   "source_id": "scene-s42-201",
+   "source_kind": "scene",
+   "image": "scene-s42-201.png",
+   "question": "How many shapes are to the left of the green circle?",
+   "answer": "0",
+   "answer_type": "count",
+   "skill": "spatial",
+   "template": "scene_left_of",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "anchor": "green circle"
+   }
+  },
+  "level": 2,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 4,
+   "font_size": 13,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-300-q00",
+   "source_id": "bar-s42-300",
+   "source_kind": "bar",
+   "image": "bar-s42-300.png",
+   "question": "Which bar is the tallest?",
+   "answer": "hockey",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_tallest",
+   "probes": [],
+   "options": [
+    "luge",
+    "sailing",
+    "skating",
+    "polo",
+    "boxing",
+    "hockey"
+   ],
+   "meta": {}
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-300-q01",
+   "source_id": "bar-s42-300",
+   "source_kind": "bar",
+   "image": "bar-s42-300.png",
+   "question": "Which bar is the shortest?",
+   "answer": "sailing",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_shortest",
+   "probes": [],
+   "options": [
+    "luge",
+    "sailing",
+    "skating",
+    "polo",
+    "boxing",
+    "hockey"
+   ],
+   "meta": {}
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-300-q02",
+   "source_id": "bar-s42-300",
+   "source_kind": "bar",
+   "image": "bar-s42-300.png",
+   "question": "What is the value of the bar labelled Polo?",
+   "answer": "52",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "bar_value",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Polo"
+   }
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-300-q03",
+   "source_id": "bar-s42-300",
+   "source_kind": "bar",
+   "image": "bar-s42-300.png",
+   "question": "How many bars are shown in the chart?",
+   "answer": "6",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "bar_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-300-q04",
+   "source_id": "bar-s42-300",
+   "source_kind": "bar",
+   "image": "bar-s42-300.png",
+   "question": "What is the difference between the values of Skating and Hockey?",
+   "answer": "37",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "bar_difference",
+   "probes": [
+    {
+     "question": "What is the value of the bar labelled Skating?",
+     "answer": "25",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What is the value of the bar labelled Hockey?",
+     "answer": "62",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {
+    "operands": [
+     "Skating",
+     "Hockey"
+    ]
+   }
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-300-q05",
+   "source_id": "bar-s42-300",
+   "source_kind": "bar",
+   "image": "bar-s42-300.png",
+   "question": "Which has the higher value, Skating or Hockey?",
+   "answer": "hockey",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_compare",
+   "probes": [],
+   "options": [
+    "skating",
+    "hockey"
+   ],
+   "meta": {}
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-301-q00",
+   "source_id": "bar-s42-301",
+   "source_kind": "bar",
+   "image": "bar-s42-301.png",
+   "question": "Which bar is the tallest?",
+   "answer": "kanpur",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_tallest",
+   "probes": [],
+   "options": [
+    "kanpur",
+    "nagpur",
+    "thane",
+    "nashik",
+    "chennai",
+    "pune"
+   ],
+   "meta": {}
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-301-q01",
+   "source_id": "bar-s42-301",
+   "source_kind": "bar",
+   "image": "bar-s42-301.png",
+   "question": "Which bar is the shortest?",
+   "answer": "thane",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_shortest",
+   "probes": [],
+   "options": [
+    "kanpur",
+    "nagpur",
+    "thane",
+    "nashik",
+    "chennai",
+    "pune"
+   ],
+   "meta": {}
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-301-q02",
+   "source_id": "bar-s42-301",
+   "source_kind": "bar",
+   "image": "bar-s42-301.png",
+   "question": "What is the value of the bar labelled Nashik?",
+   "answer": "77",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "bar_value",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Nashik"
+   }
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-301-q03",
+   "source_id": "bar-s42-301",
+   "source_kind": "bar",
+   "image": "bar-s42-301.png",
+   "question": "How many bars are shown in the chart?",
+   "answer": "6",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "bar_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-301-q04",
+   "source_id": "bar-s42-301",
+   "source_kind": "bar",
+   "image": "bar-s42-301.png",
+   "question": "What is the difference between the values of Nagpur and Nashik?",
+   "answer": "3",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "bar_difference",
+   "probes": [
+    {
+     "question": "What is the value of the bar labelled Nagpur?",
+     "answer": "80",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What is the value of the bar labelled Nashik?",
+     "answer": "77",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {
+    "operands": [
+     "Nagpur",
+     "Nashik"
+    ]
+   }
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-301-q05",
+   "source_id": "bar-s42-301",
+   "source_kind": "bar",
+   "image": "bar-s42-301.png",
+   "question": "Which has the higher value, Nagpur or Nashik?",
+   "answer": "nagpur",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_compare",
+   "probes": [],
+   "options": [
+    "nagpur",
+    "nashik"
+   ],
+   "meta": {}
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-300-q00",
+   "source_id": "pie-s42-300",
+   "source_kind": "pie",
+   "image": "pie-s42-300.png",
+   "question": "Which slice of the pie chart is the largest?",
+   "answer": "peach",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "pie_largest",
+   "probes": [],
+   "options": [
+    "apricot",
+    "peach",
+    "plum",
+    "grape",
+    "pear",
+    "banana"
+   ],
+   "meta": {}
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-300-q01",
+   "source_id": "pie-s42-300",
+   "source_kind": "pie",
+   "image": "pie-s42-300.png",
+   "question": "What percentage of the pie does Apricot represent?",
+   "answer": "7",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "pie_share",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Apricot"
+   }
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-300-q02",
+   "source_id": "pie-s42-300",
+   "source_kind": "pie",
+   "image": "pie-s42-300.png",
+   "question": "How many slices does the pie chart have?",
+   "answer": "6",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "pie_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-300-q03",
+   "source_id": "pie-s42-300",
+   "source_kind": "pie",
+   "image": "pie-s42-300.png",
+   "question": "What is the combined percentage of Apricot and Banana?",
+   "answer": "21",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "pie_combined",
+   "probes": [
+    {
+     "question": "What percentage of the pie does Apricot represent?",
+     "answer": "7",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What percentage of the pie does Banana represent?",
+     "answer": "14",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {}
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-301-q00",
+   "source_id": "pie-s42-301",
+   "source_kind": "pie",
+   "image": "pie-s42-301.png",
+   "question": "Which slice of the pie chart is the largest?",
+   "answer": "thane",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "pie_largest",
+   "probes": [],
+   "options": [
+    "kanpur",
+    "thane",
+    "indore",
+    "rajkot",
+    "kochi",
+    "patna"
+   ],
+   "meta": {}
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-301-q01",
+   "source_id": "pie-s42-301",
+   "source_kind": "pie",
+   "image": "pie-s42-301.png",
+   "question": "What percentage of the pie does Kanpur represent?",
+   "answer": "7",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "pie_share",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Kanpur"
+   }
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-301-q02",
+   "source_id": "pie-s42-301",
+   "source_kind": "pie",
+   "image": "pie-s42-301.png",
+   "question": "How many slices does the pie chart have?",
+   "answer": "6",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "pie_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-301-q03",
+   "source_id": "pie-s42-301",
+   "source_kind": "pie",
+   "image": "pie-s42-301.png",
+   "question": "What is the combined percentage of Kochi and Patna?",
+   "answer": "26",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "pie_combined",
+   "probes": [
+    {
+     "question": "What percentage of the pie does Kochi represent?",
+     "answer": "12",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What percentage of the pie does Patna represent?",
+     "answer": "14",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {}
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-300-q00",
+   "source_id": "scene-s42-300",
+   "source_kind": "scene",
+   "image": "scene-s42-300.png",
+   "question": "How many orange shapes are in the image?",
+   "answer": "1",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_color",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "color": "orange"
+   }
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-300-q01",
+   "source_id": "scene-s42-300",
+   "source_kind": "scene",
+   "image": "scene-s42-300.png",
+   "question": "How many diamonds are in the image?",
+   "answer": "2",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_shape",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "shape": "diamond"
+   }
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-300-q02",
+   "source_id": "scene-s42-300",
+   "source_kind": "scene",
+   "image": "scene-s42-300.png",
+   "question": "How many shapes are in the image in total?",
+   "answer": "6",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_total",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-300-q03",
+   "source_id": "scene-s42-300",
+   "source_kind": "scene",
+   "image": "scene-s42-300.png",
+   "question": "What colour is the leftmost shape?",
+   "answer": "blue",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_leftmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-300-q04",
+   "source_id": "scene-s42-300",
+   "source_kind": "scene",
+   "image": "scene-s42-300.png",
+   "question": "What shape is the rightmost object?",
+   "answer": "diamond",
+   "answer_type": "shape",
+   "skill": "spatial",
+   "template": "scene_rightmost_shape",
+   "probes": [],
+   "options": [
+    "circle",
+    "square",
+    "triangle",
+    "diamond"
+   ],
+   "meta": {}
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-300-q05",
+   "source_id": "scene-s42-300",
+   "source_kind": "scene",
+   "image": "scene-s42-300.png",
+   "question": "What colour is the topmost shape?",
+   "answer": "orange",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_topmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-300-q06",
+   "source_id": "scene-s42-300",
+   "source_kind": "scene",
+   "image": "scene-s42-300.png",
+   "question": "How many shapes are to the left of the yellow diamond?",
+   "answer": "5",
+   "answer_type": "count",
+   "skill": "spatial",
+   "template": "scene_left_of",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "anchor": "yellow diamond"
+   }
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-301-q00",
+   "source_id": "scene-s42-301",
+   "source_kind": "scene",
+   "image": "scene-s42-301.png",
+   "question": "How many orange shapes are in the image?",
+   "answer": "1",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_color",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "color": "orange"
+   }
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-301-q01",
+   "source_id": "scene-s42-301",
+   "source_kind": "scene",
+   "image": "scene-s42-301.png",
+   "question": "How many diamonds are in the image?",
+   "answer": "2",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_shape",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "shape": "diamond"
+   }
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-301-q02",
+   "source_id": "scene-s42-301",
+   "source_kind": "scene",
+   "image": "scene-s42-301.png",
+   "question": "How many shapes are in the image in total?",
+   "answer": "6",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_total",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-301-q03",
+   "source_id": "scene-s42-301",
+   "source_kind": "scene",
+   "image": "scene-s42-301.png",
+   "question": "What colour is the leftmost shape?",
+   "answer": "green",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_leftmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-301-q04",
+   "source_id": "scene-s42-301",
+   "source_kind": "scene",
+   "image": "scene-s42-301.png",
+   "question": "What shape is the rightmost object?",
+   "answer": "circle",
+   "answer_type": "shape",
+   "skill": "spatial",
+   "template": "scene_rightmost_shape",
+   "probes": [],
+   "options": [
+    "circle",
+    "square",
+    "triangle",
+    "diamond"
+   ],
+   "meta": {}
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-301-q05",
+   "source_id": "scene-s42-301",
+   "source_kind": "scene",
+   "image": "scene-s42-301.png",
+   "question": "What colour is the topmost shape?",
+   "answer": "purple",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_topmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-301-q06",
+   "source_id": "scene-s42-301",
+   "source_kind": "scene",
+   "image": "scene-s42-301.png",
+   "question": "What colour is the largest shape in the image?",
+   "answer": "purple",
+   "answer_type": "color",
+   "skill": "object_detection",
+   "template": "scene_largest_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-301-q07",
+   "source_id": "scene-s42-301",
+   "source_kind": "scene",
+   "image": "scene-s42-301.png",
+   "question": "How many shapes are to the left of the blue diamond?",
+   "answer": "4",
+   "answer_type": "count",
+   "skill": "spatial",
+   "template": "scene_left_of",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "anchor": "blue diamond"
+   }
+  },
+  "level": 3,
+  "difficulty": "easy",
+  "factors": {
+   "n_elements": 6,
+   "font_size": 12,
+   "value_labels": true,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-400-q00",
+   "source_id": "bar-s42-400",
+   "source_kind": "bar",
+   "image": "bar-s42-400.png",
+   "question": "Which bar is the tallest?",
+   "answer": "peach",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_tallest",
+   "probes": [],
+   "options": [
+    "banana",
+    "melon",
+    "peach",
+    "apricot",
+    "litchi",
+    "pear",
+    "mango"
+   ],
+   "meta": {}
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-400-q01",
+   "source_id": "bar-s42-400",
+   "source_kind": "bar",
+   "image": "bar-s42-400.png",
+   "question": "Which bar is the shortest?",
+   "answer": "litchi",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_shortest",
+   "probes": [],
+   "options": [
+    "banana",
+    "melon",
+    "peach",
+    "apricot",
+    "litchi",
+    "pear",
+    "mango"
+   ],
+   "meta": {}
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-400-q02",
+   "source_id": "bar-s42-400",
+   "source_kind": "bar",
+   "image": "bar-s42-400.png",
+   "question": "What is the value of the bar labelled Apricot?",
+   "answer": "42",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "bar_value",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Apricot"
+   }
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-400-q03",
+   "source_id": "bar-s42-400",
+   "source_kind": "bar",
+   "image": "bar-s42-400.png",
+   "question": "How many bars are shown in the chart?",
+   "answer": "7",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "bar_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-400-q04",
+   "source_id": "bar-s42-400",
+   "source_kind": "bar",
+   "image": "bar-s42-400.png",
+   "question": "What is the difference between the values of Pear and Litchi?",
+   "answer": "21",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "bar_difference",
+   "probes": [
+    {
+     "question": "What is the value of the bar labelled Pear?",
+     "answer": "39",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What is the value of the bar labelled Litchi?",
+     "answer": "18",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {
+    "operands": [
+     "Pear",
+     "Litchi"
+    ]
+   }
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-400-q05",
+   "source_id": "bar-s42-400",
+   "source_kind": "bar",
+   "image": "bar-s42-400.png",
+   "question": "Which has the higher value, Pear or Litchi?",
+   "answer": "pear",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_compare",
+   "probes": [],
+   "options": [
+    "pear",
+    "litchi"
+   ],
+   "meta": {}
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-401-q00",
+   "source_id": "bar-s42-401",
+   "source_kind": "bar",
+   "image": "bar-s42-401.png",
+   "question": "Which bar is the tallest?",
+   "answer": "jaipur",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_tallest",
+   "probes": [],
+   "options": [
+    "jaipur",
+    "patna",
+    "pune",
+    "surat",
+    "delhi",
+    "nashik",
+    "mumbai"
+   ],
+   "meta": {}
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-401-q01",
+   "source_id": "bar-s42-401",
+   "source_kind": "bar",
+   "image": "bar-s42-401.png",
+   "question": "Which bar is the shortest?",
+   "answer": "pune",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_shortest",
+   "probes": [],
+   "options": [
+    "jaipur",
+    "patna",
+    "pune",
+    "surat",
+    "delhi",
+    "nashik",
+    "mumbai"
+   ],
+   "meta": {}
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-401-q02",
+   "source_id": "bar-s42-401",
+   "source_kind": "bar",
+   "image": "bar-s42-401.png",
+   "question": "What is the value of the bar labelled Surat?",
+   "answer": "27",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "bar_value",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Surat"
+   }
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-401-q03",
+   "source_id": "bar-s42-401",
+   "source_kind": "bar",
+   "image": "bar-s42-401.png",
+   "question": "How many bars are shown in the chart?",
+   "answer": "7",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "bar_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-401-q04",
+   "source_id": "bar-s42-401",
+   "source_kind": "bar",
+   "image": "bar-s42-401.png",
+   "question": "What is the difference between the values of Nashik and Mumbai?",
+   "answer": "38",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "bar_difference",
+   "probes": [
+    {
+     "question": "What is the value of the bar labelled Nashik?",
+     "answer": "43",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What is the value of the bar labelled Mumbai?",
+     "answer": "81",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {
+    "operands": [
+     "Nashik",
+     "Mumbai"
+    ]
+   }
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-401-q05",
+   "source_id": "bar-s42-401",
+   "source_kind": "bar",
+   "image": "bar-s42-401.png",
+   "question": "Which has the higher value, Nashik or Mumbai?",
+   "answer": "mumbai",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_compare",
+   "probes": [],
+   "options": [
+    "nashik",
+    "mumbai"
+   ],
+   "meta": {}
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-400-q00",
+   "source_id": "pie-s42-400",
+   "source_kind": "pie",
+   "image": "pie-s42-400.png",
+   "question": "Which slice of the pie chart is the largest?",
+   "answer": "hockey",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "pie_largest",
+   "probes": [],
+   "options": [
+    "fencing",
+    "diving",
+    "hockey",
+    "tennis",
+    "judo",
+    "rowing",
+    "karate"
+   ],
+   "meta": {}
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-400-q01",
+   "source_id": "pie-s42-400",
+   "source_kind": "pie",
+   "image": "pie-s42-400.png",
+   "question": "What percentage of the pie does Rowing represent?",
+   "answer": "6",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "pie_share",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Rowing"
+   }
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-400-q02",
+   "source_id": "pie-s42-400",
+   "source_kind": "pie",
+   "image": "pie-s42-400.png",
+   "question": "How many slices does the pie chart have?",
+   "answer": "7",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "pie_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-400-q03",
+   "source_id": "pie-s42-400",
+   "source_kind": "pie",
+   "image": "pie-s42-400.png",
+   "question": "What is the combined percentage of Tennis and Fencing?",
+   "answer": "24",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "pie_combined",
+   "probes": [
+    {
+     "question": "What percentage of the pie does Tennis represent?",
+     "answer": "9",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What percentage of the pie does Fencing represent?",
+     "answer": "15",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {}
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-401-q00",
+   "source_id": "pie-s42-401",
+   "source_kind": "pie",
+   "image": "pie-s42-401.png",
+   "question": "Which slice of the pie chart is the largest?",
+   "answer": "thane",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "pie_largest",
+   "probes": [],
+   "options": [
+    "thane",
+    "kanpur",
+    "mumbai",
+    "indore",
+    "chennai",
+    "nashik",
+    "nagpur"
+   ],
+   "meta": {}
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-401-q01",
+   "source_id": "pie-s42-401",
+   "source_kind": "pie",
+   "image": "pie-s42-401.png",
+   "question": "What percentage of the pie does Mumbai represent?",
+   "answer": "7",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "pie_share",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Mumbai"
+   }
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-401-q02",
+   "source_id": "pie-s42-401",
+   "source_kind": "pie",
+   "image": "pie-s42-401.png",
+   "question": "How many slices does the pie chart have?",
+   "answer": "7",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "pie_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-401-q03",
+   "source_id": "pie-s42-401",
+   "source_kind": "pie",
+   "image": "pie-s42-401.png",
+   "question": "What is the combined percentage of Kanpur and Mumbai?",
+   "answer": "18",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "pie_combined",
+   "probes": [
+    {
+     "question": "What percentage of the pie does Kanpur represent?",
+     "answer": "11",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What percentage of the pie does Mumbai represent?",
+     "answer": "7",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {}
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-400-q00",
+   "source_id": "scene-s42-400",
+   "source_kind": "scene",
+   "image": "scene-s42-400.png",
+   "question": "How many orange shapes are in the image?",
+   "answer": "2",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_color",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "color": "orange"
+   }
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-400-q01",
+   "source_id": "scene-s42-400",
+   "source_kind": "scene",
+   "image": "scene-s42-400.png",
+   "question": "How many triangles are in the image?",
+   "answer": "4",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_shape",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "shape": "triangle"
+   }
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-400-q02",
+   "source_id": "scene-s42-400",
+   "source_kind": "scene",
+   "image": "scene-s42-400.png",
+   "question": "How many shapes are in the image in total?",
+   "answer": "7",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_total",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-400-q03",
+   "source_id": "scene-s42-400",
+   "source_kind": "scene",
+   "image": "scene-s42-400.png",
+   "question": "What colour is the leftmost shape?",
+   "answer": "orange",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_leftmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-400-q04",
+   "source_id": "scene-s42-400",
+   "source_kind": "scene",
+   "image": "scene-s42-400.png",
+   "question": "What shape is the rightmost object?",
+   "answer": "diamond",
+   "answer_type": "shape",
+   "skill": "spatial",
+   "template": "scene_rightmost_shape",
+   "probes": [],
+   "options": [
+    "circle",
+    "square",
+    "triangle",
+    "diamond"
+   ],
+   "meta": {}
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-400-q05",
+   "source_id": "scene-s42-400",
+   "source_kind": "scene",
+   "image": "scene-s42-400.png",
+   "question": "What colour is the topmost shape?",
+   "answer": "yellow",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_topmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-400-q06",
+   "source_id": "scene-s42-400",
+   "source_kind": "scene",
+   "image": "scene-s42-400.png",
+   "question": "What colour is the largest shape in the image?",
+   "answer": "blue",
+   "answer_type": "color",
+   "skill": "object_detection",
+   "template": "scene_largest_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-400-q07",
+   "source_id": "scene-s42-400",
+   "source_kind": "scene",
+   "image": "scene-s42-400.png",
+   "question": "How many shapes are to the left of the blue triangle?",
+   "answer": "5",
+   "answer_type": "count",
+   "skill": "spatial",
+   "template": "scene_left_of",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "anchor": "blue triangle"
+   }
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-401-q00",
+   "source_id": "scene-s42-401",
+   "source_kind": "scene",
+   "image": "scene-s42-401.png",
+   "question": "How many yellow shapes are in the image?",
+   "answer": "5",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_color",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "color": "yellow"
+   }
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-401-q01",
+   "source_id": "scene-s42-401",
+   "source_kind": "scene",
+   "image": "scene-s42-401.png",
+   "question": "How many circles are in the image?",
+   "answer": "3",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_shape",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "shape": "circle"
+   }
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-401-q02",
+   "source_id": "scene-s42-401",
+   "source_kind": "scene",
+   "image": "scene-s42-401.png",
+   "question": "How many shapes are in the image in total?",
+   "answer": "7",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_total",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-401-q03",
+   "source_id": "scene-s42-401",
+   "source_kind": "scene",
+   "image": "scene-s42-401.png",
+   "question": "What colour is the leftmost shape?",
+   "answer": "green",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_leftmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-401-q04",
+   "source_id": "scene-s42-401",
+   "source_kind": "scene",
+   "image": "scene-s42-401.png",
+   "question": "What shape is the rightmost object?",
+   "answer": "square",
+   "answer_type": "shape",
+   "skill": "spatial",
+   "template": "scene_rightmost_shape",
+   "probes": [],
+   "options": [
+    "circle",
+    "square",
+    "triangle",
+    "diamond"
+   ],
+   "meta": {}
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-401-q05",
+   "source_id": "scene-s42-401",
+   "source_kind": "scene",
+   "image": "scene-s42-401.png",
+   "question": "What colour is the topmost shape?",
+   "answer": "green",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_topmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-401-q06",
+   "source_id": "scene-s42-401",
+   "source_kind": "scene",
+   "image": "scene-s42-401.png",
+   "question": "What colour is the largest shape in the image?",
+   "answer": "yellow",
+   "answer_type": "color",
+   "skill": "object_detection",
+   "template": "scene_largest_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 4,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 7,
+   "font_size": 11,
+   "value_labels": false,
+   "noise": 0.0
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-500-q00",
+   "source_id": "bar-s42-500",
+   "source_kind": "bar",
+   "image": "bar-s42-500.png",
+   "question": "Which bar is the tallest?",
+   "answer": "rowing",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_tallest",
+   "probes": [],
+   "options": [
+    "judo",
+    "sailing",
+    "karate",
+    "skating",
+    "polo",
+    "rowing",
+    "hockey",
+    "archery",
+    "diving"
+   ],
+   "meta": {}
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-500-q01",
+   "source_id": "bar-s42-500",
+   "source_kind": "bar",
+   "image": "bar-s42-500.png",
+   "question": "Which bar is the shortest?",
+   "answer": "skating",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_shortest",
+   "probes": [],
+   "options": [
+    "judo",
+    "sailing",
+    "karate",
+    "skating",
+    "polo",
+    "rowing",
+    "hockey",
+    "archery",
+    "diving"
+   ],
+   "meta": {}
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-500-q02",
+   "source_id": "bar-s42-500",
+   "source_kind": "bar",
+   "image": "bar-s42-500.png",
+   "question": "What is the value of the bar labelled Judo?",
+   "answer": "69",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "bar_value",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Judo"
+   }
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-500-q03",
+   "source_id": "bar-s42-500",
+   "source_kind": "bar",
+   "image": "bar-s42-500.png",
+   "question": "How many bars are shown in the chart?",
+   "answer": "9",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "bar_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-500-q04",
+   "source_id": "bar-s42-500",
+   "source_kind": "bar",
+   "image": "bar-s42-500.png",
+   "question": "What is the difference between the values of Diving and Polo?",
+   "answer": "29",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "bar_difference",
+   "probes": [
+    {
+     "question": "What is the value of the bar labelled Diving?",
+     "answer": "36",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What is the value of the bar labelled Polo?",
+     "answer": "65",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {
+    "operands": [
+     "Diving",
+     "Polo"
+    ]
+   }
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-500-q05",
+   "source_id": "bar-s42-500",
+   "source_kind": "bar",
+   "image": "bar-s42-500.png",
+   "question": "Which has the higher value, Diving or Polo?",
+   "answer": "polo",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_compare",
+   "probes": [],
+   "options": [
+    "diving",
+    "polo"
+   ],
+   "meta": {}
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-501-q00",
+   "source_id": "bar-s42-501",
+   "source_kind": "bar",
+   "image": "bar-s42-501.png",
+   "question": "Which bar is the tallest?",
+   "answer": "fencing",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_tallest",
+   "probes": [],
+   "options": [
+    "karate",
+    "fencing",
+    "polo",
+    "hockey",
+    "archery",
+    "squash",
+    "curling",
+    "judo",
+    "rowing"
+   ],
+   "meta": {}
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-501-q01",
+   "source_id": "bar-s42-501",
+   "source_kind": "bar",
+   "image": "bar-s42-501.png",
+   "question": "Which bar is the shortest?",
+   "answer": "squash",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_shortest",
+   "probes": [],
+   "options": [
+    "karate",
+    "fencing",
+    "polo",
+    "hockey",
+    "archery",
+    "squash",
+    "curling",
+    "judo",
+    "rowing"
+   ],
+   "meta": {}
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-501-q02",
+   "source_id": "bar-s42-501",
+   "source_kind": "bar",
+   "image": "bar-s42-501.png",
+   "question": "What is the value of the bar labelled Hockey?",
+   "answer": "47",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "bar_value",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Hockey"
+   }
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-501-q03",
+   "source_id": "bar-s42-501",
+   "source_kind": "bar",
+   "image": "bar-s42-501.png",
+   "question": "How many bars are shown in the chart?",
+   "answer": "9",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "bar_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-501-q04",
+   "source_id": "bar-s42-501",
+   "source_kind": "bar",
+   "image": "bar-s42-501.png",
+   "question": "What is the difference between the values of Hockey and Judo?",
+   "answer": "4",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "bar_difference",
+   "probes": [
+    {
+     "question": "What is the value of the bar labelled Hockey?",
+     "answer": "47",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What is the value of the bar labelled Judo?",
+     "answer": "43",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {
+    "operands": [
+     "Hockey",
+     "Judo"
+    ]
+   }
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-501-q05",
+   "source_id": "bar-s42-501",
+   "source_kind": "bar",
+   "image": "bar-s42-501.png",
+   "question": "Which has the higher value, Hockey or Judo?",
+   "answer": "hockey",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_compare",
+   "probes": [],
+   "options": [
+    "hockey",
+    "judo"
+   ],
+   "meta": {}
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-500-q00",
+   "source_id": "pie-s42-500",
+   "source_kind": "pie",
+   "image": "pie-s42-500.png",
+   "question": "Which slice of the pie chart is the largest?",
+   "answer": "mango",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "pie_largest",
+   "probes": [],
+   "options": [
+    "grape",
+    "peach",
+    "guava",
+    "papaya",
+    "mango",
+    "apple",
+    "melon",
+    "apricot"
+   ],
+   "meta": {}
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-500-q01",
+   "source_id": "pie-s42-500",
+   "source_kind": "pie",
+   "image": "pie-s42-500.png",
+   "question": "What percentage of the pie does Grape represent?",
+   "answer": "14",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "pie_share",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Grape"
+   }
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-500-q02",
+   "source_id": "pie-s42-500",
+   "source_kind": "pie",
+   "image": "pie-s42-500.png",
+   "question": "How many slices does the pie chart have?",
+   "answer": "8",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "pie_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-500-q03",
+   "source_id": "pie-s42-500",
+   "source_kind": "pie",
+   "image": "pie-s42-500.png",
+   "question": "What is the combined percentage of Melon and Guava?",
+   "answer": "16",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "pie_combined",
+   "probes": [
+    {
+     "question": "What percentage of the pie does Melon represent?",
+     "answer": "6",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What percentage of the pie does Guava represent?",
+     "answer": "10",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {}
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-501-q00",
+   "source_id": "pie-s42-501",
+   "source_kind": "pie",
+   "image": "pie-s42-501.png",
+   "question": "Which slice of the pie chart is the largest?",
+   "answer": "date",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "pie_largest",
+   "probes": [],
+   "options": [
+    "pear",
+    "apricot",
+    "melon",
+    "grape",
+    "date",
+    "mango",
+    "plum",
+    "peach"
+   ],
+   "meta": {}
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-501-q01",
+   "source_id": "pie-s42-501",
+   "source_kind": "pie",
+   "image": "pie-s42-501.png",
+   "question": "What percentage of the pie does Grape represent?",
+   "answer": "8",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "pie_share",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Grape"
+   }
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-501-q02",
+   "source_id": "pie-s42-501",
+   "source_kind": "pie",
+   "image": "pie-s42-501.png",
+   "question": "How many slices does the pie chart have?",
+   "answer": "8",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "pie_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-501-q03",
+   "source_id": "pie-s42-501",
+   "source_kind": "pie",
+   "image": "pie-s42-501.png",
+   "question": "What is the combined percentage of Date and Apricot?",
+   "answer": "29",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "pie_combined",
+   "probes": [
+    {
+     "question": "What percentage of the pie does Date represent?",
+     "answer": "20",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What percentage of the pie does Apricot represent?",
+     "answer": "9",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {}
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-500-q00",
+   "source_id": "scene-s42-500",
+   "source_kind": "scene",
+   "image": "scene-s42-500.png",
+   "question": "How many green shapes are in the image?",
+   "answer": "2",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_color",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "color": "green"
+   }
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-500-q01",
+   "source_id": "scene-s42-500",
+   "source_kind": "scene",
+   "image": "scene-s42-500.png",
+   "question": "How many diamonds are in the image?",
+   "answer": "2",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_shape",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "shape": "diamond"
+   }
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-500-q02",
+   "source_id": "scene-s42-500",
+   "source_kind": "scene",
+   "image": "scene-s42-500.png",
+   "question": "How many shapes are in the image in total?",
+   "answer": "9",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_total",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-500-q03",
+   "source_id": "scene-s42-500",
+   "source_kind": "scene",
+   "image": "scene-s42-500.png",
+   "question": "What colour is the leftmost shape?",
+   "answer": "purple",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_leftmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-500-q04",
+   "source_id": "scene-s42-500",
+   "source_kind": "scene",
+   "image": "scene-s42-500.png",
+   "question": "What shape is the rightmost object?",
+   "answer": "triangle",
+   "answer_type": "shape",
+   "skill": "spatial",
+   "template": "scene_rightmost_shape",
+   "probes": [],
+   "options": [
+    "circle",
+    "square",
+    "triangle",
+    "diamond"
+   ],
+   "meta": {}
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-500-q05",
+   "source_id": "scene-s42-500",
+   "source_kind": "scene",
+   "image": "scene-s42-500.png",
+   "question": "What colour is the topmost shape?",
+   "answer": "purple",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_topmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-500-q06",
+   "source_id": "scene-s42-500",
+   "source_kind": "scene",
+   "image": "scene-s42-500.png",
+   "question": "How many shapes are to the left of the green triangle?",
+   "answer": "1",
+   "answer_type": "count",
+   "skill": "spatial",
+   "template": "scene_left_of",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "anchor": "green triangle"
+   }
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-501-q00",
+   "source_id": "scene-s42-501",
+   "source_kind": "scene",
+   "image": "scene-s42-501.png",
+   "question": "How many orange shapes are in the image?",
+   "answer": "3",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_color",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "color": "orange"
+   }
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-501-q01",
+   "source_id": "scene-s42-501",
+   "source_kind": "scene",
+   "image": "scene-s42-501.png",
+   "question": "How many squares are in the image?",
+   "answer": "3",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_shape",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "shape": "square"
+   }
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-501-q02",
+   "source_id": "scene-s42-501",
+   "source_kind": "scene",
+   "image": "scene-s42-501.png",
+   "question": "How many shapes are in the image in total?",
+   "answer": "9",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_total",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-501-q03",
+   "source_id": "scene-s42-501",
+   "source_kind": "scene",
+   "image": "scene-s42-501.png",
+   "question": "What colour is the leftmost shape?",
+   "answer": "orange",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_leftmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-501-q04",
+   "source_id": "scene-s42-501",
+   "source_kind": "scene",
+   "image": "scene-s42-501.png",
+   "question": "What colour is the topmost shape?",
+   "answer": "orange",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_topmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-501-q05",
+   "source_id": "scene-s42-501",
+   "source_kind": "scene",
+   "image": "scene-s42-501.png",
+   "question": "What colour is the largest shape in the image?",
+   "answer": "orange",
+   "answer_type": "color",
+   "skill": "object_detection",
+   "template": "scene_largest_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-501-q06",
+   "source_id": "scene-s42-501",
+   "source_kind": "scene",
+   "image": "scene-s42-501.png",
+   "question": "How many shapes are to the left of the yellow square?",
+   "answer": "4",
+   "answer_type": "count",
+   "skill": "spatial",
+   "template": "scene_left_of",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "anchor": "yellow square"
+   }
+  },
+  "level": 5,
+  "difficulty": "medium",
+  "factors": {
+   "n_elements": 9,
+   "font_size": 10,
+   "value_labels": false,
+   "noise": 0.15
+  },
+  "traps": []
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-600-q00",
+   "source_id": "bar-s42-600",
+   "source_kind": "bar",
+   "image": "bar-s42-600.png",
+   "question": "Which bar is the tallest?",
+   "answer": "travel",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_tallest",
+   "probes": [],
+   "options": [
+    "mail",
+    "games",
+    "travel",
+    "video",
+    "news",
+    "maps",
+    "books",
+    "wallet",
+    "notes",
+    "weather",
+    "chat"
+   ],
+   "meta": {}
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-600-q01",
+   "source_id": "bar-s42-600",
+   "source_kind": "bar",
+   "image": "bar-s42-600.png",
+   "question": "Which bar is the shortest?",
+   "answer": "notes",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_shortest",
+   "probes": [],
+   "options": [
+    "mail",
+    "games",
+    "travel",
+    "video",
+    "news",
+    "maps",
+    "books",
+    "wallet",
+    "notes",
+    "weather",
+    "chat"
+   ],
+   "meta": {}
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-600-q02",
+   "source_id": "bar-s42-600",
+   "source_kind": "bar",
+   "image": "bar-s42-600.png",
+   "question": "What is the value of the bar labelled Chat?",
+   "answer": "75",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "bar_value",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Chat"
+   }
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-600-q03",
+   "source_id": "bar-s42-600",
+   "source_kind": "bar",
+   "image": "bar-s42-600.png",
+   "question": "How many bars are shown in the chart?",
+   "answer": "11",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "bar_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-600-q04",
+   "source_id": "bar-s42-600",
+   "source_kind": "bar",
+   "image": "bar-s42-600.png",
+   "question": "What is the difference between the values of Chat and News?",
+   "answer": "27",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "bar_difference",
+   "probes": [
+    {
+     "question": "What is the value of the bar labelled Chat?",
+     "answer": "75",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What is the value of the bar labelled News?",
+     "answer": "48",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {
+    "operands": [
+     "Chat",
+     "News"
+    ]
+   }
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-600-q05",
+   "source_id": "bar-s42-600",
+   "source_kind": "bar",
+   "image": "bar-s42-600.png",
+   "question": "Which has the higher value, Chat or News?",
+   "answer": "chat",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_compare",
+   "probes": [],
+   "options": [
+    "chat",
+    "news"
+   ],
+   "meta": {}
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-601-q00",
+   "source_id": "bar-s42-601",
+   "source_kind": "bar",
+   "image": "bar-s42-601.png",
+   "question": "Which bar is the tallest?",
+   "answer": "litchi",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_tallest",
+   "probes": [],
+   "options": [
+    "lemon",
+    "melon",
+    "pear",
+    "date",
+    "plum",
+    "litchi",
+    "fig",
+    "guava",
+    "papaya",
+    "apricot",
+    "apple"
+   ],
+   "meta": {}
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-601-q01",
+   "source_id": "bar-s42-601",
+   "source_kind": "bar",
+   "image": "bar-s42-601.png",
+   "question": "Which bar is the shortest?",
+   "answer": "apple",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_shortest",
+   "probes": [],
+   "options": [
+    "lemon",
+    "melon",
+    "pear",
+    "date",
+    "plum",
+    "litchi",
+    "fig",
+    "guava",
+    "papaya",
+    "apricot",
+    "apple"
+   ],
+   "meta": {}
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-601-q02",
+   "source_id": "bar-s42-601",
+   "source_kind": "bar",
+   "image": "bar-s42-601.png",
+   "question": "What is the value of the bar labelled Plum?",
+   "answer": "61",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "bar_value",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Plum"
+   }
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-601-q03",
+   "source_id": "bar-s42-601",
+   "source_kind": "bar",
+   "image": "bar-s42-601.png",
+   "question": "How many bars are shown in the chart?",
+   "answer": "11",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "bar_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-601-q04",
+   "source_id": "bar-s42-601",
+   "source_kind": "bar",
+   "image": "bar-s42-601.png",
+   "question": "What is the difference between the values of Apple and Date?",
+   "answer": "51",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "bar_difference",
+   "probes": [
+    {
+     "question": "What is the value of the bar labelled Apple?",
+     "answer": "14",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What is the value of the bar labelled Date?",
+     "answer": "65",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {
+    "operands": [
+     "Apple",
+     "Date"
+    ]
+   }
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-601-q05",
+   "source_id": "bar-s42-601",
+   "source_kind": "bar",
+   "image": "bar-s42-601.png",
+   "question": "Which has the higher value, Apple or Date?",
+   "answer": "date",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_compare",
+   "probes": [],
+   "options": [
+    "apple",
+    "date"
+   ],
+   "meta": {}
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-600-q00",
+   "source_id": "pie-s42-600",
+   "source_kind": "pie",
+   "image": "pie-s42-600.png",
+   "question": "Which slice of the pie chart is the largest?",
+   "answer": "curling",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "pie_largest",
+   "probes": [],
+   "options": [
+    "diving",
+    "tennis",
+    "squash",
+    "curling",
+    "luge",
+    "boxing",
+    "skating",
+    "judo"
+   ],
+   "meta": {}
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-600-q01",
+   "source_id": "pie-s42-600",
+   "source_kind": "pie",
+   "image": "pie-s42-600.png",
+   "question": "What percentage of the pie does Luge represent?",
+   "answer": "6",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "pie_share",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Luge"
+   }
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-600-q02",
+   "source_id": "pie-s42-600",
+   "source_kind": "pie",
+   "image": "pie-s42-600.png",
+   "question": "How many slices does the pie chart have?",
+   "answer": "8",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "pie_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-600-q03",
+   "source_id": "pie-s42-600",
+   "source_kind": "pie",
+   "image": "pie-s42-600.png",
+   "question": "What is the combined percentage of Judo and Squash?",
+   "answer": "15",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "pie_combined",
+   "probes": [
+    {
+     "question": "What percentage of the pie does Judo represent?",
+     "answer": "8",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What percentage of the pie does Squash represent?",
+     "answer": "7",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {}
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-601-q00",
+   "source_id": "pie-s42-601",
+   "source_kind": "pie",
+   "image": "pie-s42-601.png",
+   "question": "Which slice of the pie chart is the largest?",
+   "answer": "apricot",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "pie_largest",
+   "probes": [],
+   "options": [
+    "litchi",
+    "banana",
+    "pear",
+    "peach",
+    "papaya",
+    "apricot",
+    "plum",
+    "mango"
+   ],
+   "meta": {}
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-601-q01",
+   "source_id": "pie-s42-601",
+   "source_kind": "pie",
+   "image": "pie-s42-601.png",
+   "question": "What percentage of the pie does Papaya represent?",
+   "answer": "16",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "pie_share",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Papaya"
+   }
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-601-q02",
+   "source_id": "pie-s42-601",
+   "source_kind": "pie",
+   "image": "pie-s42-601.png",
+   "question": "How many slices does the pie chart have?",
+   "answer": "8",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "pie_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-601-q03",
+   "source_id": "pie-s42-601",
+   "source_kind": "pie",
+   "image": "pie-s42-601.png",
+   "question": "What is the combined percentage of Litchi and Banana?",
+   "answer": "17",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "pie_combined",
+   "probes": [
+    {
+     "question": "What percentage of the pie does Litchi represent?",
+     "answer": "7",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What percentage of the pie does Banana represent?",
+     "answer": "10",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {}
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-600-q00",
+   "source_id": "scene-s42-600",
+   "source_kind": "scene",
+   "image": "scene-s42-600.png",
+   "question": "How many blue shapes are in the image?",
+   "answer": "2",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_color",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "color": "blue"
+   }
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-600-q01",
+   "source_id": "scene-s42-600",
+   "source_kind": "scene",
+   "image": "scene-s42-600.png",
+   "question": "How many diamonds are in the image?",
+   "answer": "2",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_shape",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "shape": "diamond"
+   }
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-600-q02",
+   "source_id": "scene-s42-600",
+   "source_kind": "scene",
+   "image": "scene-s42-600.png",
+   "question": "How many shapes are in the image in total?",
+   "answer": "11",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_total",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-600-q03",
+   "source_id": "scene-s42-600",
+   "source_kind": "scene",
+   "image": "scene-s42-600.png",
+   "question": "What colour is the leftmost shape?",
+   "answer": "blue",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_leftmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-600-q04",
+   "source_id": "scene-s42-600",
+   "source_kind": "scene",
+   "image": "scene-s42-600.png",
+   "question": "What shape is the rightmost object?",
+   "answer": "triangle",
+   "answer_type": "shape",
+   "skill": "spatial",
+   "template": "scene_rightmost_shape",
+   "probes": [],
+   "options": [
+    "circle",
+    "square",
+    "triangle",
+    "diamond"
+   ],
+   "meta": {}
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-600-q05",
+   "source_id": "scene-s42-600",
+   "source_kind": "scene",
+   "image": "scene-s42-600.png",
+   "question": "What colour is the topmost shape?",
+   "answer": "purple",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_topmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-600-q06",
+   "source_id": "scene-s42-600",
+   "source_kind": "scene",
+   "image": "scene-s42-600.png",
+   "question": "How many shapes are to the left of the orange triangle?",
+   "answer": "10",
+   "answer_type": "count",
+   "skill": "spatial",
+   "template": "scene_left_of",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "anchor": "orange triangle"
+   }
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-601-q00",
+   "source_id": "scene-s42-601",
+   "source_kind": "scene",
+   "image": "scene-s42-601.png",
+   "question": "How many blue shapes are in the image?",
+   "answer": "1",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_color",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "color": "blue"
+   }
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-601-q01",
+   "source_id": "scene-s42-601",
+   "source_kind": "scene",
+   "image": "scene-s42-601.png",
+   "question": "How many squares are in the image?",
+   "answer": "4",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_shape",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "shape": "square"
+   }
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-601-q02",
+   "source_id": "scene-s42-601",
+   "source_kind": "scene",
+   "image": "scene-s42-601.png",
+   "question": "How many shapes are in the image in total?",
+   "answer": "11",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_total",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-601-q03",
+   "source_id": "scene-s42-601",
+   "source_kind": "scene",
+   "image": "scene-s42-601.png",
+   "question": "What colour is the leftmost shape?",
+   "answer": "orange",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_leftmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-601-q04",
+   "source_id": "scene-s42-601",
+   "source_kind": "scene",
+   "image": "scene-s42-601.png",
+   "question": "What shape is the rightmost object?",
+   "answer": "circle",
+   "answer_type": "shape",
+   "skill": "spatial",
+   "template": "scene_rightmost_shape",
+   "probes": [],
+   "options": [
+    "circle",
+    "square",
+    "triangle",
+    "diamond"
+   ],
+   "meta": {}
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-601-q05",
+   "source_id": "scene-s42-601",
+   "source_kind": "scene",
+   "image": "scene-s42-601.png",
+   "question": "What colour is the topmost shape?",
+   "answer": "red",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_topmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-601-q06",
+   "source_id": "scene-s42-601",
+   "source_kind": "scene",
+   "image": "scene-s42-601.png",
+   "question": "What colour is the largest shape in the image?",
+   "answer": "yellow",
+   "answer_type": "color",
+   "skill": "object_detection",
+   "template": "scene_largest_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-601-q07",
+   "source_id": "scene-s42-601",
+   "source_kind": "scene",
+   "image": "scene-s42-601.png",
+   "question": "How many shapes are to the left of the purple square?",
+   "answer": "6",
+   "answer_type": "count",
+   "skill": "spatial",
+   "template": "scene_left_of",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "anchor": "purple square"
+   }
+  },
+  "level": 6,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 11,
+   "font_size": 9,
+   "value_labels": false,
+   "noise": 0.3,
+   "low_contrast": true
+  },
+  "traps": [
+   "low_contrast"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-700-q00",
+   "source_id": "bar-s42-700",
+   "source_kind": "bar",
+   "image": "bar-s42-700.png",
+   "question": "Which bar is the tallest?",
+   "answer": "thane",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_tallest",
+   "probes": [],
+   "options": [
+    "thane",
+    "madurai",
+    "surat",
+    "indore",
+    "patna",
+    "kochi",
+    "nashik",
+    "bhopal",
+    "delhi",
+    "pune",
+    "rajkot",
+    "chennai",
+    "mumbai"
+   ],
+   "meta": {}
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-700-q01",
+   "source_id": "bar-s42-700",
+   "source_kind": "bar",
+   "image": "bar-s42-700.png",
+   "question": "Which bar is the shortest?",
+   "answer": "pune",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_shortest",
+   "probes": [],
+   "options": [
+    "thane",
+    "madurai",
+    "surat",
+    "indore",
+    "patna",
+    "kochi",
+    "nashik",
+    "bhopal",
+    "delhi",
+    "pune",
+    "rajkot",
+    "chennai",
+    "mumbai"
+   ],
+   "meta": {}
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-700-q02",
+   "source_id": "bar-s42-700",
+   "source_kind": "bar",
+   "image": "bar-s42-700.png",
+   "question": "What is the value of the bar labelled Kochi?",
+   "answer": "58",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "bar_value",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Kochi"
+   }
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-700-q03",
+   "source_id": "bar-s42-700",
+   "source_kind": "bar",
+   "image": "bar-s42-700.png",
+   "question": "How many bars are shown in the chart?",
+   "answer": "13",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "bar_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-700-q04",
+   "source_id": "bar-s42-700",
+   "source_kind": "bar",
+   "image": "bar-s42-700.png",
+   "question": "What is the difference between the values of Nashik and Kochi?",
+   "answer": "8",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "bar_difference",
+   "probes": [
+    {
+     "question": "What is the value of the bar labelled Nashik?",
+     "answer": "50",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What is the value of the bar labelled Kochi?",
+     "answer": "58",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {
+    "operands": [
+     "Nashik",
+     "Kochi"
+    ]
+   }
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-700-q05",
+   "source_id": "bar-s42-700",
+   "source_kind": "bar",
+   "image": "bar-s42-700.png",
+   "question": "Which has the higher value, Nashik or Kochi?",
+   "answer": "kochi",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_compare",
+   "probes": [],
+   "options": [
+    "nashik",
+    "kochi"
+   ],
+   "meta": {}
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-701-q00",
+   "source_id": "bar-s42-701",
+   "source_kind": "bar",
+   "image": "bar-s42-701.png",
+   "question": "Which bar is the tallest?",
+   "answer": "kanpur",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_tallest",
+   "probes": [],
+   "options": [
+    "rajkot",
+    "kanpur",
+    "thane",
+    "surat",
+    "mumbai",
+    "delhi",
+    "chennai",
+    "nagpur",
+    "madurai",
+    "pune",
+    "bhopal",
+    "indore",
+    "jaipur"
+   ],
+   "meta": {}
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-701-q01",
+   "source_id": "bar-s42-701",
+   "source_kind": "bar",
+   "image": "bar-s42-701.png",
+   "question": "Which bar is the shortest?",
+   "answer": "nagpur",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_shortest",
+   "probes": [],
+   "options": [
+    "rajkot",
+    "kanpur",
+    "thane",
+    "surat",
+    "mumbai",
+    "delhi",
+    "chennai",
+    "nagpur",
+    "madurai",
+    "pune",
+    "bhopal",
+    "indore",
+    "jaipur"
+   ],
+   "meta": {}
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-701-q02",
+   "source_id": "bar-s42-701",
+   "source_kind": "bar",
+   "image": "bar-s42-701.png",
+   "question": "What is the value of the bar labelled Madurai?",
+   "answer": "63",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "bar_value",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Madurai"
+   }
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-701-q03",
+   "source_id": "bar-s42-701",
+   "source_kind": "bar",
+   "image": "bar-s42-701.png",
+   "question": "How many bars are shown in the chart?",
+   "answer": "13",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "bar_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-701-q04",
+   "source_id": "bar-s42-701",
+   "source_kind": "bar",
+   "image": "bar-s42-701.png",
+   "question": "What is the difference between the values of Nagpur and Kanpur?",
+   "answer": "85",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "bar_difference",
+   "probes": [
+    {
+     "question": "What is the value of the bar labelled Nagpur?",
+     "answer": "14",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What is the value of the bar labelled Kanpur?",
+     "answer": "99",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {
+    "operands": [
+     "Nagpur",
+     "Kanpur"
+    ]
+   }
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-701-q05",
+   "source_id": "bar-s42-701",
+   "source_kind": "bar",
+   "image": "bar-s42-701.png",
+   "question": "Which has the higher value, Nagpur or Kanpur?",
+   "answer": "kanpur",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_compare",
+   "probes": [],
+   "options": [
+    "nagpur",
+    "kanpur"
+   ],
+   "meta": {}
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-700-q00",
+   "source_id": "pie-s42-700",
+   "source_kind": "pie",
+   "image": "pie-s42-700.png",
+   "question": "Which slice of the pie chart is the largest?",
+   "answer": "litchi",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "pie_largest",
+   "probes": [],
+   "options": [
+    "melon",
+    "guava",
+    "mango",
+    "banana",
+    "papaya",
+    "plum",
+    "litchi",
+    "apricot"
+   ],
+   "meta": {}
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-700-q01",
+   "source_id": "pie-s42-700",
+   "source_kind": "pie",
+   "image": "pie-s42-700.png",
+   "question": "What percentage of the pie does Mango represent?",
+   "answer": "6",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "pie_share",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Mango"
+   }
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-700-q02",
+   "source_id": "pie-s42-700",
+   "source_kind": "pie",
+   "image": "pie-s42-700.png",
+   "question": "How many slices does the pie chart have?",
+   "answer": "8",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "pie_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-700-q03",
+   "source_id": "pie-s42-700",
+   "source_kind": "pie",
+   "image": "pie-s42-700.png",
+   "question": "What is the combined percentage of Apricot and Banana?",
+   "answer": "19",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "pie_combined",
+   "probes": [
+    {
+     "question": "What percentage of the pie does Apricot represent?",
+     "answer": "9",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What percentage of the pie does Banana represent?",
+     "answer": "10",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {}
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-701-q00",
+   "source_id": "pie-s42-701",
+   "source_kind": "pie",
+   "image": "pie-s42-701.png",
+   "question": "Which slice of the pie chart is the largest?",
+   "answer": "skating",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "pie_largest",
+   "probes": [],
+   "options": [
+    "karate",
+    "squash",
+    "sailing",
+    "polo",
+    "diving",
+    "boxing",
+    "rowing",
+    "skating"
+   ],
+   "meta": {}
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-701-q01",
+   "source_id": "pie-s42-701",
+   "source_kind": "pie",
+   "image": "pie-s42-701.png",
+   "question": "What percentage of the pie does Skating represent?",
+   "answer": "20",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "pie_share",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Skating"
+   }
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-701-q02",
+   "source_id": "pie-s42-701",
+   "source_kind": "pie",
+   "image": "pie-s42-701.png",
+   "question": "How many slices does the pie chart have?",
+   "answer": "8",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "pie_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-701-q03",
+   "source_id": "pie-s42-701",
+   "source_kind": "pie",
+   "image": "pie-s42-701.png",
+   "question": "What is the combined percentage of Karate and Squash?",
+   "answer": "25",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "pie_combined",
+   "probes": [
+    {
+     "question": "What percentage of the pie does Karate represent?",
+     "answer": "9",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What percentage of the pie does Squash represent?",
+     "answer": "16",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {}
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-700-q00",
+   "source_id": "scene-s42-700",
+   "source_kind": "scene",
+   "image": "scene-s42-700.png",
+   "question": "How many orange shapes are in the image?",
+   "answer": "3",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_color",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "color": "orange"
+   }
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-700-q01",
+   "source_id": "scene-s42-700",
+   "source_kind": "scene",
+   "image": "scene-s42-700.png",
+   "question": "How many diamonds are in the image?",
+   "answer": "3",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_shape",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "shape": "diamond"
+   }
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-700-q02",
+   "source_id": "scene-s42-700",
+   "source_kind": "scene",
+   "image": "scene-s42-700.png",
+   "question": "How many shapes are in the image in total?",
+   "answer": "13",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_total",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-700-q03",
+   "source_id": "scene-s42-700",
+   "source_kind": "scene",
+   "image": "scene-s42-700.png",
+   "question": "What colour is the leftmost shape?",
+   "answer": "orange",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_leftmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-700-q04",
+   "source_id": "scene-s42-700",
+   "source_kind": "scene",
+   "image": "scene-s42-700.png",
+   "question": "What shape is the rightmost object?",
+   "answer": "triangle",
+   "answer_type": "shape",
+   "skill": "spatial",
+   "template": "scene_rightmost_shape",
+   "probes": [],
+   "options": [
+    "circle",
+    "square",
+    "triangle",
+    "diamond"
+   ],
+   "meta": {}
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-700-q05",
+   "source_id": "scene-s42-700",
+   "source_kind": "scene",
+   "image": "scene-s42-700.png",
+   "question": "What colour is the topmost shape?",
+   "answer": "orange",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_topmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-700-q06",
+   "source_id": "scene-s42-700",
+   "source_kind": "scene",
+   "image": "scene-s42-700.png",
+   "question": "What colour is the largest shape in the image?",
+   "answer": "yellow",
+   "answer_type": "color",
+   "skill": "object_detection",
+   "template": "scene_largest_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-700-q07",
+   "source_id": "scene-s42-700",
+   "source_kind": "scene",
+   "image": "scene-s42-700.png",
+   "question": "How many shapes are to the left of the yellow triangle?",
+   "answer": "12",
+   "answer_type": "count",
+   "skill": "spatial",
+   "template": "scene_left_of",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "anchor": "yellow triangle"
+   }
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-701-q00",
+   "source_id": "scene-s42-701",
+   "source_kind": "scene",
+   "image": "scene-s42-701.png",
+   "question": "How many blue shapes are in the image?",
+   "answer": "2",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_color",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "color": "blue"
+   }
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-701-q01",
+   "source_id": "scene-s42-701",
+   "source_kind": "scene",
+   "image": "scene-s42-701.png",
+   "question": "How many squares are in the image?",
+   "answer": "1",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_shape",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "shape": "square"
+   }
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-701-q02",
+   "source_id": "scene-s42-701",
+   "source_kind": "scene",
+   "image": "scene-s42-701.png",
+   "question": "How many shapes are in the image in total?",
+   "answer": "13",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_total",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-701-q03",
+   "source_id": "scene-s42-701",
+   "source_kind": "scene",
+   "image": "scene-s42-701.png",
+   "question": "What colour is the leftmost shape?",
+   "answer": "yellow",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_leftmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-701-q04",
+   "source_id": "scene-s42-701",
+   "source_kind": "scene",
+   "image": "scene-s42-701.png",
+   "question": "What shape is the rightmost object?",
+   "answer": "triangle",
+   "answer_type": "shape",
+   "skill": "spatial",
+   "template": "scene_rightmost_shape",
+   "probes": [],
+   "options": [
+    "circle",
+    "square",
+    "triangle",
+    "diamond"
+   ],
+   "meta": {}
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-701-q05",
+   "source_id": "scene-s42-701",
+   "source_kind": "scene",
+   "image": "scene-s42-701.png",
+   "question": "What colour is the topmost shape?",
+   "answer": "blue",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_topmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-701-q06",
+   "source_id": "scene-s42-701",
+   "source_kind": "scene",
+   "image": "scene-s42-701.png",
+   "question": "What colour is the largest shape in the image?",
+   "answer": "orange",
+   "answer_type": "color",
+   "skill": "object_detection",
+   "template": "scene_largest_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-701-q07",
+   "source_id": "scene-s42-701",
+   "source_kind": "scene",
+   "image": "scene-s42-701.png",
+   "question": "How many shapes are to the left of the red diamond?",
+   "answer": "8",
+   "answer_type": "count",
+   "skill": "spatial",
+   "template": "scene_left_of",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "anchor": "red diamond"
+   }
+  },
+  "level": 7,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 13,
+   "font_size": 8,
+   "value_labels": false,
+   "noise": 0.45,
+   "low_contrast": true,
+   "close_values": true
+  },
+  "traps": [
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-800-q00",
+   "source_id": "bar-s42-800",
+   "source_kind": "bar",
+   "image": "bar-s42-800.png",
+   "question": "Which bar is the tallest?",
+   "answer": "apple",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_tallest",
+   "probes": [],
+   "options": [
+    "apple",
+    "fig",
+    "apricot",
+    "cherry",
+    "peach",
+    "melon",
+    "banana",
+    "lemon",
+    "papaya",
+    "grape",
+    "mango",
+    "guava",
+    "pear",
+    "litchi",
+    "date"
+   ],
+   "meta": {}
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-800-q01",
+   "source_id": "bar-s42-800",
+   "source_kind": "bar",
+   "image": "bar-s42-800.png",
+   "question": "Which bar is the shortest?",
+   "answer": "pear",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_shortest",
+   "probes": [],
+   "options": [
+    "apple",
+    "fig",
+    "apricot",
+    "cherry",
+    "peach",
+    "melon",
+    "banana",
+    "lemon",
+    "papaya",
+    "grape",
+    "mango",
+    "guava",
+    "pear",
+    "litchi",
+    "date"
+   ],
+   "meta": {}
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-800-q02",
+   "source_id": "bar-s42-800",
+   "source_kind": "bar",
+   "image": "bar-s42-800.png",
+   "question": "What is the value of the bar labelled Peach?",
+   "answer": "27",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "bar_value",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Peach"
+   }
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-800-q03",
+   "source_id": "bar-s42-800",
+   "source_kind": "bar",
+   "image": "bar-s42-800.png",
+   "question": "How many bars are shown in the chart?",
+   "answer": "15",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "bar_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-800-q04",
+   "source_id": "bar-s42-800",
+   "source_kind": "bar",
+   "image": "bar-s42-800.png",
+   "question": "What is the difference between the values of Guava and Papaya?",
+   "answer": "2",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "bar_difference",
+   "probes": [
+    {
+     "question": "What is the value of the bar labelled Guava?",
+     "answer": "17",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What is the value of the bar labelled Papaya?",
+     "answer": "19",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {
+    "operands": [
+     "Guava",
+     "Papaya"
+    ]
+   }
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-800-q05",
+   "source_id": "bar-s42-800",
+   "source_kind": "bar",
+   "image": "bar-s42-800.png",
+   "question": "Which has the higher value, Guava or Papaya?",
+   "answer": "papaya",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_compare",
+   "probes": [],
+   "options": [
+    "guava",
+    "papaya"
+   ],
+   "meta": {}
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-801-q00",
+   "source_id": "bar-s42-801",
+   "source_kind": "bar",
+   "image": "bar-s42-801.png",
+   "question": "Which bar is the tallest?",
+   "answer": "kanpur",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_tallest",
+   "probes": [],
+   "options": [
+    "pune",
+    "jaipur",
+    "nashik",
+    "bhopal",
+    "nagpur",
+    "rajkot",
+    "madurai",
+    "mumbai",
+    "thane",
+    "surat",
+    "indore",
+    "kanpur",
+    "kochi",
+    "patna",
+    "chennai"
+   ],
+   "meta": {}
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-801-q01",
+   "source_id": "bar-s42-801",
+   "source_kind": "bar",
+   "image": "bar-s42-801.png",
+   "question": "Which bar is the shortest?",
+   "answer": "pune",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_shortest",
+   "probes": [],
+   "options": [
+    "pune",
+    "jaipur",
+    "nashik",
+    "bhopal",
+    "nagpur",
+    "rajkot",
+    "madurai",
+    "mumbai",
+    "thane",
+    "surat",
+    "indore",
+    "kanpur",
+    "kochi",
+    "patna",
+    "chennai"
+   ],
+   "meta": {}
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-801-q02",
+   "source_id": "bar-s42-801",
+   "source_kind": "bar",
+   "image": "bar-s42-801.png",
+   "question": "What is the value of the bar labelled Patna?",
+   "answer": "12",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "bar_value",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Patna"
+   }
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-801-q03",
+   "source_id": "bar-s42-801",
+   "source_kind": "bar",
+   "image": "bar-s42-801.png",
+   "question": "How many bars are shown in the chart?",
+   "answer": "15",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "bar_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-801-q04",
+   "source_id": "bar-s42-801",
+   "source_kind": "bar",
+   "image": "bar-s42-801.png",
+   "question": "What is the difference between the values of Indore and Kochi?",
+   "answer": "26",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "bar_difference",
+   "probes": [
+    {
+     "question": "What is the value of the bar labelled Indore?",
+     "answer": "84",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What is the value of the bar labelled Kochi?",
+     "answer": "58",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {
+    "operands": [
+     "Indore",
+     "Kochi"
+    ]
+   }
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "bar-s42-801-q05",
+   "source_id": "bar-s42-801",
+   "source_kind": "bar",
+   "image": "bar-s42-801.png",
+   "question": "Which has the higher value, Indore or Kochi?",
+   "answer": "indore",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "bar_compare",
+   "probes": [],
+   "options": [
+    "indore",
+    "kochi"
+   ],
+   "meta": {}
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-800-q00",
+   "source_id": "pie-s42-800",
+   "source_kind": "pie",
+   "image": "pie-s42-800.png",
+   "question": "Which slice of the pie chart is the largest?",
+   "answer": "cherry",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "pie_largest",
+   "probes": [],
+   "options": [
+    "melon",
+    "cherry",
+    "fig",
+    "lemon",
+    "apricot",
+    "date",
+    "litchi",
+    "papaya"
+   ],
+   "meta": {}
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-800-q01",
+   "source_id": "pie-s42-800",
+   "source_kind": "pie",
+   "image": "pie-s42-800.png",
+   "question": "What percentage of the pie does Papaya represent?",
+   "answer": "14",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "pie_share",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Papaya"
+   }
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-800-q02",
+   "source_id": "pie-s42-800",
+   "source_kind": "pie",
+   "image": "pie-s42-800.png",
+   "question": "How many slices does the pie chart have?",
+   "answer": "8",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "pie_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-800-q03",
+   "source_id": "pie-s42-800",
+   "source_kind": "pie",
+   "image": "pie-s42-800.png",
+   "question": "What is the combined percentage of Cherry and Date?",
+   "answer": "25",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "pie_combined",
+   "probes": [
+    {
+     "question": "What percentage of the pie does Cherry represent?",
+     "answer": "18",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What percentage of the pie does Date represent?",
+     "answer": "7",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {}
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-801-q00",
+   "source_id": "pie-s42-801",
+   "source_kind": "pie",
+   "image": "pie-s42-801.png",
+   "question": "Which slice of the pie chart is the largest?",
+   "answer": "guava",
+   "answer_type": "label",
+   "skill": "chart_reading",
+   "template": "pie_largest",
+   "probes": [],
+   "options": [
+    "guava",
+    "grape",
+    "banana",
+    "plum",
+    "mango",
+    "cherry",
+    "litchi",
+    "papaya"
+   ],
+   "meta": {}
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-801-q01",
+   "source_id": "pie-s42-801",
+   "source_kind": "pie",
+   "image": "pie-s42-801.png",
+   "question": "What percentage of the pie does Litchi represent?",
+   "answer": "12",
+   "answer_type": "number",
+   "skill": "chart_reading",
+   "template": "pie_share",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "target": "Litchi"
+   }
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-801-q02",
+   "source_id": "pie-s42-801",
+   "source_kind": "pie",
+   "image": "pie-s42-801.png",
+   "question": "How many slices does the pie chart have?",
+   "answer": "8",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "pie_count",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "pie-s42-801-q03",
+   "source_id": "pie-s42-801",
+   "source_kind": "pie",
+   "image": "pie-s42-801.png",
+   "question": "What is the combined percentage of Grape and Guava?",
+   "answer": "28",
+   "answer_type": "number",
+   "skill": "numerical",
+   "template": "pie_combined",
+   "probes": [
+    {
+     "question": "What percentage of the pie does Grape represent?",
+     "answer": "6",
+     "skill": "chart_reading"
+    },
+    {
+     "question": "What percentage of the pie does Guava represent?",
+     "answer": "22",
+     "skill": "chart_reading"
+    }
+   ],
+   "options": [],
+   "meta": {}
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-800-q00",
+   "source_id": "scene-s42-800",
+   "source_kind": "scene",
+   "image": "scene-s42-800.png",
+   "question": "How many blue shapes are in the image?",
+   "answer": "4",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_color",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "color": "blue"
+   }
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-800-q01",
+   "source_id": "scene-s42-800",
+   "source_kind": "scene",
+   "image": "scene-s42-800.png",
+   "question": "How many triangles are in the image?",
+   "answer": "7",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_shape",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "shape": "triangle"
+   }
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-800-q02",
+   "source_id": "scene-s42-800",
+   "source_kind": "scene",
+   "image": "scene-s42-800.png",
+   "question": "How many shapes are in the image in total?",
+   "answer": "15",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_total",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-800-q03",
+   "source_id": "scene-s42-800",
+   "source_kind": "scene",
+   "image": "scene-s42-800.png",
+   "question": "What colour is the leftmost shape?",
+   "answer": "red",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_leftmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-800-q04",
+   "source_id": "scene-s42-800",
+   "source_kind": "scene",
+   "image": "scene-s42-800.png",
+   "question": "What shape is the rightmost object?",
+   "answer": "triangle",
+   "answer_type": "shape",
+   "skill": "spatial",
+   "template": "scene_rightmost_shape",
+   "probes": [],
+   "options": [
+    "circle",
+    "square",
+    "triangle",
+    "diamond"
+   ],
+   "meta": {}
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-800-q05",
+   "source_id": "scene-s42-800",
+   "source_kind": "scene",
+   "image": "scene-s42-800.png",
+   "question": "What colour is the topmost shape?",
+   "answer": "red",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_topmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-800-q06",
+   "source_id": "scene-s42-800",
+   "source_kind": "scene",
+   "image": "scene-s42-800.png",
+   "question": "What colour is the largest shape in the image?",
+   "answer": "red",
+   "answer_type": "color",
+   "skill": "object_detection",
+   "template": "scene_largest_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-800-q07",
+   "source_id": "scene-s42-800",
+   "source_kind": "scene",
+   "image": "scene-s42-800.png",
+   "question": "How many shapes are to the left of the blue circle?",
+   "answer": "1",
+   "answer_type": "count",
+   "skill": "spatial",
+   "template": "scene_left_of",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "anchor": "blue circle"
+   }
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-801-q00",
+   "source_id": "scene-s42-801",
+   "source_kind": "scene",
+   "image": "scene-s42-801.png",
+   "question": "How many yellow shapes are in the image?",
+   "answer": "3",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_color",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "color": "yellow"
+   }
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-801-q01",
+   "source_id": "scene-s42-801",
+   "source_kind": "scene",
+   "image": "scene-s42-801.png",
+   "question": "How many diamonds are in the image?",
+   "answer": "2",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_shape",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "shape": "diamond"
+   }
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-801-q02",
+   "source_id": "scene-s42-801",
+   "source_kind": "scene",
+   "image": "scene-s42-801.png",
+   "question": "How many shapes are in the image in total?",
+   "answer": "15",
+   "answer_type": "count",
+   "skill": "counting",
+   "template": "scene_count_total",
+   "probes": [],
+   "options": [],
+   "meta": {}
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-801-q03",
+   "source_id": "scene-s42-801",
+   "source_kind": "scene",
+   "image": "scene-s42-801.png",
+   "question": "What colour is the leftmost shape?",
+   "answer": "blue",
+   "answer_type": "color",
+   "skill": "spatial",
+   "template": "scene_leftmost_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-801-q04",
+   "source_id": "scene-s42-801",
+   "source_kind": "scene",
+   "image": "scene-s42-801.png",
+   "question": "What shape is the rightmost object?",
+   "answer": "triangle",
+   "answer_type": "shape",
+   "skill": "spatial",
+   "template": "scene_rightmost_shape",
+   "probes": [],
+   "options": [
+    "circle",
+    "square",
+    "triangle",
+    "diamond"
+   ],
+   "meta": {}
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-801-q05",
+   "source_id": "scene-s42-801",
+   "source_kind": "scene",
+   "image": "scene-s42-801.png",
+   "question": "What colour is the largest shape in the image?",
+   "answer": "orange",
+   "answer_type": "color",
+   "skill": "object_detection",
+   "template": "scene_largest_color",
+   "probes": [],
+   "options": [
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "red",
+    "yellow"
+   ],
+   "meta": {}
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ },
+ {
+  "task": {
+   "task_id": "scene-s42-801-q06",
+   "source_id": "scene-s42-801",
+   "source_kind": "scene",
+   "image": "scene-s42-801.png",
+   "question": "How many shapes are to the left of the purple diamond?",
+   "answer": "2",
+   "answer_type": "count",
+   "skill": "spatial",
+   "template": "scene_left_of",
+   "probes": [],
+   "options": [],
+   "meta": {
+    "anchor": "purple diamond"
+   }
+  },
+  "level": 8,
+  "difficulty": "hard",
+  "factors": {
+   "n_elements": 15,
+   "font_size": 7,
+   "value_labels": false,
+   "noise": 0.6,
+   "low_contrast": true,
+   "close_values": true,
+   "truncated_axis": true
+  },
+  "traps": [
+   "truncated_axis",
+   "low_contrast",
+   "close_values"
+  ]
+ }
+]

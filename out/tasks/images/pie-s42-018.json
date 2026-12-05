@@ -1,0 +1,44 @@
+{
+  "data": {
+    "chart_id": "pie-s42-018",
+    "columns": [],
+    "kind": "pie",
+    "labels": [
+      "Plum",
+      "Guava",
+      "Papaya",
+      "Apricot"
+    ],
+    "series": {
+      "share": [
+        23,
+        37,
+        25,
+        15
+      ]
+    },
+    "theme": "fruit",
+    "title": "Fruit sold share",
+    "unit": "%"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      18.0,
+      53.5,
+      622.0,
+      402.0
+    ]
+  },
+  "image": "pie-s42-018.png",
+  "image_sha256": "04953d23d86ed96f404cfd1049a4456f4df451c64d52c8c813eadd5d7e6f539d",
+  "style": {
+    "font_size": 12,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

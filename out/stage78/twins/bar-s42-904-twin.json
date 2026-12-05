@@ -1,0 +1,46 @@
+{
+  "data": {
+    "chart_id": "bar-s42-904-twin",
+    "kind": "bar",
+    "theme": "app",
+    "title": "Daily active users",
+    "unit": "thousands",
+    "labels": [
+      "Photos",
+      "Files",
+      "News"
+    ],
+    "series": {
+      "value": [
+        21,
+        53,
+        80
+      ]
+    },
+    "columns": []
+  },
+  "style": {
+    "palette": "dark2",
+    "grid": false,
+    "value_labels": true,
+    "font_size": 11,
+    "truncated_axis": false,
+    "low_contrast": false,
+    "noise": 0.0
+  },
+  "geometry": {
+    "axes_px": [
+      69.8,
+      50.7,
+      623.5,
+      375.3
+    ],
+    "y_range": [
+      0.0,
+      92.0
+    ]
+  },
+  "factors": {},
+  "image": "bar-s42-904-twin.png",
+  "image_sha256": "55b7cce6a3d0ff31a9a45a4d2c9101a93af9440b8474ca64507abeeb90aa05a1"
+}

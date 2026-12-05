@@ -1,0 +1,50 @@
+{
+  "data": {
+    "chart_id": "bar-s42-006",
+    "columns": [],
+    "kind": "bar",
+    "labels": [
+      "Files",
+      "Wallet",
+      "News",
+      "Health",
+      "Weather"
+    ],
+    "series": {
+      "value": [
+        71,
+        54,
+        48,
+        18,
+        87
+      ]
+    },
+    "theme": "app",
+    "title": "Daily active users",
+    "unit": "thousands"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      86.7,
+      56.3,
+      620.5,
+      368.9
+    ],
+    "y_range": [
+      0.0,
+      100.05
+    ]
+  },
+  "image": "bar-s42-006.png",
+  "image_sha256": "e07a4a276ab990d0c154c2c35601d44ba09ab4aa5679bc3fcbeee44bb47b67b9",
+  "style": {
+    "font_size": 13,
+    "grid": true,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

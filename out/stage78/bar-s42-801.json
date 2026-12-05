@@ -1,0 +1,78 @@
+{
+  "data": {
+    "chart_id": "bar-s42-801",
+    "columns": [],
+    "kind": "bar",
+    "labels": [
+      "Pune",
+      "Jaipur",
+      "Nashik",
+      "Bhopal",
+      "Nagpur",
+      "Rajkot",
+      "Madurai",
+      "Mumbai",
+      "Thane",
+      "Surat",
+      "Indore",
+      "Kanpur",
+      "Kochi",
+      "Patna",
+      "Chennai"
+    ],
+    "series": {
+      "value": [
+        10,
+        68,
+        67,
+        35,
+        49,
+        82,
+        43,
+        36,
+        75,
+        37,
+        84,
+        86,
+        58,
+        12,
+        50
+      ]
+    },
+    "theme": "city",
+    "title": "Average daily visitors",
+    "unit": "thousands"
+  },
+  "factors": {
+    "close_values": true,
+    "font_size": 7,
+    "low_contrast": true,
+    "n_elements": 15,
+    "noise": 0.6,
+    "truncated_axis": true,
+    "value_labels": false
+  },
+  "geometry": {
+    "axes_px": [
+      49.9,
+      39.3,
+      629.5,
+      388.0
+    ],
+    "y_range": [
+      0.8800000000000008,
+      90.3
+    ]
+  },
+  "image": "bar-s42-801.png",
+  "image_sha256": "dec9df4ff0d46685d7127dd21feeeb406b6e56f9bcbe83d13d1eecbf55ae4328",
+  "style": {
+    "font_size": 7,
+    "grid": false,
+    "low_contrast": true,
+    "noise": 0.6,
+    "palette": "blue-orange",
+    "truncated_axis": true,
+    "value_labels": false
+  }
+}

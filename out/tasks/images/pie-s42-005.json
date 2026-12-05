@@ -1,0 +1,46 @@
+{
+  "data": {
+    "chart_id": "pie-s42-005",
+    "columns": [],
+    "kind": "pie",
+    "labels": [
+      "Jaipur",
+      "Patna",
+      "Kanpur",
+      "Nashik",
+      "Bhopal"
+    ],
+    "series": {
+      "share": [
+        7,
+        14,
+        58,
+        6,
+        15
+      ]
+    },
+    "theme": "city",
+    "title": "Average daily visitors",
+    "unit": "%"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      18.0,
+      53.5,
+      622.0,
+      391.9
+    ]
+  },
+  "image": "pie-s42-005.png",
+  "image_sha256": "9a88f3b95746b530379510f1e48066993b470aca6801fecc185e593181e143a5",
+  "style": {
+    "font_size": 12,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

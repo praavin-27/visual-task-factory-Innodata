@@ -1,0 +1,53 @@
+{
+  "data": {
+    "chart_id": "bar-s42-200",
+    "columns": [],
+    "kind": "bar",
+    "labels": [
+      "Fencing",
+      "Squash",
+      "Boxing",
+      "Hockey"
+    ],
+    "series": {
+      "value": [
+        44,
+        11,
+        12,
+        65
+      ]
+    },
+    "theme": "sport",
+    "title": "Medals won",
+    "unit": "medals"
+  },
+  "factors": {
+    "font_size": 13,
+    "n_elements": 4,
+    "noise": 0.0,
+    "value_labels": true
+  },
+  "geometry": {
+    "axes_px": [
+      79.7,
+      56.3,
+      620.5,
+      368.9
+    ],
+    "y_range": [
+      0.0,
+      74.75
+    ]
+  },
+  "image": "bar-s42-200.png",
+  "image_sha256": "8905ec82e3a91c774e66336440b4fcc805518b5c3912d218351b21edfd9ee7fb",
+  "style": {
+    "font_size": 13,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "dark2",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

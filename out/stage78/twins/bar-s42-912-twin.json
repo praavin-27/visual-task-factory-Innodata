@@ -1,0 +1,56 @@
+{
+  "data": {
+    "chart_id": "bar-s42-912-twin",
+    "kind": "bar",
+    "theme": "fruit",
+    "title": "Fruit sold per day",
+    "unit": "kg",
+    "labels": [
+      "Plum",
+      "Cherry",
+      "Mango",
+      "Date",
+      "Apricot",
+      "Grape",
+      "Fig",
+      "Litchi"
+    ],
+    "series": {
+      "value": [
+        38,
+        52,
+        26,
+        29,
+        60,
+        24,
+        82,
+        91
+      ]
+    },
+    "columns": []
+  },
+  "style": {
+    "palette": "blue-orange",
+    "grid": false,
+    "value_labels": true,
+    "font_size": 12,
+    "truncated_axis": false,
+    "low_contrast": false,
+    "noise": 0.0
+  },
+  "geometry": {
+    "axes_px": [
+      81.3,
+      53.5,
+      622.0,
+      372.1
+    ],
+    "y_range": [
+      0.0,
+      104.64999999999999
+    ]
+  },
+  "factors": {},
+  "image": "bar-s42-912-twin.png",
+  "image_sha256": "22cc49d5da97fc6fbe3b146a81f2e992319fcbfec89f83656b2cc72fdd683c07"
+}

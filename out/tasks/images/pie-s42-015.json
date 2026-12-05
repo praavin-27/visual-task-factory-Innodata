@@ -1,0 +1,44 @@
+{
+  "data": {
+    "chart_id": "pie-s42-015",
+    "columns": [],
+    "kind": "pie",
+    "labels": [
+      "Maps",
+      "Music",
+      "Notes",
+      "Games"
+    ],
+    "series": {
+      "share": [
+        26,
+        22,
+        24,
+        28
+      ]
+    },
+    "theme": "app",
+    "title": "Daily active users",
+    "unit": "%"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      16.5,
+      50.7,
+      623.5,
+      403.5
+    ]
+  },
+  "image": "pie-s42-015.png",
+  "image_sha256": "26323a78941db1b58699806616a688d65694a8e7b25046c513971583dd184cfd",
+  "style": {
+    "font_size": 11,
+    "grid": true,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

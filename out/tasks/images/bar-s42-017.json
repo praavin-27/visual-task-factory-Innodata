@@ -1,0 +1,46 @@
+{
+  "data": {
+    "chart_id": "bar-s42-017",
+    "columns": [],
+    "kind": "bar",
+    "labels": [
+      "Files",
+      "Photos",
+      "Clock"
+    ],
+    "series": {
+      "value": [
+        53,
+        22,
+        85
+      ]
+    },
+    "theme": "app",
+    "title": "Daily active users",
+    "unit": "thousands"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      79.7,
+      56.3,
+      620.5,
+      368.9
+    ],
+    "y_range": [
+      0.0,
+      97.74999999999999
+    ]
+  },
+  "image": "bar-s42-017.png",
+  "image_sha256": "d3ade776b61c6908f7e821e20cecda362672508792eb641b200c22e3bb75d71c",
+  "style": {
+    "font_size": 13,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": false
+  }
+}

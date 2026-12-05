@@ -1,0 +1,44 @@
+{
+  "data": {
+    "chart_id": "pie-s42-017",
+    "columns": [],
+    "kind": "pie",
+    "labels": [
+      "Surat",
+      "Thane",
+      "Nashik",
+      "Kochi"
+    ],
+    "series": {
+      "share": [
+        22,
+        12,
+        8,
+        58
+      ]
+    },
+    "theme": "city",
+    "title": "Average daily visitors",
+    "unit": "%"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      18.0,
+      53.5,
+      622.0,
+      402.0
+    ]
+  },
+  "image": "pie-s42-017.png",
+  "image_sha256": "72b99545e04b0135767860184e655f0dfdd590a4755016437769400468b2781e",
+  "style": {
+    "font_size": 12,
+    "grid": true,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

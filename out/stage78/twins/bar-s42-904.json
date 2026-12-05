@@ -1,0 +1,46 @@
+{
+  "data": {
+    "chart_id": "bar-s42-904",
+    "columns": [],
+    "kind": "bar",
+    "labels": [
+      "Photos",
+      "Files",
+      "News"
+    ],
+    "series": {
+      "value": [
+        21,
+        80,
+        53
+      ]
+    },
+    "theme": "app",
+    "title": "Daily active users",
+    "unit": "thousands"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      69.8,
+      50.7,
+      623.5,
+      375.3
+    ],
+    "y_range": [
+      0.0,
+      92.0
+    ]
+  },
+  "image": "bar-s42-904.png",
+  "image_sha256": "1d7dc25b13efeb50f809b907402129e9594f485c941f35b70ac8aed316f40f89",
+  "style": {
+    "font_size": 11,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "dark2",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

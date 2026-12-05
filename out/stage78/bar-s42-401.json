@@ -1,0 +1,59 @@
+{
+  "data": {
+    "chart_id": "bar-s42-401",
+    "columns": [],
+    "kind": "bar",
+    "labels": [
+      "Jaipur",
+      "Patna",
+      "Pune",
+      "Surat",
+      "Delhi",
+      "Nashik",
+      "Mumbai"
+    ],
+    "series": {
+      "value": [
+        82,
+        35,
+        19,
+        27,
+        36,
+        43,
+        81
+      ]
+    },
+    "theme": "city",
+    "title": "Average daily visitors",
+    "unit": "thousands"
+  },
+  "factors": {
+    "font_size": 11,
+    "n_elements": 7,
+    "noise": 0.0,
+    "value_labels": false
+  },
+  "geometry": {
+    "axes_px": [
+      69.8,
+      50.7,
+      623.5,
+      375.3
+    ],
+    "y_range": [
+      0.0,
+      94.3
+    ]
+  },
+  "image": "bar-s42-401.png",
+  "image_sha256": "f33a11b0b8ca155be481369ca73458298fc4d70312338442df39a527ccee239f",
+  "style": {
+    "font_size": 11,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "dark2",
+    "truncated_axis": false,
+    "value_labels": false
+  }
+}

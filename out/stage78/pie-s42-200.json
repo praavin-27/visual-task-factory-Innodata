@@ -1,0 +1,49 @@
+{
+  "data": {
+    "chart_id": "pie-s42-200",
+    "columns": [],
+    "kind": "pie",
+    "labels": [
+      "Rowing",
+      "Skating",
+      "Fencing",
+      "Polo"
+    ],
+    "series": {
+      "share": [
+        34,
+        6,
+        42,
+        18
+      ]
+    },
+    "theme": "sport",
+    "title": "Medals won",
+    "unit": "%"
+  },
+  "factors": {
+    "font_size": 13,
+    "n_elements": 4,
+    "noise": 0.0,
+    "value_labels": true
+  },
+  "geometry": {
+    "axes_px": [
+      19.5,
+      56.3,
+      620.5,
+      400.5
+    ]
+  },
+  "image": "pie-s42-200.png",
+  "image_sha256": "068867236a0efd47c8cb40325a3abb6c68c8b1595901a7850c119422c5b0a6f8",
+  "style": {
+    "font_size": 13,
+    "grid": true,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "dark2",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

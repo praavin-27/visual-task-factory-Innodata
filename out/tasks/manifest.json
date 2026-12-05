@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "sources": 126,
+  "sources_verified": 118,
+  "candidate_tasks": 687,
+  "kept_tasks": 571,
+  "funnel": {
+    "candidates": 687,
+    "source_ocr_unconfirmed": 32,
+    "blind_solvable": 84,
+    "kept": 571
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "data": {
+    "chart_id": "bar-s42-009",
+    "columns": [],
+    "kind": "bar",
+    "labels": [
+      "Luge",
+      "Judo",
+      "Archery"
+    ],
+    "series": {
+      "value": [
+        78,
+        23,
+        81
+      ]
+    },
+    "theme": "sport",
+    "title": "Medals won",
+    "unit": "medals"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      74.7,
+      53.5,
+      622.0,
+      372.1
+    ],
+    "y_range": [
+      0.0,
+      93.14999999999999
+    ]
+  },
+  "image": "bar-s42-009.png",
+  "image_sha256": "2d36112c10b82e71fb58d9f3b84d9e7059d2a9fee951fbeb272261f7e61918ab",
+  "style": {
+    "font_size": 12,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "dark2",
+    "truncated_axis": false,
+    "value_labels": false
+  }
+}

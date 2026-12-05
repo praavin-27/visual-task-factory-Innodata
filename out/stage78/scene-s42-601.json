@@ -1,0 +1,118 @@
+{
+  "data": {
+    "height": 420,
+    "objects": [
+      {
+        "color": "orange",
+        "cx": 78,
+        "cy": 330,
+        "obj_id": 0,
+        "radius": 30,
+        "shape": "circle",
+        "size": "small"
+      },
+      {
+        "color": "orange",
+        "cx": 83,
+        "cy": 212,
+        "obj_id": 1,
+        "radius": 18,
+        "shape": "triangle",
+        "size": "small"
+      },
+      {
+        "color": "red",
+        "cx": 85,
+        "cy": 79,
+        "obj_id": 2,
+        "radius": 40,
+        "shape": "diamond",
+        "size": "large"
+      },
+      {
+        "color": "red",
+        "cx": 196,
+        "cy": 207,
+        "obj_id": 3,
+        "radius": 37,
+        "shape": "square",
+        "size": "large"
+      },
+      {
+        "color": "orange",
+        "cx": 197,
+        "cy": 332,
+        "obj_id": 4,
+        "radius": 35,
+        "shape": "triangle",
+        "size": "large"
+      },
+      {
+        "color": "yellow",
+        "cx": 203,
+        "cy": 95,
+        "obj_id": 5,
+        "radius": 41,
+        "shape": "circle",
+        "size": "large"
+      },
+      {
+        "color": "purple",
+        "cx": 322,
+        "cy": 218,
+        "obj_id": 6,
+        "radius": 24,
+        "shape": "square",
+        "size": "small"
+      },
+      {
+        "color": "yellow",
+        "cx": 328,
+        "cy": 341,
+        "obj_id": 7,
+        "radius": 18,
+        "shape": "square",
+        "size": "small"
+      },
+      {
+        "color": "blue",
+        "cx": 433,
+        "cy": 325,
+        "obj_id": 8,
+        "radius": 35,
+        "shape": "square",
+        "size": "large"
+      },
+      {
+        "color": "yellow",
+        "cx": 440,
+        "cy": 212,
+        "obj_id": 9,
+        "radius": 35,
+        "shape": "circle",
+        "size": "large"
+      },
+      {
+        "color": "red",
+        "cx": 561,
+        "cy": 80,
+        "obj_id": 10,
+        "radius": 37,
+        "shape": "circle",
+        "size": "large"
+      }
+    ],
+    "scene_id": "scene-s42-601",
+    "width": 640
+  },
+  "factors": {
+    "font_size": 9,
+    "low_contrast": true,
+    "n_elements": 11,
+    "noise": 0.3,
+    "value_labels": false
+  },
+  "image": "scene-s42-601.png",
+  "image_sha256": "118698a63d16679f856a0cf0b7f9175ed7cad340a6c37b345be689a7c7ae3cd9",
+  "kind": "scene"
+}

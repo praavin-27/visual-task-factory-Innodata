@@ -1,0 +1,50 @@
+{
+  "data": {
+    "chart_id": "bar-s42-014",
+    "columns": [],
+    "kind": "bar",
+    "labels": [
+      "Rajkot",
+      "Kanpur",
+      "Chennai",
+      "Delhi",
+      "Surat"
+    ],
+    "series": {
+      "value": [
+        24,
+        15,
+        22,
+        62,
+        65
+      ]
+    },
+    "theme": "city",
+    "title": "Average daily visitors",
+    "unit": "thousands"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      69.8,
+      50.7,
+      623.5,
+      375.3
+    ],
+    "y_range": [
+      0.0,
+      74.75
+    ]
+  },
+  "image": "bar-s42-014.png",
+  "image_sha256": "15b3b54138c21a382a6678cdcbcdf1c6d2a9ad17b662220d5471fe92f4b43880",
+  "style": {
+    "font_size": 11,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "dark2",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

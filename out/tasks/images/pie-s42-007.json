@@ -1,0 +1,42 @@
+{
+  "data": {
+    "chart_id": "pie-s42-007",
+    "columns": [],
+    "kind": "pie",
+    "labels": [
+      "Travel",
+      "Weather",
+      "Notes"
+    ],
+    "series": {
+      "share": [
+        14,
+        26,
+        60
+      ]
+    },
+    "theme": "app",
+    "title": "Daily active users",
+    "unit": "%"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      18.0,
+      53.5,
+      622.0,
+      402.0
+    ]
+  },
+  "image": "pie-s42-007.png",
+  "image_sha256": "fb4b90adfd218b612643d23e0d23104e25231a82ce62f62884d7fa4dcfa6bb1e",
+  "style": {
+    "font_size": 12,
+    "grid": true,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": false
+  }
+}

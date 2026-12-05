@@ -1,0 +1,48 @@
+{
+  "data": {
+    "chart_id": "bar-s42-909-twin",
+    "kind": "bar",
+    "theme": "sport",
+    "title": "Medals won",
+    "unit": "medals",
+    "labels": [
+      "Boxing",
+      "Sailing",
+      "Luge",
+      "Judo"
+    ],
+    "series": {
+      "value": [
+        33,
+        50,
+        61,
+        55
+      ]
+    },
+    "columns": []
+  },
+  "style": {
+    "palette": "dark2",
+    "grid": false,
+    "value_labels": true,
+    "font_size": 12,
+    "truncated_axis": false,
+    "low_contrast": false,
+    "noise": 0.0
+  },
+  "geometry": {
+    "axes_px": [
+      74.7,
+      53.5,
+      622.0,
+      372.1
+    ],
+    "y_range": [
+      0.0,
+      70.14999999999999
+    ]
+  },
+  "factors": {},
+  "image": "bar-s42-909-twin.png",
+  "image_sha256": "d63ed5ac7968708d4f6e5bf440b89e94d193c88333953b3132a8fe1edeaeaeaf"
+}

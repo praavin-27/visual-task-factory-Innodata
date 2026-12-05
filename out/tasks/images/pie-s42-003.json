@@ -1,0 +1,48 @@
+{
+  "data": {
+    "chart_id": "pie-s42-003",
+    "columns": [],
+    "kind": "pie",
+    "labels": [
+      "Books",
+      "Travel",
+      "Games",
+      "News",
+      "Weather",
+      "Files"
+    ],
+    "series": {
+      "share": [
+        20,
+        30,
+        6,
+        16,
+        7,
+        21
+      ]
+    },
+    "theme": "app",
+    "title": "Daily active users",
+    "unit": "%"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      18.0,
+      53.5,
+      622.0,
+      394.8
+    ]
+  },
+  "image": "pie-s42-003.png",
+  "image_sha256": "22880529dca6ba7a04c0f1adcbb6fdc58ff418cddae8979ddddc76c267387c73",
+  "style": {
+    "font_size": 12,
+    "grid": true,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "dark2",
+    "truncated_axis": false,
+    "value_labels": false
+  }
+}

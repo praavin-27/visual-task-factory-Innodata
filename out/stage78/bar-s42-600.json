@@ -1,0 +1,68 @@
+{
+  "data": {
+    "chart_id": "bar-s42-600",
+    "columns": [],
+    "kind": "bar",
+    "labels": [
+      "Mail",
+      "Games",
+      "Travel",
+      "Video",
+      "News",
+      "Maps",
+      "Books",
+      "Wallet",
+      "Notes",
+      "Weather",
+      "Chat"
+    ],
+    "series": {
+      "value": [
+        28,
+        30,
+        96,
+        21,
+        48,
+        79,
+        58,
+        64,
+        13,
+        90,
+        75
+      ]
+    },
+    "theme": "app",
+    "title": "Daily active users",
+    "unit": "thousands"
+  },
+  "factors": {
+    "font_size": 9,
+    "low_contrast": true,
+    "n_elements": 11,
+    "noise": 0.3,
+    "value_labels": false
+  },
+  "geometry": {
+    "axes_px": [
+      64.8,
+      45.0,
+      626.5,
+      381.7
+    ],
+    "y_range": [
+      0.0,
+      110.39999999999999
+    ]
+  },
+  "image": "bar-s42-600.png",
+  "image_sha256": "41344e53091117edfeb2622527a34227563c2cf6e28d0946d9a8aef61a66ded5",
+  "style": {
+    "font_size": 9,
+    "grid": false,
+    "low_contrast": true,
+    "noise": 0.3,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": false
+  }
+}

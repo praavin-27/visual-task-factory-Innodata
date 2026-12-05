@@ -1,0 +1,47 @@
+{
+  "data": {
+    "chart_id": "pie-s42-101",
+    "columns": [],
+    "kind": "pie",
+    "labels": [
+      "Skating",
+      "Polo",
+      "Squash"
+    ],
+    "series": {
+      "share": [
+        12,
+        64,
+        24
+      ]
+    },
+    "theme": "sport",
+    "title": "Medals won",
+    "unit": "%"
+  },
+  "factors": {
+    "font_size": 14,
+    "n_elements": 3,
+    "noise": 0.0,
+    "value_labels": true
+  },
+  "geometry": {
+    "axes_px": [
+      21.0,
+      59.2,
+      619.0,
+      398.6
+    ]
+  },
+  "image": "pie-s42-101.png",
+  "image_sha256": "99dfe03d1a19af6f5da184e2c10fd724f0cd48e8793502d109f23c9796f603c3",
+  "style": {
+    "font_size": 14,
+    "grid": true,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

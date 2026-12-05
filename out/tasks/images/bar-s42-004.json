@@ -1,0 +1,46 @@
+{
+  "data": {
+    "chart_id": "bar-s42-004",
+    "columns": [],
+    "kind": "bar",
+    "labels": [
+      "Grape",
+      "Pear",
+      "Papaya"
+    ],
+    "series": {
+      "value": [
+        54,
+        39,
+        11
+      ]
+    },
+    "theme": "fruit",
+    "title": "Fruit sold per day",
+    "unit": "kg"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      74.7,
+      53.5,
+      622.0,
+      372.1
+    ],
+    "y_range": [
+      0.0,
+      62.099999999999994
+    ]
+  },
+  "image": "bar-s42-004.png",
+  "image_sha256": "37b65669aca3ac85c28721dd70373991a12e6cdc90b82bc562f70d41fe878441",
+  "style": {
+    "font_size": 12,
+    "grid": true,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "dark2",
+    "truncated_axis": false,
+    "value_labels": false
+  }
+}

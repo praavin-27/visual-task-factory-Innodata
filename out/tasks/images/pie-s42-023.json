@@ -1,0 +1,46 @@
+{
+  "data": {
+    "chart_id": "pie-s42-023",
+    "columns": [],
+    "kind": "pie",
+    "labels": [
+      "Pune",
+      "Chennai",
+      "Bhopal",
+      "Patna",
+      "Nashik"
+    ],
+    "series": {
+      "share": [
+        35,
+        23,
+        6,
+        21,
+        15
+      ]
+    },
+    "theme": "city",
+    "title": "Average daily visitors",
+    "unit": "%"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      19.5,
+      56.3,
+      620.5,
+      393.5
+    ]
+  },
+  "image": "pie-s42-023.png",
+  "image_sha256": "8978fcaf529ce40d82745c1c7cd8ffbd934dd3aca8f4fea0b102ccc525816081",
+  "style": {
+    "font_size": 13,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "data": {
+    "chart_id": "bar-s42-905-twin",
+    "kind": "bar",
+    "theme": "sport",
+    "title": "Medals won",
+    "unit": "medals",
+    "labels": [
+      "Curling",
+      "Luge",
+      "Skating",
+      "Hockey",
+      "Cycling",
+      "Squash",
+      "Polo"
+    ],
+    "series": {
+      "value": [
+        42,
+        12,
+        44,
+        84,
+        17,
+        72,
+        60
+      ]
+    },
+    "columns": []
+  },
+  "style": {
+    "palette": "dark2",
+    "grid": false,
+    "value_labels": false,
+    "font_size": 12,
+    "truncated_axis": false,
+    "low_contrast": false,
+    "noise": 0.0
+  },
+  "geometry": {
+    "axes_px": [
+      74.7,
+      53.5,
+      622.0,
+      372.1
+    ],
+    "y_range": [
+      0.0,
+      96.6
+    ]
+  },
+  "factors": {},
+  "image": "bar-s42-905-twin.png",
+  "image_sha256": "0de02a30f424a2f27d455f8238c035d9cff15dadc527d8bfeccf8f697ec772a8"
+}

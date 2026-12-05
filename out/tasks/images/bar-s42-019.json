@@ -1,0 +1,52 @@
+{
+  "data": {
+    "chart_id": "bar-s42-019",
+    "columns": [],
+    "kind": "bar",
+    "labels": [
+      "Peach",
+      "Apricot",
+      "Cherry",
+      "Guava",
+      "Melon",
+      "Date"
+    ],
+    "series": {
+      "value": [
+        67,
+        22,
+        78,
+        45,
+        91,
+        38
+      ]
+    },
+    "theme": "fruit",
+    "title": "Fruit sold per day",
+    "unit": "kg"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      75.8,
+      50.7,
+      623.5,
+      375.3
+    ],
+    "y_range": [
+      0.0,
+      104.64999999999999
+    ]
+  },
+  "image": "bar-s42-019.png",
+  "image_sha256": "b510200905c549c25dc078160cf9501deb6c2f41f8033c5fa4bbf9eee9e9bc32",
+  "style": {
+    "font_size": 11,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "dark2",
+    "truncated_axis": false,
+    "value_labels": false
+  }
+}

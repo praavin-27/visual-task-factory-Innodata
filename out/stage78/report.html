@@ -1,0 +1,121 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solver Ladder and Failure Map</title><style>
+:root{--bg:#faf8f4;--fg:#1f1d1a;--muted:#6b665e;--card:#fff;--line:#e4dfd5;
+--blue:#2a78d6;--orange:#d95926;--good:#2f7d4f;--chip:#eef3fb}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15171a;--fg:#ecebe8;
+--muted:#a09b92;--card:#1d2024;--line:#2f3338;--blue:#3987e5;--orange:#eb6834;--good:#5cb87f;--chip:#1f2a3a}}
+:root[data-theme="dark"]{--bg:#15171a;--fg:#ecebe8;--muted:#a09b92;--card:#1d2024;--line:#2f3338;
+--blue:#3987e5;--orange:#eb6834;--good:#5cb87f;--chip:#1f2a3a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 Inter,system-ui,sans-serif;
+padding-block:30px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1000px;margin:0 auto}
+h1{margin:0 0 4px;font-size:2rem;text-wrap:balance}
+h2{font-size:1.2rem;margin:36px 0 10px;padding-top:10px;border-top:1px solid var(--line)}
+.lead{color:var(--muted);max-width:66ch;margin:0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:20px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;min-width:0}
+.kpi b{display:block;font-size:1.9rem;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi span{color:var(--muted);font-size:.85rem}
+.funnel{display:grid;gap:7px;margin-top:6px}
+.frow{display:grid;grid-template-columns:230px 1fr 56px;gap:10px;align-items:center;font-size:.9rem}
+@media(max-width:620px){.frow{grid-template-columns:140px 1fr 46px}}
+.bar{height:16px;border-radius:4px;background:var(--blue);min-width:2px}
+.bar.rej{background:var(--orange)}
+.num{text-align:right;font-variant-numeric:tabular-nums;color:var(--muted)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.88rem}
+th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.74rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.pill{font-size:.72rem;padding:2px 8px;border-radius:99px;background:var(--chip);color:var(--blue);white-space:nowrap}
+.pill.bad{background:#fbeee8;color:var(--orange)}
+.pill.ok{background:#e8f3ec;color:var(--good)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .pill.bad{background:#33221b}
+:root:not([data-theme="light"]) .pill.ok{background:#1b2a21}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;min-width:0}
+.card img{width:100%;height:auto;border-radius:6px;background:#fff}
+.card p{margin:6px 0;font-size:.88rem;overflow-wrap:anywhere}
+.q{font-weight:600}
+.note{border-left:4px solid var(--orange);background:var(--card);padding:10px 14px;border-radius:0 8px 8px 0;color:var(--muted)}
+
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.mini .card h3{margin:0 0 2px;font-size:.95rem}
+.mini .card p.sub{margin:0 0 8px;color:var(--muted);font-size:.78rem}
+.cols{display:flex;align-items:flex-end;gap:4px;height:92px;border-bottom:1px solid var(--line);padding-bottom:0}
+.cols div{flex:1;background:var(--blue);border-radius:3px 3px 0 0;min-height:2px;position:relative}
+.cols div.bp{background:var(--orange)}
+.axis{display:flex;gap:4px;margin-top:3px}
+.axis span{flex:1;text-align:center;font-size:.64rem;color:var(--muted)}
+.mark{font-size:.72rem;color:var(--orange);margin-top:6px}
+.mark.none{color:var(--muted)}
+</style></head><body><div class="wrap">
+<h1>Stages 7 and 8: difficulty, solvers and failure types</h1>
+<p class="lead">Seed 42. 282 verified tasks spread over eight difficulty levels,
+plus 16 counterfactual twin pairs. No AI model has been run yet; these are the
+built-in solvers, which exist to prove the benchmark can tell looking from guessing.</p>
+
+<div class="kpis">
+<div class="kpi"><b>282</b><span>tasks across 8 levels</span></div>
+<div class="kpi"><b>6</b><span>solvers on the ladder</span></div>
+<div class="kpi"><b>49%</b><span>gap between the weakest sighted solver and the best blind one</span></div>
+<div class="kpi"><b>16</b><span>twin pairs</span></div>
+</div>
+
+<h2>1. The difficulty levels</h2>
+<p class="lead">One setting per factor per level, so when accuracy falls we can say which factor moved.
+The last three levels also add traps: pale colours, two values almost equal, and a y axis that does
+not start at zero. A trap makes the chart misleading, never wrong — the answer still comes from the data.</p>
+<div class="scroll"><table>
+<tr><th class="n">Level</th><th>Bucket</th><th class="n">Elements</th><th class="n">Font</th>
+<th>Value labels</th><th class="n">Noise</th><th>Traps</th></tr><tr><td class='n'>1</td><td>easy</td><td class='n'>3</td><td class='n'>14pt</td><td>yes</td><td class='n'>0.0</td><td>—</td></tr><tr><td class='n'>2</td><td>easy</td><td class='n'>4</td><td class='n'>13pt</td><td>yes</td><td class='n'>0.0</td><td>—</td></tr><tr><td class='n'>3</td><td>easy</td><td class='n'>6</td><td class='n'>12pt</td><td>yes</td><td class='n'>0.0</td><td>—</td></tr><tr><td class='n'>4</td><td>medium</td><td class='n'>7</td><td class='n'>11pt</td><td>no</td><td class='n'>0.0</td><td>—</td></tr><tr><td class='n'>5</td><td>medium</td><td class='n'>9</td><td class='n'>10pt</td><td>no</td><td class='n'>0.15</td><td>—</td></tr><tr><td class='n'>6</td><td>hard</td><td class='n'>11</td><td class='n'>9pt</td><td>no</td><td class='n'>0.3</td><td>low contrast</td></tr><tr><td class='n'>7</td><td>hard</td><td class='n'>13</td><td class='n'>8pt</td><td>no</td><td class='n'>0.45</td><td>low contrast, close values</td></tr><tr><td class='n'>8</td><td>hard</td><td class='n'>15</td><td class='n'>7pt</td><td>no</td><td class='n'>0.6</td><td>low contrast, close values, truncated axis</td></tr></table></div>
+
+<h2>2. The solver ladder</h2>
+<p class="lead">A benchmark is only worth anything if it separates these. The oracle returns the answer
+key, so its score is the proof that every task is solvable. The pixel solver measures the image without
+being a language model, so it shows the tasks can be passed by looking.</p>
+<div class="scroll"><table>
+<tr><th>Solver</th><th>Type</th><th class="n">Accuracy</th><th class="n">Tasks</th><th class="n">Mean time</th></tr>
+<tr><td>oracle</td><td><span class='pill ok'>sees the image</span></td><td class='n'>100.0%</td><td class='n'>282</td><td class='n'>0.0 ms</td></tr><tr><td>pixel</td><td><span class='pill ok'>sees the image</span></td><td class='n'>83.7%</td><td class='n'>282</td><td class='n'>66.2 ms</td></tr><tr><td>noisy_oracle</td><td><span class='pill ok'>sees the image</span></td><td class='n'>71.6%</td><td class='n'>282</td><td class='n'>0.0 ms</td></tr><tr><td>blind_text</td><td><span class='pill bad'>blind</span></td><td class='n'>22.7%</td><td class='n'>282</td><td class='n'>0.0 ms</td></tr><tr><td>random</td><td><span class='pill bad'>blind</span></td><td class='n'>11.0%</td><td class='n'>282</td><td class='n'>0.0 ms</td></tr><tr><td>null</td><td><span class='pill bad'>blind</span></td><td class='n'>0.0%</td><td class='n'>282</td><td class='n'>0.0 ms</td></tr></table></div>
+
+<h2>3. Accuracy by skill</h2>
+<div class="scroll"><table><tr><th>Skill</th><th class='n'>oracle</th><th class='n'>pixel</th><th class='n'>noisy_oracle</th><th class='n'>blind_text</th><th class='n'>random</th><th class='n'>null</th></tr><tr><td>chart reading</td><td class='n'>100%</td><td class='n'>88%</td><td class='n'>73%</td><td class='n'>17%</td><td class='n'>20%</td><td class='n'>0%</td></tr><tr><td>counting</td><td class='n'>100%</td><td class='n'>100%</td><td class='n'>72%</td><td class='n'>29%</td><td class='n'>4%</td><td class='n'>0%</td></tr><tr><td>numerical</td><td class='n'>100%</td><td class='n'>59%</td><td class='n'>72%</td><td class='n'>9%</td><td class='n'>0%</td><td class='n'>0%</td></tr><tr><td>object detection</td><td class='n'>100%</td><td class='n'>54%</td><td class='n'>38%</td><td class='n'>31%</td><td class='n'>0%</td><td class='n'>0%</td></tr><tr><td>spatial</td><td class='n'>100%</td><td class='n'>74%</td><td class='n'>75%</td><td class='n'>30%</td><td class='n'>15%</td><td class='n'>0%</td></tr></table></div>
+
+<h2>4. Break-point map: where each solver stops being reliable</h2>
+<p class="lead">Each column is one difficulty level, left to right. The floor is 80% of that solver's own
+accuracy on the easiest level, so a weak solver is not credited with a break point it never had.
+The orange column is where it breaks.</p>
+<div class="mini"><div class='card'><h3>null</h3><p class='sub'>overall 0% · easiest level 0%</p><div class="cols"><div class="" style="height:0%" title="level 1: 0%"></div><div class="" style="height:0%" title="level 2: 0%"></div><div class="" style="height:0%" title="level 3: 0%"></div><div class="" style="height:0%" title="level 4: 0%"></div><div class="" style="height:0%" title="level 5: 0%"></div><div class="" style="height:0%" title="level 6: 0%"></div><div class="" style="height:0%" title="level 7: 0%"></div><div class="" style="height:0%" title="level 8: 0%"></div></div><div class="axis"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span></div><p class='mark none'>solver is already below 50% on the easiest level, so there is no break point to measure</p></div><div class='card'><h3>random</h3><p class='sub'>overall 11% · easiest level 14%</p><div class="cols"><div class="" style="height:14%" title="level 1: 14%"></div><div class="" style="height:8%" title="level 2: 8%"></div><div class="" style="height:14%" title="level 3: 14%"></div><div class="" style="height:11%" title="level 4: 11%"></div><div class="" style="height:3%" title="level 5: 3%"></div><div class="" style="height:14%" title="level 6: 14%"></div><div class="" style="height:8%" title="level 7: 8%"></div><div class="" style="height:14%" title="level 8: 14%"></div></div><div class="axis"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span></div><p class='mark none'>solver is already below 50% on the easiest level, so there is no break point to measure</p></div><div class='card'><h3>blind_text</h3><p class='sub'>overall 23% · easiest level 28%</p><div class="cols"><div class="" style="height:28%" title="level 1: 28%"></div><div class="" style="height:14%" title="level 2: 14%"></div><div class="" style="height:31%" title="level 3: 31%"></div><div class="" style="height:17%" title="level 4: 17%"></div><div class="" style="height:21%" title="level 5: 21%"></div><div class="" style="height:20%" title="level 6: 20%"></div><div class="" style="height:22%" title="level 7: 22%"></div><div class="" style="height:29%" title="level 8: 29%"></div></div><div class="axis"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span></div><p class='mark none'>solver is already below 50% on the easiest level, so there is no break point to measure</p></div><div class='card'><h3>pixel</h3><p class='sub'>overall 84% · easiest level 94%</p><div class="cols"><div class="" style="height:94%" title="level 1: 94%"></div><div class="" style="height:89%" title="level 2: 89%"></div><div class="" style="height:94%" title="level 3: 94%"></div><div class="" style="height:80%" title="level 4: 80%"></div><div class="" style="height:85%" title="level 5: 85%"></div><div class="" style="height:80%" title="level 6: 80%"></div><div class="bp" style="height:75%" title="level 7: 75%"></div><div class="" style="height:71%" title="level 8: 71%"></div></div><div class="axis"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span></div><p class='mark'>breaks at level 7 (hard), a 23% fall</p></div><div class='card'><h3>noisy_oracle</h3><p class='sub'>overall 72% · easiest level 75%</p><div class="cols"><div class="" style="height:75%" title="level 1: 75%"></div><div class="" style="height:86%" title="level 2: 86%"></div><div class="" style="height:77%" title="level 3: 77%"></div><div class="" style="height:74%" title="level 4: 74%"></div><div class="" style="height:68%" title="level 5: 68%"></div><div class="" style="height:63%" title="level 6: 63%"></div><div class="bp" style="height:56%" title="level 7: 56%"></div><div class="" style="height:74%" title="level 8: 74%"></div></div><div class="axis"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span></div><p class='mark'>breaks at level 7 (hard), a 1% fall</p></div><div class='card'><h3>oracle</h3><p class='sub'>overall 100% · easiest level 100%</p><div class="cols"><div class="" style="height:100%" title="level 1: 100%"></div><div class="" style="height:100%" title="level 2: 100%"></div><div class="" style="height:100%" title="level 3: 100%"></div><div class="" style="height:100%" title="level 4: 100%"></div><div class="" style="height:100%" title="level 5: 100%"></div><div class="" style="height:100%" title="level 6: 100%"></div><div class="" style="height:100%" title="level 7: 100%"></div><div class="" style="height:100%" title="level 8: 100%"></div></div><div class="axis"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span></div><p class='mark none'>no break point found</p></div></div>
+
+<h2>5. Failure types</h2>
+<p class="lead">Six observable categories. Where a task carries diagnostic probes, the probes decide:
+if both values were read correctly and the arithmetic was still wrong, the failure is numerical, and that
+is measured rather than assumed. Where there are no probes, the category comes from the skill the task
+was built to test.</p>
+<h3 style='margin:22px 0 6px;font-size:1rem'>random <span class='pill'>11% correct</span></h3><div class='scroll'><table><tr><th>Failure type</th><th class='n'>Count</th><th class='n'>Share</th><th>Most affected template</th></tr><tr><td>Chart interpretation failure</td><td class='n'>109</td><td class='n'>43%</td><td>bar_value</td></tr><tr><td>Counting failure</td><td class='n'>77</td><td class='n'>31%</td><td>bar_count</td></tr><tr><td>Spatial reasoning failure</td><td class='n'>52</td><td class='n'>21%</td><td>scene_left_of</td></tr><tr><td>Object detection failure</td><td class='n'>13</td><td class='n'>5%</td><td>scene_largest_color</td></tr></table></div><p style='margin:8px 0 0;font-size:.88rem'><b>Recurring weaknesses</b></p><ul style='margin:4px 0;font-size:.88rem;color:var(--muted)'><li>bar_value — wrong 100% of 16 attempts, usually chart interpretation failure</li><li>bar_count — wrong 100% of 16 attempts, usually counting failure</li><li>bar_difference — wrong 100% of 16 attempts, usually chart interpretation failure</li><li>pie_share — wrong 100% of 16 attempts, usually chart interpretation failure</li></ul><h3 style='margin:22px 0 6px;font-size:1rem'>blind_text <span class='pill'>23% correct</span></h3><div class='scroll'><table><tr><th>Failure type</th><th class='n'>Count</th><th class='n'>Share</th><th>Most affected template</th></tr><tr><td>Chart interpretation failure</td><td class='n'>57</td><td class='n'>26%</td><td>bar_difference</td></tr><tr><td>Counting failure</td><td class='n'>57</td><td class='n'>26%</td><td>bar_count</td></tr><tr><td>Answer outside the allowed set</td><td class='n'>52</td><td class='n'>24%</td><td>bar_compare</td></tr><tr><td>Spatial reasoning failure</td><td class='n'>43</td><td class='n'>20%</td><td>scene_leftmost_color</td></tr><tr><td>Object detection failure</td><td class='n'>9</td><td class='n'>4%</td><td>scene_largest_color</td></tr></table></div><p style='margin:8px 0 0;font-size:.88rem'><b>Recurring weaknesses</b></p><ul style='margin:4px 0;font-size:.88rem;color:var(--muted)'><li>bar_difference — wrong 94% of 16 attempts, usually chart interpretation failure</li><li>bar_value — wrong 88% of 16 attempts, usually chart interpretation failure</li><li>bar_count — wrong 88% of 16 attempts, usually counting failure</li><li>bar_compare — wrong 88% of 16 attempts, usually answer outside the allowed set</li></ul><h3 style='margin:22px 0 6px;font-size:1rem'>pixel <span class='pill'>84% correct</span></h3><div class='scroll'><table><tr><th>Failure type</th><th class='n'>Count</th><th class='n'>Share</th><th>Most affected template</th></tr><tr><td>No answer given</td><td class='n'>20</td><td class='n'>44%</td><td>bar_value</td></tr><tr><td>Spatial reasoning failure</td><td class='n'>16</td><td class='n'>35%</td><td>scene_leftmost_color</td></tr><tr><td>Object detection failure</td><td class='n'>6</td><td class='n'>13%</td><td>scene_largest_color</td></tr><tr><td>Chart interpretation failure</td><td class='n'>4</td><td class='n'>9%</td><td>pie_combined</td></tr></table></div><p style='margin:8px 0 0;font-size:.88rem'><b>Recurring weaknesses</b></p><ul style='margin:4px 0;font-size:.88rem;color:var(--muted)'><li>bar_value — wrong 69% of 16 attempts, usually no answer given</li><li>bar_difference — wrong 69% of 16 attempts, usually no answer given</li></ul><h3 style='margin:22px 0 6px;font-size:1rem'>noisy_oracle <span class='pill'>72% correct</span></h3><div class='scroll'><table><tr><th>Failure type</th><th class='n'>Count</th><th class='n'>Share</th><th>Most affected template</th></tr><tr><td>Chart interpretation failure</td><td class='n'>30</td><td class='n'>38%</td><td>bar_compare</td></tr><tr><td>Counting failure</td><td class='n'>22</td><td class='n'>28%</td><td>bar_count</td></tr><tr><td>Spatial reasoning failure</td><td class='n'>15</td><td class='n'>19%</td><td>scene_left_of</td></tr><tr><td>Object detection failure</td><td class='n'>8</td><td class='n'>10%</td><td>scene_largest_color</td></tr><tr><td>Numerical reasoning failure</td><td class='n'>5</td><td class='n'>6%</td><td>pie_combined</td></tr></table></div><p style='margin:8px 0 0;font-size:.88rem'><b>Recurring weaknesses</b></p><ul style='margin:4px 0;font-size:.88rem;color:var(--muted)'><li>scene_largest_color — wrong 62% of 13 attempts, usually object detection failure</li></ul>
+
+<h2>6. Counterfactual twins</h2>
+<p class="lead">Each pair is two images identical except for one swap that flips the answer. A pair counts
+only when both halves are right, so a solver that guesses from layout or wording cannot score.</p>
+<div class="scroll"><table>
+<tr><th>Solver</th><th class="n">Both right</th><th class="n">One right</th><th class="n">Neither</th><th class="n">Consistency</th></tr>
+<tr><td>pixel</td><td class='n'>16</td><td class='n'>0</td><td class='n'>0</td><td class='n'>100%</td></tr><tr><td>oracle</td><td class='n'>16</td><td class='n'>0</td><td class='n'>0</td><td class='n'>100%</td></tr><tr><td>noisy_oracle</td><td class='n'>6</td><td class='n'>9</td><td class='n'>1</td><td class='n'>38%</td></tr><tr><td>random</td><td class='n'>1</td><td class='n'>6</td><td class='n'>9</td><td class='n'>6%</td></tr><tr><td>null</td><td class='n'>0</td><td class='n'>0</td><td class='n'>16</td><td class='n'>0%</td></tr><tr><td>blind_text</td><td class='n'>0</td><td class='n'>4</td><td class='n'>12</td><td class='n'>0%</td></tr></table></div>
+
+<h2>7. Adaptive difficulty</h2>
+<p class="lead">Harder after a success, easier after a failure. ▲ is a correct answer at that step and ▼ a
+wrong one. The threshold is the hardest level the solver still answers correctly at least half the time.</p>
+<div class="scroll"><table>
+<tr><th>Solver</th><th class="n">Threshold level</th><th>Bucket</th><th class="n">Steps</th><th>Path</th></tr>
+<tr><td>random</td><td class='n'>—</td><td>—</td><td class='n'>24</td><td style='font-size:.8rem;color:var(--muted)'>▼▼▼▼▼▲▼▼▲▼▼▼▼▲▼▼▲▼▼▼▼▼▼▼</td></tr><tr><td>blind_text</td><td class='n'>—</td><td>—</td><td class='n'>24</td><td style='font-size:.8rem;color:var(--muted)'>▼▼▼▼▼▼▼▲▼▼▼▼▼▼▼▼▼▲▼▼▲▼▼▲</td></tr><tr><td>pixel</td><td class='n'>8</td><td>hard</td><td class='n'>24</td><td style='font-size:.8rem;color:var(--muted)'>▲▲▲▼▲▲▲▲▲▲▲▲▲▼▲▲▲▼▲▼▼▼▲▲</td></tr><tr><td>noisy_oracle</td><td class='n'>8</td><td>hard</td><td class='n'>24</td><td style='font-size:.8rem;color:var(--muted)'>▼▼▲▲▼▲▲▼▲▲▼▲▼▼▲▲▲▲▲▲▼▼▼▲</td></tr></table></div>
+
+<h2>8. Honest limits</h2>
+<div class="note">
+<p><b>No AI model has been evaluated.</b> Everything above is the built-in solver ladder. The multi-model
+comparison, with accuracy, response time and API cost for real vision models, is stage 9 and needs an API key.</p>
+<p>The pixel solver is deliberately not an AI. It knows the drawing conventions, the way a person knows
+what a bar chart is, but never the data. Its failures are real measurement limits: it returns no answer
+when a chart has no printed value labels, which is why "no answer" is its largest failure category.</p>
+</div>
+</div></body></html>

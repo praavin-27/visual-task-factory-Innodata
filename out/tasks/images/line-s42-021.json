@@ -1,0 +1,69 @@
+{
+  "data": {
+    "chart_id": "line-s42-021",
+    "columns": [],
+    "kind": "line",
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul"
+    ],
+    "series": {
+      "East": [
+        56,
+        10,
+        17,
+        65,
+        97,
+        40,
+        47
+      ],
+      "North": [
+        71,
+        48,
+        35,
+        80,
+        23,
+        59,
+        28
+      ]
+    },
+    "theme": "fruit",
+    "title": "Fruit sold per day by month",
+    "unit": "kg"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      86.7,
+      56.3,
+      635.3,
+      368.9
+    ],
+    "legend_px": [
+      646.3,
+      56.3,
+      759.4,
+      123.5
+    ],
+    "y_range": [
+      5.6499999999999995,
+      101.35
+    ]
+  },
+  "image": "line-s42-021.png",
+  "image_sha256": "5a9cd9500c58d28a4dc693ef6dacbf998601a3ba573d51d41daaea32caf50774",
+  "style": {
+    "font_size": 13,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "dark2",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

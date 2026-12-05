@@ -1,0 +1,46 @@
+{
+  "data": {
+    "chart_id": "bar-s42-901",
+    "columns": [],
+    "kind": "bar",
+    "labels": [
+      "Rajkot",
+      "Indore",
+      "Nagpur"
+    ],
+    "series": {
+      "value": [
+        17,
+        30,
+        29
+      ]
+    },
+    "theme": "city",
+    "title": "Average daily visitors",
+    "unit": "thousands"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      69.3,
+      50.7,
+      623.5,
+      375.3
+    ],
+    "y_range": [
+      0.0,
+      34.5
+    ]
+  },
+  "image": "bar-s42-901.png",
+  "image_sha256": "471064990cfb686a95e2443ea8a45e5c1a6c9478436bd464ea61fa4f3d7c4a67",
+  "style": {
+    "font_size": 11,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

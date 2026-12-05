@@ -1,0 +1,52 @@
+{
+  "data": {
+    "chart_id": "bar-s42-018",
+    "columns": [],
+    "kind": "bar",
+    "labels": [
+      "Books",
+      "Photos",
+      "Mail",
+      "Wallet",
+      "Clock",
+      "Weather"
+    ],
+    "series": {
+      "value": [
+        88,
+        43,
+        98,
+        50,
+        81,
+        53
+      ]
+    },
+    "theme": "app",
+    "title": "Daily active users",
+    "unit": "thousands"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      81.3,
+      53.5,
+      622.0,
+      372.1
+    ],
+    "y_range": [
+      0.0,
+      112.69999999999999
+    ]
+  },
+  "image": "bar-s42-018.png",
+  "image_sha256": "6ee41fd422dcd99d642df59188b3d840b3f3215c6ffcca848a5ae85c85fc8d37",
+  "style": {
+    "font_size": 12,
+    "grid": true,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "dark2",
+    "truncated_axis": false,
+    "value_labels": false
+  }
+}

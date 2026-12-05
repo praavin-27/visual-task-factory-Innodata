@@ -1,0 +1,326 @@
+{
+  "bar_compare": {
+    "n": 24,
+    "chance": 0.5,
+    "solvers": {
+      "first_mentioned": 0.0,
+      "majority_answer": 0.0,
+      "small_count": 0.0
+    },
+    "worst_blind_accuracy": 0.0,
+    "leaks": false,
+    "verdict": "no leak"
+  },
+  "bar_count": {
+    "n": 24,
+    "chance": 0.167,
+    "solvers": {
+      "first_mentioned": 0.0,
+      "majority_answer": 0.0,
+      "small_count": 0.292
+    },
+    "worst_blind_accuracy": 0.292,
+    "leaks": false,
+    "verdict": "no leak"
+  },
+  "bar_difference": {
+    "n": 24,
+    "chance": 0.048,
+    "solvers": {
+      "first_mentioned": 0.0,
+      "majority_answer": 0.0,
+      "small_count": 0.0
+    },
+    "worst_blind_accuracy": 0.0,
+    "leaks": false,
+    "verdict": "no leak"
+  },
+  "bar_shortest": {
+    "n": 24,
+    "chance": 0.231,
+    "solvers": {
+      "first_mentioned": 0.0,
+      "majority_answer": 0.0,
+      "small_count": 0.0
+    },
+    "worst_blind_accuracy": 0.0,
+    "leaks": false,
+    "verdict": "no leak"
+  },
+  "bar_tallest": {
+    "n": 24,
+    "chance": 0.231,
+    "solvers": {
+      "first_mentioned": 0.0,
+      "majority_answer": 0.0,
+      "small_count": 0.0
+    },
+    "worst_blind_accuracy": 0.0,
+    "leaks": false,
+    "verdict": "no leak"
+  },
+  "bar_value": {
+    "n": 24,
+    "chance": 0.053,
+    "solvers": {
+      "first_mentioned": 0.0,
+      "majority_answer": 0.0,
+      "small_count": 0.0
+    },
+    "worst_blind_accuracy": 0.0,
+    "leaks": false,
+    "verdict": "no leak"
+  },
+  "line_difference": {
+    "n": 24,
+    "chance": 0.056,
+    "solvers": {
+      "first_mentioned": 0.0,
+      "majority_answer": 0.0,
+      "small_count": 0.0
+    },
+    "worst_blind_accuracy": 0.0,
+    "leaks": false,
+    "verdict": "no leak"
+  },
+  "line_peak": {
+    "n": 24,
+    "chance": 0.151,
+    "solvers": {
+      "first_mentioned": 0.0,
+      "majority_answer": 0.292,
+      "small_count": 0.0
+    },
+    "worst_blind_accuracy": 0.292,
+    "leaks": false,
+    "verdict": "no leak"
+  },
+  "line_series_count": {
+    "n": 24,
+    "chance": 0.5,
+    "solvers": {
+      "first_mentioned": 0.0,
+      "majority_answer": 0.708,
+      "small_count": 0.292
+    },
+    "worst_blind_accuracy": 0.708,
+    "leaks": true,
+    "verdict": "leaks"
+  },
+  "line_value": {
+    "n": 24,
+    "chance": 0.05,
+    "solvers": {
+      "first_mentioned": 0.0,
+      "majority_answer": 0.0,
+      "small_count": 0.0
+    },
+    "worst_blind_accuracy": 0.0,
+    "leaks": false,
+    "verdict": "no leak"
+  },
+  "line_which_higher": {
+    "n": 24,
+    "chance": 0.451,
+    "solvers": {
+      "first_mentioned": 0.0,
+      "majority_answer": 0.375,
+      "small_count": 0.0
+    },
+    "worst_blind_accuracy": 0.375,
+    "leaks": false,
+    "verdict": "no leak"
+  },
+  "pie_combined": {
+    "n": 24,
+    "chance": 0.045,
+    "solvers": {
+      "first_mentioned": 0.0,
+      "majority_answer": 0.0,
+      "small_count": 0.0
+    },
+    "worst_blind_accuracy": 0.0,
+    "leaks": false,
+    "verdict": "no leak"
+  },
+  "pie_count": {
+    "n": 24,
+    "chance": 0.25,
+    "solvers": {
+      "first_mentioned": 0.0,
+      "majority_answer": 0.375,
+      "small_count": 0.208
+    },
+    "worst_blind_accuracy": 0.375,
+    "leaks": false,
+    "verdict": "no leak"
+  },
+  "pie_largest": {
+    "n": 24,
+    "chance": 0.231,
+    "solvers": {
+      "first_mentioned": 0.0,
+      "majority_answer": 0.0,
+      "small_count": 0.0
+    },
+    "worst_blind_accuracy": 0.0,
+    "leaks": false,
+    "verdict": "no leak"
+  },
+  "pie_share": {
+    "n": 24,
+    "chance": 0.053,
+    "solvers": {
+      "first_mentioned": 0.0,
+      "majority_answer": 0.0,
+      "small_count": 0.0
+    },
+    "worst_blind_accuracy": 0.0,
+    "leaks": false,
+    "verdict": "no leak"
+  },
+  "scene_count_color": {
+    "n": 30,
+    "chance": 0.25,
+    "solvers": {
+      "first_mentioned": 0.0,
+      "majority_answer": 0.633,
+      "small_count": 0.133
+    },
+    "worst_blind_accuracy": 0.633,
+    "leaks": true,
+    "verdict": "leaks"
+  },
+  "scene_count_shape": {
+    "n": 30,
+    "chance": 0.2,
+    "solvers": {
+      "first_mentioned": 0.0,
+      "majority_answer": 0.467,
+      "small_count": 0.167
+    },
+    "worst_blind_accuracy": 0.467,
+    "leaks": true,
+    "verdict": "leaks"
+  },
+  "scene_count_total": {
+    "n": 30,
+    "chance": 0.167,
+    "solvers": {
+      "first_mentioned": 0.0,
+      "majority_answer": 0.333,
+      "small_count": 0.0
+    },
+    "worst_blind_accuracy": 0.333,
+    "leaks": false,
+    "verdict": "no leak"
+  },
+  "scene_largest_color": {
+    "n": 23,
+    "chance": 0.167,
+    "solvers": {
+      "first_mentioned": 0.0,
+      "majority_answer": 0.261,
+      "small_count": 0.0
+    },
+    "worst_blind_accuracy": 0.261,
+    "leaks": false,
+    "verdict": "no leak"
+  },
+  "scene_left_of": {
+    "n": 30,
+    "chance": 0.125,
+    "solvers": {
+      "first_mentioned": 0.0,
+      "majority_answer": 0.3,
+      "small_count": 0.133
+    },
+    "worst_blind_accuracy": 0.3,
+    "leaks": false,
+    "verdict": "no leak"
+  },
+  "scene_leftmost_color": {
+    "n": 29,
+    "chance": 0.167,
+    "solvers": {
+      "first_mentioned": 0.0,
+      "majority_answer": 0.276,
+      "small_count": 0.0
+    },
+    "worst_blind_accuracy": 0.276,
+    "leaks": false,
+    "verdict": "no leak"
+  },
+  "scene_rightmost_shape": {
+    "n": 30,
+    "chance": 0.25,
+    "solvers": {
+      "first_mentioned": 0.0,
+      "majority_answer": 0.0,
+      "small_count": 0.0
+    },
+    "worst_blind_accuracy": 0.0,
+    "leaks": false,
+    "verdict": "no leak"
+  },
+  "scene_topmost_color": {
+    "n": 29,
+    "chance": 0.167,
+    "solvers": {
+      "first_mentioned": 0.0,
+      "majority_answer": 0.0,
+      "small_count": 0.0
+    },
+    "worst_blind_accuracy": 0.0,
+    "leaks": false,
+    "verdict": "no leak"
+  },
+  "table_cell": {
+    "n": 16,
+    "chance": 0.062,
+    "solvers": {
+      "first_mentioned": 0.0,
+      "majority_answer": 0.0,
+      "small_count": 0.0
+    },
+    "worst_blind_accuracy": 0.0,
+    "leaks": false,
+    "verdict": "not judged: only 16 tasks, need 20"
+  },
+  "table_col_max": {
+    "n": 16,
+    "chance": 0.259,
+    "solvers": {
+      "first_mentioned": 0.0,
+      "majority_answer": 0.0,
+      "small_count": 0.0
+    },
+    "worst_blind_accuracy": 0.0,
+    "leaks": false,
+    "verdict": "not judged: only 16 tasks, need 20"
+  },
+  "table_difference": {
+    "n": 16,
+    "chance": 0.077,
+    "solvers": {
+      "first_mentioned": 0.0,
+      "majority_answer": 0.188,
+      "small_count": 0.0
+    },
+    "worst_blind_accuracy": 0.188,
+    "leaks": false,
+    "verdict": "not judged: only 16 tasks, need 20"
+  },
+  "table_rows": {
+    "n": 16,
+    "chance": 0.333,
+    "solvers": {
+      "first_mentioned": 0.0,
+      "majority_answer": 0.0,
+      "small_count": 0.375
+    },
+    "worst_blind_accuracy": 0.375,
+    "leaks": false,
+    "verdict": "not judged: only 16 tasks, need 20"
+  }
+}

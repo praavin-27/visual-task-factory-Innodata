@@ -1,0 +1,46 @@
+{
+  "data": {
+    "chart_id": "pie-s42-006",
+    "columns": [],
+    "kind": "pie",
+    "labels": [
+      "Karate",
+      "Squash",
+      "Tennis",
+      "Curling",
+      "Cycling"
+    ],
+    "series": {
+      "share": [
+        13,
+        25,
+        34,
+        6,
+        22
+      ]
+    },
+    "theme": "sport",
+    "title": "Medals won",
+    "unit": "%"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      18.0,
+      53.5,
+      622.0,
+      399.8
+    ]
+  },
+  "image": "pie-s42-006.png",
+  "image_sha256": "465b74bbafb08437ff4c076083c16f9c9d6e7bc15d98154e7204a426cca5a870",
+  "style": {
+    "font_size": 12,
+    "grid": true,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

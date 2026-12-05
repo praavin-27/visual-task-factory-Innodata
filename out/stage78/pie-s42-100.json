@@ -1,0 +1,47 @@
+{
+  "data": {
+    "chart_id": "pie-s42-100",
+    "columns": [],
+    "kind": "pie",
+    "labels": [
+      "Kanpur",
+      "Chennai",
+      "Bhopal"
+    ],
+    "series": {
+      "share": [
+        29,
+        7,
+        64
+      ]
+    },
+    "theme": "city",
+    "title": "Average daily visitors",
+    "unit": "%"
+  },
+  "factors": {
+    "font_size": 14,
+    "n_elements": 3,
+    "noise": 0.0,
+    "value_labels": true
+  },
+  "geometry": {
+    "axes_px": [
+      21.0,
+      59.2,
+      619.0,
+      399.0
+    ]
+  },
+  "image": "pie-s42-100.png",
+  "image_sha256": "99f77b13870d9bb16155a54d8afa4dd53654974f0df4ee09d11cc0da754eb5fb",
+  "style": {
+    "font_size": 14,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "dark2",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

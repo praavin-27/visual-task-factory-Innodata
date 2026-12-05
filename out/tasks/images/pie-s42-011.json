@@ -1,0 +1,48 @@
+{
+  "data": {
+    "chart_id": "pie-s42-011",
+    "columns": [],
+    "kind": "pie",
+    "labels": [
+      "Indore",
+      "Madurai",
+      "Jaipur",
+      "Nagpur",
+      "Patna",
+      "Bhopal"
+    ],
+    "series": {
+      "share": [
+        13,
+        11,
+        6,
+        29,
+        16,
+        25
+      ]
+    },
+    "theme": "city",
+    "title": "Average daily visitors",
+    "unit": "%"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      19.5,
+      56.3,
+      620.5,
+      399.1
+    ]
+  },
+  "image": "pie-s42-011.png",
+  "image_sha256": "d74f57e516595c2c1b54c05a5915dd7edc879a38ec40a01331acb80714aa9c21",
+  "style": {
+    "font_size": 13,
+    "grid": true,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": false
+  }
+}

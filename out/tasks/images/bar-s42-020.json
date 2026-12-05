@@ -1,0 +1,50 @@
+{
+  "data": {
+    "chart_id": "bar-s42-020",
+    "columns": [],
+    "kind": "bar",
+    "labels": [
+      "Patna",
+      "Thane",
+      "Kochi",
+      "Rajkot",
+      "Pune"
+    ],
+    "series": {
+      "value": [
+        89,
+        59,
+        81,
+        44,
+        91
+      ]
+    },
+    "theme": "city",
+    "title": "Average daily visitors",
+    "unit": "thousands"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      86.7,
+      56.3,
+      620.5,
+      368.9
+    ],
+    "y_range": [
+      0.0,
+      104.64999999999999
+    ]
+  },
+  "image": "bar-s42-020.png",
+  "image_sha256": "fbfa2a243ac4a81fe2682d659949c1e08764b544c5b6706e5ca1ce1aa511c971",
+  "style": {
+    "font_size": 13,
+    "grid": true,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "dark2",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

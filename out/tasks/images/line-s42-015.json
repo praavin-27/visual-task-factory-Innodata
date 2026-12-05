@@ -1,0 +1,72 @@
+{
+  "data": {
+    "chart_id": "line-s42-015",
+    "columns": [],
+    "kind": "line",
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug"
+    ],
+    "series": {
+      "East": [
+        75,
+        52,
+        31,
+        36,
+        60,
+        41,
+        19,
+        35
+      ],
+      "North": [
+        19,
+        97,
+        43,
+        54,
+        59,
+        51,
+        90,
+        49
+      ]
+    },
+    "theme": "app",
+    "title": "Daily active users by month",
+    "unit": "thousands"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      86.7,
+      56.3,
+      635.3,
+      368.9
+    ],
+    "legend_px": [
+      646.3,
+      56.3,
+      759.4,
+      123.5
+    ],
+    "y_range": [
+      15.1,
+      100.9
+    ]
+  },
+  "image": "line-s42-015.png",
+  "image_sha256": "fc1c6ef325a5bd2f0919001fa75ab4c6086e8ecbe82bdeed12987746336f8681",
+  "style": {
+    "font_size": 13,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "blue-orange",
+    "truncated_axis": false,
+    "value_labels": false
+  }
+}

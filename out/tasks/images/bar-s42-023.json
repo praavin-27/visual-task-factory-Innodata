@@ -1,0 +1,50 @@
+{
+  "data": {
+    "chart_id": "bar-s42-023",
+    "columns": [],
+    "kind": "bar",
+    "labels": [
+      "Notes",
+      "Video",
+      "Mail",
+      "Maps",
+      "Travel"
+    ],
+    "series": {
+      "value": [
+        98,
+        40,
+        28,
+        88,
+        67
+      ]
+    },
+    "theme": "app",
+    "title": "Daily active users",
+    "unit": "thousands"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      81.3,
+      53.5,
+      622.0,
+      372.1
+    ],
+    "y_range": [
+      0.0,
+      112.69999999999999
+    ]
+  },
+  "image": "bar-s42-023.png",
+  "image_sha256": "ddfdd4569f280262a0275808fdb4ea2fd99eb543f51818ceb5c14da4c4ea49ab",
+  "style": {
+    "font_size": 12,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "dark2",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

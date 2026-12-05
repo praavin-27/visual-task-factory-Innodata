@@ -1,0 +1,57 @@
+{
+  "data": {
+    "chart_id": "bar-s42-300",
+    "columns": [],
+    "kind": "bar",
+    "labels": [
+      "Luge",
+      "Sailing",
+      "Skating",
+      "Polo",
+      "Boxing",
+      "Hockey"
+    ],
+    "series": {
+      "value": [
+        56,
+        20,
+        25,
+        52,
+        47,
+        62
+      ]
+    },
+    "theme": "sport",
+    "title": "Medals won",
+    "unit": "medals"
+  },
+  "factors": {
+    "font_size": 12,
+    "n_elements": 6,
+    "noise": 0.0,
+    "value_labels": true
+  },
+  "geometry": {
+    "axes_px": [
+      74.7,
+      53.5,
+      622.0,
+      372.1
+    ],
+    "y_range": [
+      0.0,
+      71.3
+    ]
+  },
+  "image": "bar-s42-300.png",
+  "image_sha256": "47213241f0c0deeadad782d94e81d29a2f0a918d8704b530b946eb45bd796b7e",
+  "style": {
+    "font_size": 12,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "dark2",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}

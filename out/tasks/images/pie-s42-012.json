@@ -1,0 +1,48 @@
+{
+  "data": {
+    "chart_id": "pie-s42-012",
+    "columns": [],
+    "kind": "pie",
+    "labels": [
+      "Papaya",
+      "Litchi",
+      "Melon",
+      "Grape",
+      "Banana",
+      "Apple"
+    ],
+    "series": {
+      "share": [
+        12,
+        14,
+        6,
+        26,
+        13,
+        29
+      ]
+    },
+    "theme": "fruit",
+    "title": "Fruit sold share",
+    "unit": "%"
+  },
+  "factors": {},
+  "geometry": {
+    "axes_px": [
+      16.5,
+      50.7,
+      623.5,
+      402.2
+    ]
+  },
+  "image": "pie-s42-012.png",
+  "image_sha256": "8aee317b6fc36978fdc2576027660509c346d31a03f4a26c5df462bd9be696fe",
+  "style": {
+    "font_size": 11,
+    "grid": false,
+    "low_contrast": false,
+    "noise": 0.0,
+    "palette": "dark2",
+    "truncated_axis": false,
+    "value_labels": true
+  }
+}
